@@ -1,0 +1,36 @@
+id: cnd-2026-000100
+indicator: hoy-mespromociones.com
+indicator_defanged: hoy-mespromociones[.]com
+indicator_kind: domain
+domain: hoy-mespromociones.com
+type: phishing
+brand: movistar
+brand_name: Movistar Colombia
+sector: telecom
+country: CO
+status: reported
+first_seen: '2025-08-21'
+reported_at: '2025-08-21'
+channel: sms
+lure: SMS con el valor de la factura y un descuento del 50% si se paga el mismo día
+data_targeted:
+- bank_data
+infrastructure:
+  ip: null
+  hosting: null
+  registrar: null
+  tld: com
+  created_at: null
+campaign: null
+actor: null
+sources:
+- url: https://www.lasillavacia.com/detector-de-mentiras/falso/mensajes-de-descuento-en-su-factura-movistar-son-falsos-y-llevan-a-phishing/
+  publisher: La Silla Vacía (Detector de Mentiras)
+  date: '2025-08-21'
+  kind: news
+evidence:
+  description: La Silla Vacía documenta SMS falsos de cobro de factura Movistar con un enlace a este dominio, que VirusTotal marca como phishing; pide datos bancarios.
+verification:
+  verified_by: La Silla Vacía (Detector de Mentiras)
+  method: Verificador periodístico a partir de mensajes recibidos por usuarios; el artículo dice que VirusTotal lo marcó como phishing y que Movistar Colombia advirtió el 11 de agosto de 2025 en su cuenta de X que no se abran esos enlaces. No se visitó el sitio.
+notes: La fuente solo nombra este dominio, sin la ruta completa. Fuente de tipo reporte de usuarios recogido por un verificador; kind=news por no existir un valor "community" en el esquema.

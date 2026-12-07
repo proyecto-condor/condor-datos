@@ -1,0 +1,36 @@
+id: cnd-2026-000114
+indicator: colombia.subsidiocolombia.site
+indicator_defanged: colombia[.]subsidiocolombia[.]site
+indicator_kind: domain
+domain: colombia.subsidiocolombia.site
+type: phishing
+brand: prosperidad-social
+brand_name: Prosperidad Social
+sector: government
+country: CO
+status: reported
+first_seen: '2025-10-09'
+reported_at: '2025-10-09'
+channel: social_media
+lure: Listas falsas de beneficiarios de Renta Ciudadana, Colombia Mayor y Renta Joven en publicaciones de Facebook (una con pauta)
+data_targeted:
+- personal_id
+infrastructure:
+  ip: null
+  hosting: null
+  registrar: null
+  tld: site
+  created_at: null
+campaign: null
+actor: null
+sources:
+- url: https://www.lasillavacia.com/detector-de-mentiras/falso/paginas-falsas-promocionan-en-facebook-supuestos-subsidios-del-gobierno/
+  publisher: La Silla Vacía (Detector de Mentiras)
+  date: '2025-10-09'
+  kind: news
+evidence:
+  description: La Silla Vacía documenta este dominio como destino de publicaciones de Facebook de cuentas anónimas que ofrecen subsidios; el formulario pide nombre, edad y subsidio de interés y redirige a un archivo de Google Drive.
+verification:
+  verified_by: La Silla Vacía (Detector de Mentiras)
+  method: Chequeo periodístico de un medio verificador que cita publicaciones de usuarios/redes; no se visitó el sitio. Es un reporte comunitario recogido por un verificador, sin confirmación de la marca en esta fuente.
+notes: La fuente no asigna cada dominio a una publicación concreta. Tres de las cinco cuentas se crearon en septiembre de 2025.

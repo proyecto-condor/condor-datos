@@ -1,0 +1,35 @@
+id: cnd-2026-000107
+indicator: negui.com.co
+indicator_defanged: negui[.]com[.]co
+indicator_kind: domain
+domain: negui.com.co
+type: phishing
+brand: nequi
+brand_name: Nequi
+sector: wallet
+country: CO
+status: reported
+first_seen: '2024-04-30'
+reported_at: '2024-04-30'
+channel: search_ads
+lure: Anuncio patrocinado en Google al buscar "Recarga Nequi por PSE" que lleva a un sitio falso
+data_targeted: null
+infrastructure:
+  ip: null
+  hosting: null
+  registrar: null
+  tld: co
+  created_at: null
+campaign: null
+actor: null
+sources:
+- url: https://www.noticiasrcn.com/economia/nequi-criminales-crearon-falso-link-para-robar-el-dinero-de-usuarios-688511
+  publisher: Noticias RCN
+  date: '2024-04-30'
+  kind: news
+evidence:
+  description: Noticias RCN reporta que delincuentes pagaron anuncios en Google para posicionar www.negui.com.co sobre el resultado orgánico de Nequi.
+verification:
+  verified_by: Noticias RCN
+  method: Nota de prensa que reporta la denuncia de usuarios; no se visitó el sitio.
+notes: La fuente escribe www.negui.com.co; se registra el dominio. No dice qué datos pide el sitio.

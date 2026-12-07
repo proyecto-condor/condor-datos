@@ -30,7 +30,7 @@
 ---
 
 > [!NOTE]
-> **Primer lote: 57 sitios con fuente pública**, tomados de alertas de CSIRT, de las propias marcas, de prensa e investigación de proveedores de seguridad. Casi todos son `reported`: una fuente pública los señala, no los hemos verificado nosotros. Los `confirmed` vienen de una alerta oficial. Lee [qué significa cada estado](docs/adr/0006-fuentes-estados-y-fechas.md) antes de bloquear.
+> **78 sitios con fuente pública**, tomados de alertas de CSIRT, de las propias marcas, de prensa e investigación de proveedores de seguridad. Casi todos son `reported`: una fuente pública los señala, no los hemos verificado nosotros. Los `confirmed` vienen de una alerta oficial. Lee [qué significa cada estado](docs/adr/0006-fuentes-estados-y-fechas.md) antes de bloquear.
 
 <a id="que-es"></a>
 

@@ -1,0 +1,36 @@
+id: cnd-2026-000108
+indicator: diancolombia.co
+indicator_defanged: diancolombia[.]co
+indicator_kind: domain
+domain: diancolombia.co
+type: phishing
+brand: dian
+brand_name: DIAN
+sector: government
+country: CO
+status: reported
+first_seen: '2025-08-29'
+reported_at: '2025-08-29'
+channel: web
+lure: Remates judiciales de vehículos inexistentes; falsos funcionarios cobran depósitos a cuentas personales
+data_targeted:
+- bank_transfer
+infrastructure:
+  ip: null
+  hosting: null
+  registrar: null
+  tld: co
+  created_at: null
+campaign: null
+actor: null
+sources:
+- url: https://www.infobae.com/colombia/2025/08/29/la-dian-alerto-por-sitios-web-falsos-que-suplantan-a-la-entidad-para-estafar-con-supuestos-remates-de-vehiculos/
+  publisher: Infobae (cita alerta de la DIAN)
+  date: '2025-08-29'
+  kind: news
+evidence:
+  description: Infobae cita la alerta de la DIAN sobre un sitio falso (www.diancolombia.co) que simula remates de vehículos.
+verification:
+  verified_by: DIAN (alerta citada por Infobae)
+  method: Nota de prensa que cita una alerta de la propia DIAN; no se visitó el sitio.
+notes: La fuente escribe www.diancolombia.co; se registra el dominio. La DIAN indica que solo usa www.dian.gov.co.

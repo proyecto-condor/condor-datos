@@ -1,0 +1,35 @@
+id: cnd-2026-000120
+indicator: colombiabonomujer.org
+indicator_defanged: colombiabonomujer[.]org
+indicator_kind: domain
+domain: colombiabonomujer.org
+type: phishing
+brand: prosperidad-social
+brand_name: Prosperidad Social
+sector: government
+country: CO
+status: reported
+first_seen: '2026-03-12'
+reported_at: '2026-03-12'
+channel: unknown
+lure: Falso "bono mujer" de $850.000 con dominio que simula ser oficial
+data_targeted: null
+infrastructure:
+  ip: null
+  hosting: null
+  registrar: null
+  tld: org
+  created_at: null
+campaign: null
+actor: null
+sources:
+- url: https://www.lasillavacia.com/detector-de-mentiras/falso/otra-vez-gobierno-petro-no-esta-entregando-bono-mujer-de-850-000/
+  publisher: La Silla Vacía (Detector de Mentiras)
+  date: '2026-03-12'
+  kind: news
+evidence:
+  description: La Silla Vacía lista este dominio como uno de los usados "en el pasado" para el mismo falso bono.
+verification:
+  verified_by: La Silla Vacía (Detector de Mentiras)
+  method: Chequeo periodístico de un medio verificador que cita publicaciones de usuarios/redes; no se visitó el sitio. Es un reporte comunitario recogido por un verificador, sin confirmación de la marca en esta fuente.
+notes: La fuente no da fecha ni canal de este dominio; puede estar inactivo. first_seen es la fecha del artículo.

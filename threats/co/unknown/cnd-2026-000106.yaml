@@ -1,0 +1,35 @@
+id: cnd-2026-000106
+indicator: ad.gettopdealthree.shop
+indicator_defanged: ad[.]gettopdealthree[.]shop
+indicator_kind: domain
+domain: ad.gettopdealthree.shop
+type: phishing
+brand: unknown
+brand_name: null
+sector: null
+country: CO
+status: reported
+first_seen: '2024-06-07'
+reported_at: '2024-06-07'
+channel: social_media
+lure: Anuncio de Facebook con un noticiero falso (Noticias Uno) y Patarroyo que vende un supuesto remedio para la hipertensión con 50% de descuento
+data_targeted: null
+infrastructure:
+  ip: null
+  hosting: null
+  registrar: null
+  tld: shop
+  created_at: null
+campaign: null
+actor: null
+sources:
+- url: https://www.lasillavacia.com/detector-de-mentiras/con-desinformacion-e-ia-asi-opera-un-nuevo-modelo-de-estafa-en-facebook/
+  publisher: La Silla Vacía (Detector de Mentiras)
+  date: '2024-06-13'
+  kind: news
+evidence:
+  description: La Silla Vacía documenta un anuncio de Facebook del 7 de junio de 2024 cuyo enlace lleva a este host con un formulario de pedido de un medicamento.
+verification:
+  verified_by: La Silla Vacía (Detector de Mentiras)
+  method: Chequeo periodístico de un medio verificador que cita publicaciones de usuarios/redes; no se visitó el sitio. Es un reporte comunitario recogido por un verificador, sin confirmación de la marca en esta fuente.
+notes: 'La fuente escribe el host completo ad.gettopdealthree.shop. first_seen es la fecha del anuncio (2024-06-07); reported_at es la del artículo. Marca unknown: suplanta a un noticiero y a una figura pública.'

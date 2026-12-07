@@ -1,0 +1,37 @@
+id: cnd-2026-000110
+indicator: tuspromosmarzo.com
+indicator_defanged: tuspromosmarzo[.]com
+indicator_kind: domain
+domain: tuspromosmarzo.com
+type: phishing
+brand: claro
+brand_name: Claro Colombia
+sector: telecom
+country: CO
+status: reported
+first_seen: '2025-03-13'
+reported_at: '2025-03-13'
+channel: sms
+lure: SMS "Evita suspensión en tu línea postpago" con 50% de descuento si se paga ese día
+data_targeted:
+- bank_data
+- credentials
+infrastructure:
+  ip: null
+  hosting: null
+  registrar: null
+  tld: com
+  created_at: null
+campaign: null
+actor: null
+sources:
+- url: https://lakalle.bluradio.com/noticias/economia/con-este-mensaje-falso-de-claro-estan-estafando-y-vaciando-cuentas-de-nequi-so35
+  publisher: Blu Radio
+  date: '2025-03-13'
+  kind: news
+evidence:
+  description: 'Blu Radio reporta el caso de un usuario de Nequi que perdió $340.000 tras abrir un enlace a este dominio: primero pide el celular y luego datos bancarios en una falsa pasarela PSE.'
+verification:
+  verified_by: Blu Radio
+  method: Nota de prensa basada en la denuncia de un usuario afectado (reporte de usuario); no se visitó el sitio. No hay confirmación de la marca en la fuente.
+notes: Marca inferida del texto del SMS (Claro); la fuente da claro.com.co como dominio oficial.

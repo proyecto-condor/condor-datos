@@ -1,0 +1,35 @@
+id: cnd-2026-000118
+indicator: aportefamilia.com
+indicator_defanged: aportefamilia[.]com
+indicator_kind: domain
+domain: aportefamilia.com
+type: phishing
+brand: prosperidad-social
+brand_name: Prosperidad Social
+sector: government
+country: CO
+status: reported
+first_seen: '2026-03-12'
+reported_at: '2026-03-12'
+channel: whatsapp
+lure: Falso "bono mujer" de $850.000 en cadena de WhatsApp
+data_targeted: null
+infrastructure:
+  ip: null
+  hosting: null
+  registrar: null
+  tld: com
+  created_at: null
+campaign: null
+actor: null
+sources:
+- url: https://www.lasillavacia.com/detector-de-mentiras/falso/otra-vez-gobierno-petro-no-esta-entregando-bono-mujer-de-850-000/
+  publisher: La Silla Vacía (Detector de Mentiras)
+  date: '2026-03-12'
+  kind: news
+evidence:
+  description: La Silla Vacía cita la alerta de Prosperidad Social del 10 de marzo de 2026 y el enlace aportefamilia.com/colombia de la cadena de WhatsApp; ya no mostraba información al verificarlo.
+verification:
+  verified_by: La Silla Vacía (Detector de Mentiras)
+  method: Chequeo periodístico de un medio verificador que cita publicaciones de usuarios/redes; no se visitó el sitio. Es un reporte comunitario recogido por un verificador, sin confirmación de la marca en esta fuente. La alerta de la entidad (Prosperidad Social) es citada por la fuente.
+notes: La fuente escribe aportefamilia.com/colombia; se bloquea el dominio. Sin dato de qué pide el sitio.

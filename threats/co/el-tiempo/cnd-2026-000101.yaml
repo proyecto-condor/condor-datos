@@ -1,0 +1,35 @@
+id: cnd-2026-000101
+indicator: worldfcol.com
+indicator_defanged: worldfcol[.]com
+indicator_kind: domain
+domain: worldfcol.com
+type: phishing
+brand: el-tiempo
+brand_name: El Tiempo (suplantado)
+sector: other
+country: CO
+status: reported
+first_seen: '2024-06-13'
+reported_at: '2024-06-13'
+channel: social_media
+lure: Página que simula ser del diario El Tiempo con un proyecto de inversión de grandes ganancias, promovida en anuncios de Facebook
+data_targeted: null
+infrastructure:
+  ip: null
+  hosting: null
+  registrar: null
+  tld: com
+  created_at: null
+campaign: null
+actor: null
+sources:
+- url: https://www.lasillavacia.com/detector-de-mentiras/con-desinformacion-e-ia-asi-opera-un-nuevo-modelo-de-estafa-en-facebook/
+  publisher: La Silla Vacía (Detector de Mentiras)
+  date: '2024-06-13'
+  kind: news
+evidence:
+  description: Formulario en un sitio que simulaba ser El Tiempo pidiendo nombre completo, correo y celular, según La Silla Vacía (junio de 2024).
+verification:
+  verified_by: La Silla Vacía (Detector de Mentiras)
+  method: Chequeo periodístico de un medio verificador que cita publicaciones de usuarios/redes; no se visitó el sitio. Es un reporte comunitario recogido por un verificador, sin confirmación de la marca en esta fuente.
+notes: El artículo se publicó el 13 de junio de 2024; el formulario se vio entre fines de mayo y principios de junio de 2024. La suplantación es de un medio, no de una entidad financiera. data_targeted null porque pide contacto (no encaja en el enum).

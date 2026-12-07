@@ -1,0 +1,36 @@
+id: cnd-2026-000113
+indicator: gob.aportefamiliar.com
+indicator_defanged: gob[.]aportefamiliar[.]com
+indicator_kind: domain
+domain: gob.aportefamiliar.com
+type: phishing
+brand: presidencia-colombia
+brand_name: Presidencia de la República de Colombia
+sector: government
+country: CO
+status: reported
+first_seen: '2025-08-01'
+reported_at: '2025-08-01'
+channel: social_media
+lure: Falso "Bono Mujer" de hasta $850.000 en una página que pretende ser de la Presidencia
+data_targeted:
+- personal_id
+infrastructure:
+  ip: null
+  hosting: null
+  registrar: null
+  tld: com
+  created_at: null
+campaign: null
+actor: null
+sources:
+- url: https://www.colombiacheck.com/chequeos/reaparece-trampa-del-bono-mujer-atribuido-al-gobierno-para-robar-informacion
+  publisher: Colombiacheck
+  date: '2025-08-01'
+  kind: news
+evidence:
+  description: Colombiacheck señala gob.aportefamiliar.com como página falsa del supuesto Bono Mujer, que VirusTotal marcó como maliciosa; circuló en Facebook, Instagram y WhatsApp.
+verification:
+  verified_by: Colombiacheck
+  method: Verificación periodística (Colombiacheck) a partir de la publicación de Facebook pautada y su archivo; el sitio no se visitó. Reporte comunitario recogido por un verificador. Prosperidad Social desmintió el programa.
+notes: La cadena circuló por WhatsApp desde febrero de 2025 según la fuente; no se afirma que este dominio sea de esa fecha.

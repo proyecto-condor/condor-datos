@@ -3,7 +3,9 @@
 # condor-backend (app/open-data) la regenerará cada día; esta versión se construyó desde los YAML.
 # Un dominio por línea, minúsculas, ordenado y sin duplicados. Nunca incluye dominios de brands/*.yaml.
 # Dominios de plataformas compartidas (vercel.app, duckdns.org, linkpc.net...) van por subdominio completo: no bloquear la plataforma.
-# Cada dominio tiene su fuente en threats/. Licencia MIT. Total: 57 dominios.
+# Cada dominio tiene su fuente en threats/. Licencia MIT. Total: 78 dominios.
+actorwavly.com
+ad.gettopdealthree.shop
 afiniapagarfactura.st
 afiniapagarpse.st
 afiniapagos.st
@@ -11,15 +13,24 @@ afiniapse.st
 aguasdecartagena.st
 airepagos.st
 airepse.st
+aportefamilia.com
+artistesitaliensafa.shop
+ayudascol.infodinero.site
 bancamovilcol.com
 bancoalamanoya.com.co
 bancolombia-servicio.top
 bdh.regstra-bonomies.com
+bonomujergov.co
 bonosecuador.com
+colombia.subsidiocolombia.site
+colombiabonomujer.org
+colombiayudas.site
 coopatuntaqui.com
 crese-pichin-ecuayuda.vercel.app
 daviplata-seguridad.net
 descuentossplus.store
+diancolombia.co
+ecoledepeinturedf.shop
 edificiobaldeares.linkpc.net
 eenlineasura.com
 emcalipagos.st
@@ -30,13 +41,18 @@ epmpagos.st
 epmpse.st
 facturacreditocodensaa.com
 finesa.st
+gob.aportefamiliar.com
+hoy-mespromociones.com
+ifedian.com.co
 keepz.duckdns.org
 laminascol.linkpc.net
 llaves-ya.com
 mail.tullaveya.com.co
 mi-llave.com
 micancilleria.com
+modelozhashtak.shop
 mybank.toc.com.ec
+negui.com.co
 nequi-verifica.com
 pagar-factura-afinia.st
 pagar-factura-las-ceibas.st
@@ -51,13 +67,18 @@ pagosdefacturaenel.com
 pasp-gov.co3auth111.website
 portallavesbancol.com
 portaltransaccionalbamcolombiia.com
+prosperidadco.sepeonline.site
 psebre-b.com
 psebre-b.st
+reformesculturel.shop
 renta-ciudadana.xyz
 soatmundiial.com
 subsidiosdps.com
 suranlinea.st
 transfiiya.com
+trejo-inversanto.com
 tu-llave.com
 tu-llaveya.com
+tuspromosmarzo.com
 upxsystems.com
+worldfcol.com

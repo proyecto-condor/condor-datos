@@ -1,0 +1,37 @@
+id: cnd-2026-000109
+indicator: ifedian.com.co
+indicator_defanged: ifedian[.]com[.]co
+indicator_kind: domain
+domain: ifedian.com.co
+type: phishing
+brand: dian
+brand_name: DIAN
+sector: government
+country: CO
+status: reported
+first_seen: '2022-01-28'
+reported_at: '2022-01-28'
+channel: web
+lure: Página que simula ser informativa de la DIAN sobre una "renovación" (firma electrónica y devoluciones) con formularios de datos personales
+data_targeted:
+- personal_id
+- credentials
+infrastructure:
+  ip: null
+  hosting: null
+  registrar: null
+  tld: co
+  created_at: null
+campaign: null
+actor: null
+sources:
+- url: https://www.portafolio.co/economia/finanzas/alerta-sobre-pagina-fraudulenta-que-recoge-datos-de-los-ciudadanos-561074
+  publisher: Portafolio (cita alerta de la DIAN)
+  date: '2022-01-28'
+  kind: news
+evidence:
+  description: Portafolio informa que la DIAN alertó sobre https://ifedian.com.co/, sitio que recogía datos personales; también hubo correos con PDF y llamadas.
+verification:
+  verified_by: DIAN (alerta citada por Portafolio)
+  method: Nota de prensa que cita la alerta de la propia DIAN; no se visitó el sitio.
+notes: 'Caso antiguo (2022): puede estar inactivo. Credenciales de correo y acceso bancario según la fuente.'

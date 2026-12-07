@@ -1185,6 +1185,52 @@
     "notes": "Es infraestructura del atacante (C2), no la página que suplanta a la marca. El informe incluye una tabla de hashes SHA-256 de la cadena de infección; no se copian aquí porque el informe no asocia cada hash a este dominio."
   },
   {
+    "id": "cnd-2026-000110",
+    "indicator": "tuspromosmarzo.com",
+    "indicator_defanged": "tuspromosmarzo[.]com",
+    "indicator_kind": "domain",
+    "domain": "tuspromosmarzo.com",
+    "type": "phishing",
+    "brand": "claro",
+    "brand_name": "Claro Colombia",
+    "sector": "telecom",
+    "country": "CO",
+    "status": "reported",
+    "first_seen": "2025-03-13",
+    "reported_at": "2025-03-13",
+    "channel": "sms",
+    "lure": "SMS \"Evita suspensión en tu línea postpago\" con 50% de descuento si se paga ese día",
+    "data_targeted": [
+      "bank_data",
+      "credentials"
+    ],
+    "infrastructure": {
+      "ip": null,
+      "hosting": null,
+      "registrar": null,
+      "tld": "com",
+      "created_at": null
+    },
+    "campaign": null,
+    "actor": null,
+    "sources": [
+      {
+        "url": "https://lakalle.bluradio.com/noticias/economia/con-este-mensaje-falso-de-claro-estan-estafando-y-vaciando-cuentas-de-nequi-so35",
+        "publisher": "Blu Radio",
+        "date": "2025-03-13",
+        "kind": "news"
+      }
+    ],
+    "evidence": {
+      "description": "Blu Radio reporta el caso de un usuario de Nequi que perdió $340.000 tras abrir un enlace a este dominio: primero pide el celular y luego datos bancarios en una falsa pasarela PSE."
+    },
+    "verification": {
+      "verified_by": "Blu Radio",
+      "method": "Nota de prensa basada en la denuncia de un usuario afectado (reporte de usuario); no se visitó el sitio. No hay confirmación de la marca en la fuente."
+    },
+    "notes": "Marca inferida del texto del SMS (Claro); la fuente da claro.com.co como dominio oficial."
+  },
+  {
     "id": "cnd-2026-000010",
     "indicator": "pagocuotacolsanitas.com",
     "indicator_defanged": "pagocuotacolsanitas[.]com",
@@ -1317,6 +1363,183 @@
       "method": "Análisis técnico de una muestra; se leyó el informe, no se descargó ninguna muestra."
     },
     "notes": "Es infraestructura del atacante (C2), no una página que suplante a la DIAN. El hash corresponde a la muestra de BlotchyQuasar del informe; la relación exacta con este dominio la da el informe de Zscaler."
+  },
+  {
+    "id": "cnd-2026-000108",
+    "indicator": "diancolombia.co",
+    "indicator_defanged": "diancolombia[.]co",
+    "indicator_kind": "domain",
+    "domain": "diancolombia.co",
+    "type": "phishing",
+    "brand": "dian",
+    "brand_name": "DIAN",
+    "sector": "government",
+    "country": "CO",
+    "status": "reported",
+    "first_seen": "2025-08-29",
+    "reported_at": "2025-08-29",
+    "channel": "web",
+    "lure": "Remates judiciales de vehículos inexistentes; falsos funcionarios cobran depósitos a cuentas personales",
+    "data_targeted": [
+      "bank_transfer"
+    ],
+    "infrastructure": {
+      "ip": null,
+      "hosting": null,
+      "registrar": null,
+      "tld": "co",
+      "created_at": null
+    },
+    "campaign": null,
+    "actor": null,
+    "sources": [
+      {
+        "url": "https://www.infobae.com/colombia/2025/08/29/la-dian-alerto-por-sitios-web-falsos-que-suplantan-a-la-entidad-para-estafar-con-supuestos-remates-de-vehiculos/",
+        "publisher": "Infobae (cita alerta de la DIAN)",
+        "date": "2025-08-29",
+        "kind": "news"
+      }
+    ],
+    "evidence": {
+      "description": "Infobae cita la alerta de la DIAN sobre un sitio falso (www.diancolombia.co) que simula remates de vehículos."
+    },
+    "verification": {
+      "verified_by": "DIAN (alerta citada por Infobae)",
+      "method": "Nota de prensa que cita una alerta de la propia DIAN; no se visitó el sitio."
+    },
+    "notes": "La fuente escribe www.diancolombia.co; se registra el dominio. La DIAN indica que solo usa www.dian.gov.co."
+  },
+  {
+    "id": "cnd-2026-000109",
+    "indicator": "ifedian.com.co",
+    "indicator_defanged": "ifedian[.]com[.]co",
+    "indicator_kind": "domain",
+    "domain": "ifedian.com.co",
+    "type": "phishing",
+    "brand": "dian",
+    "brand_name": "DIAN",
+    "sector": "government",
+    "country": "CO",
+    "status": "reported",
+    "first_seen": "2022-01-28",
+    "reported_at": "2022-01-28",
+    "channel": "web",
+    "lure": "Página que simula ser informativa de la DIAN sobre una \"renovación\" (firma electrónica y devoluciones) con formularios de datos personales",
+    "data_targeted": [
+      "personal_id",
+      "credentials"
+    ],
+    "infrastructure": {
+      "ip": null,
+      "hosting": null,
+      "registrar": null,
+      "tld": "co",
+      "created_at": null
+    },
+    "campaign": null,
+    "actor": null,
+    "sources": [
+      {
+        "url": "https://www.portafolio.co/economia/finanzas/alerta-sobre-pagina-fraudulenta-que-recoge-datos-de-los-ciudadanos-561074",
+        "publisher": "Portafolio (cita alerta de la DIAN)",
+        "date": "2022-01-28",
+        "kind": "news"
+      }
+    ],
+    "evidence": {
+      "description": "Portafolio informa que la DIAN alertó sobre https://ifedian.com.co/, sitio que recogía datos personales; también hubo correos con PDF y llamadas."
+    },
+    "verification": {
+      "verified_by": "DIAN (alerta citada por Portafolio)",
+      "method": "Nota de prensa que cita la alerta de la propia DIAN; no se visitó el sitio."
+    },
+    "notes": "Caso antiguo (2022): puede estar inactivo. Credenciales de correo y acceso bancario según la fuente."
+  },
+  {
+    "id": "cnd-2026-000101",
+    "indicator": "worldfcol.com",
+    "indicator_defanged": "worldfcol[.]com",
+    "indicator_kind": "domain",
+    "domain": "worldfcol.com",
+    "type": "phishing",
+    "brand": "el-tiempo",
+    "brand_name": "El Tiempo (suplantado)",
+    "sector": "other",
+    "country": "CO",
+    "status": "reported",
+    "first_seen": "2024-06-13",
+    "reported_at": "2024-06-13",
+    "channel": "social_media",
+    "lure": "Página que simula ser del diario El Tiempo con un proyecto de inversión de grandes ganancias, promovida en anuncios de Facebook",
+    "data_targeted": null,
+    "infrastructure": {
+      "ip": null,
+      "hosting": null,
+      "registrar": null,
+      "tld": "com",
+      "created_at": null
+    },
+    "campaign": null,
+    "actor": null,
+    "sources": [
+      {
+        "url": "https://www.lasillavacia.com/detector-de-mentiras/con-desinformacion-e-ia-asi-opera-un-nuevo-modelo-de-estafa-en-facebook/",
+        "publisher": "La Silla Vacía (Detector de Mentiras)",
+        "date": "2024-06-13",
+        "kind": "news"
+      }
+    ],
+    "evidence": {
+      "description": "Formulario en un sitio que simulaba ser El Tiempo pidiendo nombre completo, correo y celular, según La Silla Vacía (junio de 2024)."
+    },
+    "verification": {
+      "verified_by": "La Silla Vacía (Detector de Mentiras)",
+      "method": "Chequeo periodístico de un medio verificador que cita publicaciones de usuarios/redes; no se visitó el sitio. Es un reporte comunitario recogido por un verificador, sin confirmación de la marca en esta fuente."
+    },
+    "notes": "El artículo se publicó el 13 de junio de 2024; el formulario se vio entre fines de mayo y principios de junio de 2024. La suplantación es de un medio, no de una entidad financiera. data_targeted null porque pide contacto (no encaja en el enum)."
+  },
+  {
+    "id": "cnd-2026-000111",
+    "indicator": "actorwavly.com",
+    "indicator_defanged": "actorwavly[.]com",
+    "indicator_kind": "domain",
+    "domain": "actorwavly.com",
+    "type": "phishing",
+    "brand": "el-tiempo",
+    "brand_name": "El Tiempo (suplantado)",
+    "sector": "other",
+    "country": "CO",
+    "status": "reported",
+    "first_seen": "2026-07-30",
+    "reported_at": "2026-07-30",
+    "channel": "social_media",
+    "lure": "Falsa nota de El Tiempo/Noticias RCN con una entrevista inventada de Coronell que promueve una plataforma de inversión (imágenes generadas con IA)",
+    "data_targeted": null,
+    "infrastructure": {
+      "ip": null,
+      "hosting": null,
+      "registrar": null,
+      "tld": "com",
+      "created_at": null
+    },
+    "campaign": null,
+    "actor": null,
+    "sources": [
+      {
+        "url": "https://colombiacheck.com/chequeos/cuidado-con-la-pagina-falsa-que-suplanta-el-tiempo-para-promocionar-una-supuesta",
+        "publisher": "Colombiacheck",
+        "date": "2026-07-30",
+        "kind": "news"
+      }
+    ],
+    "evidence": {
+      "description": "Colombiacheck identifica actorwavly.com como página falsa que imita a El Tiempo, difundida con una publicación pautada en Facebook el 17-20 de abril de 2026; su único botón lleva a un formulario de nombre y celular."
+    },
+    "verification": {
+      "verified_by": "Colombiacheck",
+      "method": "Verificación periodística (Colombiacheck) a partir de la publicación de Facebook pautada y su archivo; el sitio no se visitó. Reporte comunitario recogido por un verificador."
+    },
+    "notes": "Fecha de la fuente: 2026-07-30 (el desmentido de Noticias RCN fue el 18 de abril). first_seen se deja en la fecha de la fuente."
   },
   {
     "id": "cnd-2026-000029",
@@ -1835,6 +2058,51 @@
     "notes": "Marca nombrada en el informe. Fecha = publicación del informe; la infraestructura estuvo activa desde noviembre de 2025 según el informe. El informe lista 4 IP de alojamiento (entre otras, AS de Proton66) sin asociarlas a cada dominio."
   },
   {
+    "id": "cnd-2026-000100",
+    "indicator": "hoy-mespromociones.com",
+    "indicator_defanged": "hoy-mespromociones[.]com",
+    "indicator_kind": "domain",
+    "domain": "hoy-mespromociones.com",
+    "type": "phishing",
+    "brand": "movistar",
+    "brand_name": "Movistar Colombia",
+    "sector": "telecom",
+    "country": "CO",
+    "status": "reported",
+    "first_seen": "2025-08-21",
+    "reported_at": "2025-08-21",
+    "channel": "sms",
+    "lure": "SMS con el valor de la factura y un descuento del 50% si se paga el mismo día",
+    "data_targeted": [
+      "bank_data"
+    ],
+    "infrastructure": {
+      "ip": null,
+      "hosting": null,
+      "registrar": null,
+      "tld": "com",
+      "created_at": null
+    },
+    "campaign": null,
+    "actor": null,
+    "sources": [
+      {
+        "url": "https://www.lasillavacia.com/detector-de-mentiras/falso/mensajes-de-descuento-en-su-factura-movistar-son-falsos-y-llevan-a-phishing/",
+        "publisher": "La Silla Vacía (Detector de Mentiras)",
+        "date": "2025-08-21",
+        "kind": "news"
+      }
+    ],
+    "evidence": {
+      "description": "La Silla Vacía documenta SMS falsos de cobro de factura Movistar con un enlace a este dominio, que VirusTotal marca como phishing; pide datos bancarios."
+    },
+    "verification": {
+      "verified_by": "La Silla Vacía (Detector de Mentiras)",
+      "method": "Verificador periodístico a partir de mensajes recibidos por usuarios; el artículo dice que VirusTotal lo marcó como phishing y que Movistar Colombia advirtió el 11 de agosto de 2025 en su cuenta de X que no se abran esos enlaces. No se visitó el sitio."
+    },
+    "notes": "La fuente solo nombra este dominio, sin la ruta completa. Fuente de tipo reporte de usuarios recogido por un verificador; kind=news por no existir un valor \"community\" en el esquema."
+  },
+  {
     "id": "cnd-2026-000008",
     "indicator": "soatmundiial.com",
     "indicator_defanged": "soatmundiial[.]com",
@@ -1921,6 +2189,94 @@
     "notes": "La marca se infiere del nombre del dominio; la fuente no la declara. El artículo los presenta como 'ejemplos', no como un reporte oficial."
   },
   {
+    "id": "cnd-2026-000107",
+    "indicator": "negui.com.co",
+    "indicator_defanged": "negui[.]com[.]co",
+    "indicator_kind": "domain",
+    "domain": "negui.com.co",
+    "type": "phishing",
+    "brand": "nequi",
+    "brand_name": "Nequi",
+    "sector": "wallet",
+    "country": "CO",
+    "status": "reported",
+    "first_seen": "2024-04-30",
+    "reported_at": "2024-04-30",
+    "channel": "search_ads",
+    "lure": "Anuncio patrocinado en Google al buscar \"Recarga Nequi por PSE\" que lleva a un sitio falso",
+    "data_targeted": null,
+    "infrastructure": {
+      "ip": null,
+      "hosting": null,
+      "registrar": null,
+      "tld": "co",
+      "created_at": null
+    },
+    "campaign": null,
+    "actor": null,
+    "sources": [
+      {
+        "url": "https://www.noticiasrcn.com/economia/nequi-criminales-crearon-falso-link-para-robar-el-dinero-de-usuarios-688511",
+        "publisher": "Noticias RCN",
+        "date": "2024-04-30",
+        "kind": "news"
+      }
+    ],
+    "evidence": {
+      "description": "Noticias RCN reporta que delincuentes pagaron anuncios en Google para posicionar www.negui.com.co sobre el resultado orgánico de Nequi."
+    },
+    "verification": {
+      "verified_by": "Noticias RCN",
+      "method": "Nota de prensa que reporta la denuncia de usuarios; no se visitó el sitio."
+    },
+    "notes": "La fuente escribe www.negui.com.co; se registra el dominio. No dice qué datos pide el sitio."
+  },
+  {
+    "id": "cnd-2026-000113",
+    "indicator": "gob.aportefamiliar.com",
+    "indicator_defanged": "gob[.]aportefamiliar[.]com",
+    "indicator_kind": "domain",
+    "domain": "gob.aportefamiliar.com",
+    "type": "phishing",
+    "brand": "presidencia-colombia",
+    "brand_name": "Presidencia de la República de Colombia",
+    "sector": "government",
+    "country": "CO",
+    "status": "reported",
+    "first_seen": "2025-08-01",
+    "reported_at": "2025-08-01",
+    "channel": "social_media",
+    "lure": "Falso \"Bono Mujer\" de hasta $850.000 en una página que pretende ser de la Presidencia",
+    "data_targeted": [
+      "personal_id"
+    ],
+    "infrastructure": {
+      "ip": null,
+      "hosting": null,
+      "registrar": null,
+      "tld": "com",
+      "created_at": null
+    },
+    "campaign": null,
+    "actor": null,
+    "sources": [
+      {
+        "url": "https://www.colombiacheck.com/chequeos/reaparece-trampa-del-bono-mujer-atribuido-al-gobierno-para-robar-informacion",
+        "publisher": "Colombiacheck",
+        "date": "2025-08-01",
+        "kind": "news"
+      }
+    ],
+    "evidence": {
+      "description": "Colombiacheck señala gob.aportefamiliar.com como página falsa del supuesto Bono Mujer, que VirusTotal marcó como maliciosa; circuló en Facebook, Instagram y WhatsApp."
+    },
+    "verification": {
+      "verified_by": "Colombiacheck",
+      "method": "Verificación periodística (Colombiacheck) a partir de la publicación de Facebook pautada y su archivo; el sitio no se visitó. Reporte comunitario recogido por un verificador. Prosperidad Social desmintió el programa."
+    },
+    "notes": "La cadena circuló por WhatsApp desde febrero de 2025 según la fuente; no se afirma que este dominio sea de esa fecha."
+  },
+  {
     "id": "cnd-2026-000004",
     "indicator": "subsidiosdps.com",
     "indicator_defanged": "subsidiosdps[.]com",
@@ -2005,6 +2361,315 @@
       "method": "Lectura de la nota periodística; no se visitó el sitio."
     },
     "notes": "La marca se infiere del nombre del dominio; la fuente no la declara. El artículo los presenta como 'ejemplos', no como un reporte oficial."
+  },
+  {
+    "id": "cnd-2026-000114",
+    "indicator": "colombia.subsidiocolombia.site",
+    "indicator_defanged": "colombia[.]subsidiocolombia[.]site",
+    "indicator_kind": "domain",
+    "domain": "colombia.subsidiocolombia.site",
+    "type": "phishing",
+    "brand": "prosperidad-social",
+    "brand_name": "Prosperidad Social",
+    "sector": "government",
+    "country": "CO",
+    "status": "reported",
+    "first_seen": "2025-10-09",
+    "reported_at": "2025-10-09",
+    "channel": "social_media",
+    "lure": "Listas falsas de beneficiarios de Renta Ciudadana, Colombia Mayor y Renta Joven en publicaciones de Facebook (una con pauta)",
+    "data_targeted": [
+      "personal_id"
+    ],
+    "infrastructure": {
+      "ip": null,
+      "hosting": null,
+      "registrar": null,
+      "tld": "site",
+      "created_at": null
+    },
+    "campaign": null,
+    "actor": null,
+    "sources": [
+      {
+        "url": "https://www.lasillavacia.com/detector-de-mentiras/falso/paginas-falsas-promocionan-en-facebook-supuestos-subsidios-del-gobierno/",
+        "publisher": "La Silla Vacía (Detector de Mentiras)",
+        "date": "2025-10-09",
+        "kind": "news"
+      }
+    ],
+    "evidence": {
+      "description": "La Silla Vacía documenta este dominio como destino de publicaciones de Facebook de cuentas anónimas que ofrecen subsidios; el formulario pide nombre, edad y subsidio de interés y redirige a un archivo de Google Drive."
+    },
+    "verification": {
+      "verified_by": "La Silla Vacía (Detector de Mentiras)",
+      "method": "Chequeo periodístico de un medio verificador que cita publicaciones de usuarios/redes; no se visitó el sitio. Es un reporte comunitario recogido por un verificador, sin confirmación de la marca en esta fuente."
+    },
+    "notes": "La fuente no asigna cada dominio a una publicación concreta. Tres de las cinco cuentas se crearon en septiembre de 2025."
+  },
+  {
+    "id": "cnd-2026-000115",
+    "indicator": "colombiayudas.site",
+    "indicator_defanged": "colombiayudas[.]site",
+    "indicator_kind": "domain",
+    "domain": "colombiayudas.site",
+    "type": "phishing",
+    "brand": "prosperidad-social",
+    "brand_name": "Prosperidad Social",
+    "sector": "government",
+    "country": "CO",
+    "status": "reported",
+    "first_seen": "2025-10-09",
+    "reported_at": "2025-10-09",
+    "channel": "social_media",
+    "lure": "Listas falsas de beneficiarios de Renta Ciudadana, Colombia Mayor y Renta Joven en publicaciones de Facebook (una con pauta)",
+    "data_targeted": [
+      "personal_id"
+    ],
+    "infrastructure": {
+      "ip": null,
+      "hosting": null,
+      "registrar": null,
+      "tld": "site",
+      "created_at": null
+    },
+    "campaign": null,
+    "actor": null,
+    "sources": [
+      {
+        "url": "https://www.lasillavacia.com/detector-de-mentiras/falso/paginas-falsas-promocionan-en-facebook-supuestos-subsidios-del-gobierno/",
+        "publisher": "La Silla Vacía (Detector de Mentiras)",
+        "date": "2025-10-09",
+        "kind": "news"
+      }
+    ],
+    "evidence": {
+      "description": "La Silla Vacía documenta este dominio como destino de publicaciones de Facebook de cuentas anónimas que ofrecen subsidios; el formulario pide nombre, edad y subsidio de interés y redirige a un archivo de Google Drive."
+    },
+    "verification": {
+      "verified_by": "La Silla Vacía (Detector de Mentiras)",
+      "method": "Chequeo periodístico de un medio verificador que cita publicaciones de usuarios/redes; no se visitó el sitio. Es un reporte comunitario recogido por un verificador, sin confirmación de la marca en esta fuente."
+    },
+    "notes": "La fuente no asigna cada dominio a una publicación concreta. Tres de las cinco cuentas se crearon en septiembre de 2025."
+  },
+  {
+    "id": "cnd-2026-000116",
+    "indicator": "ayudascol.infodinero.site",
+    "indicator_defanged": "ayudascol[.]infodinero[.]site",
+    "indicator_kind": "domain",
+    "domain": "ayudascol.infodinero.site",
+    "type": "phishing",
+    "brand": "prosperidad-social",
+    "brand_name": "Prosperidad Social",
+    "sector": "government",
+    "country": "CO",
+    "status": "reported",
+    "first_seen": "2025-10-09",
+    "reported_at": "2025-10-09",
+    "channel": "social_media",
+    "lure": "Listas falsas de beneficiarios de Renta Ciudadana, Colombia Mayor y Renta Joven en publicaciones de Facebook (una con pauta)",
+    "data_targeted": [
+      "personal_id"
+    ],
+    "infrastructure": {
+      "ip": null,
+      "hosting": null,
+      "registrar": null,
+      "tld": "site",
+      "created_at": null
+    },
+    "campaign": null,
+    "actor": null,
+    "sources": [
+      {
+        "url": "https://www.lasillavacia.com/detector-de-mentiras/falso/paginas-falsas-promocionan-en-facebook-supuestos-subsidios-del-gobierno/",
+        "publisher": "La Silla Vacía (Detector de Mentiras)",
+        "date": "2025-10-09",
+        "kind": "news"
+      }
+    ],
+    "evidence": {
+      "description": "La Silla Vacía documenta este dominio como destino de publicaciones de Facebook de cuentas anónimas que ofrecen subsidios; el formulario pide nombre, edad y subsidio de interés y redirige a un archivo de Google Drive."
+    },
+    "verification": {
+      "verified_by": "La Silla Vacía (Detector de Mentiras)",
+      "method": "Chequeo periodístico de un medio verificador que cita publicaciones de usuarios/redes; no se visitó el sitio. Es un reporte comunitario recogido por un verificador, sin confirmación de la marca en esta fuente."
+    },
+    "notes": "La fuente no asigna cada dominio a una publicación concreta. Tres de las cinco cuentas se crearon en septiembre de 2025."
+  },
+  {
+    "id": "cnd-2026-000117",
+    "indicator": "prosperidadco.sepeonline.site",
+    "indicator_defanged": "prosperidadco[.]sepeonline[.]site",
+    "indicator_kind": "domain",
+    "domain": "prosperidadco.sepeonline.site",
+    "type": "phishing",
+    "brand": "prosperidad-social",
+    "brand_name": "Prosperidad Social",
+    "sector": "government",
+    "country": "CO",
+    "status": "reported",
+    "first_seen": "2025-10-09",
+    "reported_at": "2025-10-09",
+    "channel": "social_media",
+    "lure": "Listas falsas de beneficiarios de Renta Ciudadana, Colombia Mayor y Renta Joven en publicaciones de Facebook (una con pauta)",
+    "data_targeted": [
+      "personal_id"
+    ],
+    "infrastructure": {
+      "ip": null,
+      "hosting": null,
+      "registrar": null,
+      "tld": "site",
+      "created_at": null
+    },
+    "campaign": null,
+    "actor": null,
+    "sources": [
+      {
+        "url": "https://www.lasillavacia.com/detector-de-mentiras/falso/paginas-falsas-promocionan-en-facebook-supuestos-subsidios-del-gobierno/",
+        "publisher": "La Silla Vacía (Detector de Mentiras)",
+        "date": "2025-10-09",
+        "kind": "news"
+      }
+    ],
+    "evidence": {
+      "description": "La Silla Vacía documenta este dominio como destino de publicaciones de Facebook de cuentas anónimas que ofrecen subsidios; el formulario pide nombre, edad y subsidio de interés y redirige a un archivo de Google Drive."
+    },
+    "verification": {
+      "verified_by": "La Silla Vacía (Detector de Mentiras)",
+      "method": "Chequeo periodístico de un medio verificador que cita publicaciones de usuarios/redes; no se visitó el sitio. Es un reporte comunitario recogido por un verificador, sin confirmación de la marca en esta fuente."
+    },
+    "notes": "La fuente no asigna cada dominio a una publicación concreta. Tres de las cinco cuentas se crearon en septiembre de 2025."
+  },
+  {
+    "id": "cnd-2026-000118",
+    "indicator": "aportefamilia.com",
+    "indicator_defanged": "aportefamilia[.]com",
+    "indicator_kind": "domain",
+    "domain": "aportefamilia.com",
+    "type": "phishing",
+    "brand": "prosperidad-social",
+    "brand_name": "Prosperidad Social",
+    "sector": "government",
+    "country": "CO",
+    "status": "reported",
+    "first_seen": "2026-03-12",
+    "reported_at": "2026-03-12",
+    "channel": "whatsapp",
+    "lure": "Falso \"bono mujer\" de $850.000 en cadena de WhatsApp",
+    "data_targeted": null,
+    "infrastructure": {
+      "ip": null,
+      "hosting": null,
+      "registrar": null,
+      "tld": "com",
+      "created_at": null
+    },
+    "campaign": null,
+    "actor": null,
+    "sources": [
+      {
+        "url": "https://www.lasillavacia.com/detector-de-mentiras/falso/otra-vez-gobierno-petro-no-esta-entregando-bono-mujer-de-850-000/",
+        "publisher": "La Silla Vacía (Detector de Mentiras)",
+        "date": "2026-03-12",
+        "kind": "news"
+      }
+    ],
+    "evidence": {
+      "description": "La Silla Vacía cita la alerta de Prosperidad Social del 10 de marzo de 2026 y el enlace aportefamilia.com/colombia de la cadena de WhatsApp; ya no mostraba información al verificarlo."
+    },
+    "verification": {
+      "verified_by": "La Silla Vacía (Detector de Mentiras)",
+      "method": "Chequeo periodístico de un medio verificador que cita publicaciones de usuarios/redes; no se visitó el sitio. Es un reporte comunitario recogido por un verificador, sin confirmación de la marca en esta fuente. La alerta de la entidad (Prosperidad Social) es citada por la fuente."
+    },
+    "notes": "La fuente escribe aportefamilia.com/colombia; se bloquea el dominio. Sin dato de qué pide el sitio."
+  },
+  {
+    "id": "cnd-2026-000119",
+    "indicator": "bonomujergov.co",
+    "indicator_defanged": "bonomujergov[.]co",
+    "indicator_kind": "domain",
+    "domain": "bonomujergov.co",
+    "type": "phishing",
+    "brand": "prosperidad-social",
+    "brand_name": "Prosperidad Social",
+    "sector": "government",
+    "country": "CO",
+    "status": "reported",
+    "first_seen": "2026-03-12",
+    "reported_at": "2026-03-12",
+    "channel": "unknown",
+    "lure": "Falso \"bono mujer\" de $850.000 con dominio que simula ser oficial",
+    "data_targeted": null,
+    "infrastructure": {
+      "ip": null,
+      "hosting": null,
+      "registrar": null,
+      "tld": "co",
+      "created_at": null
+    },
+    "campaign": null,
+    "actor": null,
+    "sources": [
+      {
+        "url": "https://www.lasillavacia.com/detector-de-mentiras/falso/otra-vez-gobierno-petro-no-esta-entregando-bono-mujer-de-850-000/",
+        "publisher": "La Silla Vacía (Detector de Mentiras)",
+        "date": "2026-03-12",
+        "kind": "news"
+      }
+    ],
+    "evidence": {
+      "description": "La Silla Vacía lista este dominio como uno de los usados \"en el pasado\" para el mismo falso bono."
+    },
+    "verification": {
+      "verified_by": "La Silla Vacía (Detector de Mentiras)",
+      "method": "Chequeo periodístico de un medio verificador que cita publicaciones de usuarios/redes; no se visitó el sitio. Es un reporte comunitario recogido por un verificador, sin confirmación de la marca en esta fuente."
+    },
+    "notes": "La fuente no da fecha ni canal de este dominio; puede estar inactivo. first_seen es la fecha del artículo."
+  },
+  {
+    "id": "cnd-2026-000120",
+    "indicator": "colombiabonomujer.org",
+    "indicator_defanged": "colombiabonomujer[.]org",
+    "indicator_kind": "domain",
+    "domain": "colombiabonomujer.org",
+    "type": "phishing",
+    "brand": "prosperidad-social",
+    "brand_name": "Prosperidad Social",
+    "sector": "government",
+    "country": "CO",
+    "status": "reported",
+    "first_seen": "2026-03-12",
+    "reported_at": "2026-03-12",
+    "channel": "unknown",
+    "lure": "Falso \"bono mujer\" de $850.000 con dominio que simula ser oficial",
+    "data_targeted": null,
+    "infrastructure": {
+      "ip": null,
+      "hosting": null,
+      "registrar": null,
+      "tld": "org",
+      "created_at": null
+    },
+    "campaign": null,
+    "actor": null,
+    "sources": [
+      {
+        "url": "https://www.lasillavacia.com/detector-de-mentiras/falso/otra-vez-gobierno-petro-no-esta-entregando-bono-mujer-de-850-000/",
+        "publisher": "La Silla Vacía (Detector de Mentiras)",
+        "date": "2026-03-12",
+        "kind": "news"
+      }
+    ],
+    "evidence": {
+      "description": "La Silla Vacía lista este dominio como uno de los usados \"en el pasado\" para el mismo falso bono."
+    },
+    "verification": {
+      "verified_by": "La Silla Vacía (Detector de Mentiras)",
+      "method": "Chequeo periodístico de un medio verificador que cita publicaciones de usuarios/redes; no se visitó el sitio. Es un reporte comunitario recogido por un verificador, sin confirmación de la marca en esta fuente."
+    },
+    "notes": "La fuente no da fecha ni canal de este dominio; puede estar inactivo. first_seen es la fecha del artículo."
   },
   {
     "id": "cnd-2026-000026",
@@ -2177,6 +2842,264 @@
       "method": "Informe de investigación de un proveedor de seguridad con lista de indicadores; no se visitó el sitio."
     },
     "notes": "Marca nombrada en el informe. Fecha = publicación del informe; la infraestructura estuvo activa desde noviembre de 2025 según el informe. El informe lista 4 IP de alojamiento (entre otras, AS de Proton66) sin asociarlas a cada dominio."
+  },
+  {
+    "id": "cnd-2026-000102",
+    "indicator": "ecoledepeinturedf.shop",
+    "indicator_defanged": "ecoledepeinturedf[.]shop",
+    "indicator_kind": "domain",
+    "domain": "ecoledepeinturedf.shop",
+    "type": "phishing",
+    "brand": "unknown",
+    "brand_name": null,
+    "sector": null,
+    "country": "CO",
+    "status": "reported",
+    "first_seen": "2024-06-13",
+    "reported_at": "2024-06-13",
+    "channel": "social_media",
+    "lure": "Videos falsos con Petro y Manuel Elkin Patarroyo que prometen cura de diabetes con descuento por decreto",
+    "data_targeted": null,
+    "infrastructure": {
+      "ip": null,
+      "hosting": null,
+      "registrar": null,
+      "tld": "shop",
+      "created_at": null
+    },
+    "campaign": null,
+    "actor": null,
+    "sources": [
+      {
+        "url": "https://www.lasillavacia.com/detector-de-mentiras/con-desinformacion-e-ia-asi-opera-un-nuevo-modelo-de-estafa-en-facebook/",
+        "publisher": "La Silla Vacía (Detector de Mentiras)",
+        "date": "2024-06-13",
+        "kind": "news"
+      }
+    ],
+    "evidence": {
+      "description": "La Silla Vacía lista este dominio como enlace de publicaciones de Facebook con el video manipulado sobre una supuesta cura de la diabetes; el enlace ya no cargaba cuando se verificó."
+    },
+    "verification": {
+      "verified_by": "La Silla Vacía (Detector de Mentiras)",
+      "method": "Chequeo periodístico de un medio verificador que cita publicaciones de usuarios/redes; no se visitó el sitio. Es un reporte comunitario recogido por un verificador, sin confirmación de la marca en esta fuente."
+    },
+    "notes": "La marca suplantada son personas y medios (Caracol, Telemundo), no una empresa concreta, por eso brand=unknown. El artículo no pudo verificar qué datos pedía el sitio."
+  },
+  {
+    "id": "cnd-2026-000103",
+    "indicator": "artistesitaliensafa.shop",
+    "indicator_defanged": "artistesitaliensafa[.]shop",
+    "indicator_kind": "domain",
+    "domain": "artistesitaliensafa.shop",
+    "type": "phishing",
+    "brand": "unknown",
+    "brand_name": null,
+    "sector": null,
+    "country": "CO",
+    "status": "reported",
+    "first_seen": "2024-06-13",
+    "reported_at": "2024-06-13",
+    "channel": "social_media",
+    "lure": "Videos falsos con Petro y Manuel Elkin Patarroyo que prometen cura de diabetes con descuento por decreto",
+    "data_targeted": null,
+    "infrastructure": {
+      "ip": null,
+      "hosting": null,
+      "registrar": null,
+      "tld": "shop",
+      "created_at": null
+    },
+    "campaign": null,
+    "actor": null,
+    "sources": [
+      {
+        "url": "https://www.lasillavacia.com/detector-de-mentiras/con-desinformacion-e-ia-asi-opera-un-nuevo-modelo-de-estafa-en-facebook/",
+        "publisher": "La Silla Vacía (Detector de Mentiras)",
+        "date": "2024-06-13",
+        "kind": "news"
+      }
+    ],
+    "evidence": {
+      "description": "La Silla Vacía lista este dominio como enlace de publicaciones de Facebook con el video manipulado sobre una supuesta cura de la diabetes; el enlace ya no cargaba cuando se verificó."
+    },
+    "verification": {
+      "verified_by": "La Silla Vacía (Detector de Mentiras)",
+      "method": "Chequeo periodístico de un medio verificador que cita publicaciones de usuarios/redes; no se visitó el sitio. Es un reporte comunitario recogido por un verificador, sin confirmación de la marca en esta fuente."
+    },
+    "notes": "La marca suplantada son personas y medios (Caracol, Telemundo), no una empresa concreta, por eso brand=unknown. El artículo no pudo verificar qué datos pedía el sitio."
+  },
+  {
+    "id": "cnd-2026-000104",
+    "indicator": "reformesculturel.shop",
+    "indicator_defanged": "reformesculturel[.]shop",
+    "indicator_kind": "domain",
+    "domain": "reformesculturel.shop",
+    "type": "phishing",
+    "brand": "unknown",
+    "brand_name": null,
+    "sector": null,
+    "country": "CO",
+    "status": "reported",
+    "first_seen": "2024-06-13",
+    "reported_at": "2024-06-13",
+    "channel": "social_media",
+    "lure": "Videos falsos con Petro y Manuel Elkin Patarroyo que prometen cura de diabetes con descuento por decreto",
+    "data_targeted": null,
+    "infrastructure": {
+      "ip": null,
+      "hosting": null,
+      "registrar": null,
+      "tld": "shop",
+      "created_at": null
+    },
+    "campaign": null,
+    "actor": null,
+    "sources": [
+      {
+        "url": "https://www.lasillavacia.com/detector-de-mentiras/con-desinformacion-e-ia-asi-opera-un-nuevo-modelo-de-estafa-en-facebook/",
+        "publisher": "La Silla Vacía (Detector de Mentiras)",
+        "date": "2024-06-13",
+        "kind": "news"
+      }
+    ],
+    "evidence": {
+      "description": "La Silla Vacía lista este dominio como enlace de publicaciones de Facebook con el video manipulado sobre una supuesta cura de la diabetes; el enlace ya no cargaba cuando se verificó."
+    },
+    "verification": {
+      "verified_by": "La Silla Vacía (Detector de Mentiras)",
+      "method": "Chequeo periodístico de un medio verificador que cita publicaciones de usuarios/redes; no se visitó el sitio. Es un reporte comunitario recogido por un verificador, sin confirmación de la marca en esta fuente."
+    },
+    "notes": "La marca suplantada son personas y medios (Caracol, Telemundo), no una empresa concreta, por eso brand=unknown. El artículo no pudo verificar qué datos pedía el sitio."
+  },
+  {
+    "id": "cnd-2026-000105",
+    "indicator": "modelozhashtak.shop",
+    "indicator_defanged": "modelozhashtak[.]shop",
+    "indicator_kind": "domain",
+    "domain": "modelozhashtak.shop",
+    "type": "phishing",
+    "brand": "unknown",
+    "brand_name": null,
+    "sector": null,
+    "country": "CO",
+    "status": "reported",
+    "first_seen": "2024-06-13",
+    "reported_at": "2024-06-13",
+    "channel": "social_media",
+    "lure": "Videos falsos con Petro y Manuel Elkin Patarroyo que prometen cura de diabetes con descuento por decreto",
+    "data_targeted": null,
+    "infrastructure": {
+      "ip": null,
+      "hosting": null,
+      "registrar": null,
+      "tld": "shop",
+      "created_at": null
+    },
+    "campaign": null,
+    "actor": null,
+    "sources": [
+      {
+        "url": "https://www.lasillavacia.com/detector-de-mentiras/con-desinformacion-e-ia-asi-opera-un-nuevo-modelo-de-estafa-en-facebook/",
+        "publisher": "La Silla Vacía (Detector de Mentiras)",
+        "date": "2024-06-13",
+        "kind": "news"
+      }
+    ],
+    "evidence": {
+      "description": "La Silla Vacía lista este dominio como enlace de publicaciones de Facebook con el video manipulado sobre una supuesta cura de la diabetes; el enlace ya no cargaba cuando se verificó."
+    },
+    "verification": {
+      "verified_by": "La Silla Vacía (Detector de Mentiras)",
+      "method": "Chequeo periodístico de un medio verificador que cita publicaciones de usuarios/redes; no se visitó el sitio. Es un reporte comunitario recogido por un verificador, sin confirmación de la marca en esta fuente."
+    },
+    "notes": "La marca suplantada son personas y medios (Caracol, Telemundo), no una empresa concreta, por eso brand=unknown. El artículo no pudo verificar qué datos pedía el sitio."
+  },
+  {
+    "id": "cnd-2026-000106",
+    "indicator": "ad.gettopdealthree.shop",
+    "indicator_defanged": "ad[.]gettopdealthree[.]shop",
+    "indicator_kind": "domain",
+    "domain": "ad.gettopdealthree.shop",
+    "type": "phishing",
+    "brand": "unknown",
+    "brand_name": null,
+    "sector": null,
+    "country": "CO",
+    "status": "reported",
+    "first_seen": "2024-06-07",
+    "reported_at": "2024-06-07",
+    "channel": "social_media",
+    "lure": "Anuncio de Facebook con un noticiero falso (Noticias Uno) y Patarroyo que vende un supuesto remedio para la hipertensión con 50% de descuento",
+    "data_targeted": null,
+    "infrastructure": {
+      "ip": null,
+      "hosting": null,
+      "registrar": null,
+      "tld": "shop",
+      "created_at": null
+    },
+    "campaign": null,
+    "actor": null,
+    "sources": [
+      {
+        "url": "https://www.lasillavacia.com/detector-de-mentiras/con-desinformacion-e-ia-asi-opera-un-nuevo-modelo-de-estafa-en-facebook/",
+        "publisher": "La Silla Vacía (Detector de Mentiras)",
+        "date": "2024-06-13",
+        "kind": "news"
+      }
+    ],
+    "evidence": {
+      "description": "La Silla Vacía documenta un anuncio de Facebook del 7 de junio de 2024 cuyo enlace lleva a este host con un formulario de pedido de un medicamento."
+    },
+    "verification": {
+      "verified_by": "La Silla Vacía (Detector de Mentiras)",
+      "method": "Chequeo periodístico de un medio verificador que cita publicaciones de usuarios/redes; no se visitó el sitio. Es un reporte comunitario recogido por un verificador, sin confirmación de la marca en esta fuente."
+    },
+    "notes": "La fuente escribe el host completo ad.gettopdealthree.shop. first_seen es la fecha del anuncio (2024-06-07); reported_at es la del artículo. Marca unknown: suplanta a un noticiero y a una figura pública."
+  },
+  {
+    "id": "cnd-2026-000112",
+    "indicator": "trejo-inversanto.com",
+    "indicator_defanged": "trejo-inversanto[.]com",
+    "indicator_kind": "domain",
+    "domain": "trejo-inversanto.com",
+    "type": "phishing",
+    "brand": "unknown",
+    "brand_name": null,
+    "sector": null,
+    "country": "CO",
+    "status": "reported",
+    "first_seen": "2026-07-30",
+    "reported_at": "2026-07-30",
+    "channel": "social_media",
+    "lure": "Supuesta plataforma de trading de criptomonedas promocionada por la página falsa de El Tiempo",
+    "data_targeted": null,
+    "infrastructure": {
+      "ip": null,
+      "hosting": null,
+      "registrar": null,
+      "tld": "com",
+      "created_at": null
+    },
+    "campaign": null,
+    "actor": null,
+    "sources": [
+      {
+        "url": "https://colombiacheck.com/chequeos/cuidado-con-la-pagina-falsa-que-suplanta-el-tiempo-para-promocionar-una-supuesta",
+        "publisher": "Colombiacheck",
+        "date": "2026-07-30",
+        "kind": "news"
+      }
+    ],
+    "evidence": {
+      "description": "Colombiacheck indica que la página falsa promueve la plataforma trejo-inversanto.com."
+    },
+    "verification": {
+      "verified_by": "Colombiacheck",
+      "method": "Verificación periodística (Colombiacheck) a partir de la publicación de Facebook pautada y su archivo; el sitio no se visitó. Reporte comunitario recogido por un verificador."
+    },
+    "notes": "Marca unknown: es una plataforma de inversión fraudulenta, no suplanta una marca concreta."
   },
   {
     "id": "cnd-2026-000051",

@@ -1,0 +1,35 @@
+id: cnd-2026-000111
+indicator: actorwavly.com
+indicator_defanged: actorwavly[.]com
+indicator_kind: domain
+domain: actorwavly.com
+type: phishing
+brand: el-tiempo
+brand_name: El Tiempo (suplantado)
+sector: other
+country: CO
+status: reported
+first_seen: '2026-07-30'
+reported_at: '2026-07-30'
+channel: social_media
+lure: Falsa nota de El Tiempo/Noticias RCN con una entrevista inventada de Coronell que promueve una plataforma de inversión (imágenes generadas con IA)
+data_targeted: null
+infrastructure:
+  ip: null
+  hosting: null
+  registrar: null
+  tld: com
+  created_at: null
+campaign: null
+actor: null
+sources:
+- url: https://colombiacheck.com/chequeos/cuidado-con-la-pagina-falsa-que-suplanta-el-tiempo-para-promocionar-una-supuesta
+  publisher: Colombiacheck
+  date: '2026-07-30'
+  kind: news
+evidence:
+  description: Colombiacheck identifica actorwavly.com como página falsa que imita a El Tiempo, difundida con una publicación pautada en Facebook el 17-20 de abril de 2026; su único botón lleva a un formulario de nombre y celular.
+verification:
+  verified_by: Colombiacheck
+  method: Verificación periodística (Colombiacheck) a partir de la publicación de Facebook pautada y su archivo; el sitio no se visitó. Reporte comunitario recogido por un verificador.
+notes: 'Fecha de la fuente: 2026-07-30 (el desmentido de Noticias RCN fue el 18 de abril). first_seen se deja en la fecha de la fuente.'

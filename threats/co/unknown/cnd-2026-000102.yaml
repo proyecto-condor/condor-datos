@@ -1,0 +1,35 @@
+id: cnd-2026-000102
+indicator: ecoledepeinturedf.shop
+indicator_defanged: ecoledepeinturedf[.]shop
+indicator_kind: domain
+domain: ecoledepeinturedf.shop
+type: phishing
+brand: unknown
+brand_name: null
+sector: null
+country: CO
+status: reported
+first_seen: '2024-06-13'
+reported_at: '2024-06-13'
+channel: social_media
+lure: Videos falsos con Petro y Manuel Elkin Patarroyo que prometen cura de diabetes con descuento por decreto
+data_targeted: null
+infrastructure:
+  ip: null
+  hosting: null
+  registrar: null
+  tld: shop
+  created_at: null
+campaign: null
+actor: null
+sources:
+- url: https://www.lasillavacia.com/detector-de-mentiras/con-desinformacion-e-ia-asi-opera-un-nuevo-modelo-de-estafa-en-facebook/
+  publisher: La Silla Vacía (Detector de Mentiras)
+  date: '2024-06-13'
+  kind: news
+evidence:
+  description: La Silla Vacía lista este dominio como enlace de publicaciones de Facebook con el video manipulado sobre una supuesta cura de la diabetes; el enlace ya no cargaba cuando se verificó.
+verification:
+  verified_by: La Silla Vacía (Detector de Mentiras)
+  method: Chequeo periodístico de un medio verificador que cita publicaciones de usuarios/redes; no se visitó el sitio. Es un reporte comunitario recogido por un verificador, sin confirmación de la marca en esta fuente.
+notes: La marca suplantada son personas y medios (Caracol, Telemundo), no una empresa concreta, por eso brand=unknown. El artículo no pudo verificar qué datos pedía el sitio.
