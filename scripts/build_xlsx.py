@@ -1,6 +1,7 @@
-"""Consolidates every threat and brand record into one Excel workbook.
+"""Consolidates the threats and brands of one country into an Excel workbook.
 
-Usage: python scripts/build_xlsx.py <output.xlsx>
+Usage: python scripts/build_xlsx.py <country> <output.xlsx> [version]
+Example: python scripts/build_xlsx.py co condor-datos-co.xlsx v1.2.0
 """
 import glob
 import sys
@@ -103,15 +104,18 @@ def brands_sheet(book, brands, threats):
     sheet.auto_filter.ref = sheet.dimensions
 
 
-def summary_sheet(book, threats, version):
+COUNTRY_NAMES = {"CO": "Colombia", "EC": "Ecuador"}
+
+
+def summary_sheet(book, threats, version, country):
     sheet = book.create_sheet("Resumen", 0)
     sheet.column_dimensions["A"].width, sheet.column_dimensions["B"].width = 34, 12
-    sheet.append(["Proyecto Cóndor · condor-datos", version])
+    sheet.append([f"Proyecto Cóndor · condor-datos · {COUNTRY_NAMES.get(country, country)}", version])
     sheet["A1"].font = Font(bold=True, size=14)
     sheet.append(["Generado", date.today().isoformat()])
     sheet.append(["Casos", len(threats)])
     sheet.append(["Dominios bloqueables", len({t["domain"] for t in threats if t["status"] in ("reported", "confirmed")})])
-    for title, key in [("Por país", "country"), ("Por estado", "status"), ("Por tipo", "type"), ("Por sector", "sector"), ("Por canal", "channel")]:
+    for title, key in [("Por estado", "status"), ("Por tipo", "type"), ("Por sector", "sector"), ("Por canal", "channel")]:
         sheet.append([])
         sheet.append([title])
         sheet.cell(row=sheet.max_row, column=1).font = Font(bold=True)
@@ -122,16 +126,16 @@ def summary_sheet(book, threats, version):
 
 
 def main():
-    output = sys.argv[1]
-    version = sys.argv[2] if len(sys.argv) > 2 else ""
-    threats = sorted(load("threats/**/cnd-*.yaml"), key=lambda t: (t["country"], t["brand"], t["id"]))
-    brands = sorted(load("brands/*.yaml"), key=lambda b: b.get("slug") or "")
+    country, output = sys.argv[1].upper(), sys.argv[2]
+    version = sys.argv[3] if len(sys.argv) > 3 else ""
+    threats = sorted(load(f"threats/{country.lower()}/**/cnd-*.yaml"), key=lambda t: (t["brand"], t["id"]))
+    brands = sorted((b for b in load("brands/*.yaml") if country in (b.get("countries") or [])), key=lambda b: b.get("slug") or "")
     book = Workbook()
     threats_sheet(book, threats)
     brands_sheet(book, brands, threats)
-    summary_sheet(book, threats, version)
+    summary_sheet(book, threats, version, country)
     book.save(output)
-    print(f"{output}: {len(threats)} casos, {len(brands)} marcas")
+    print(f"{output}: {country}, {len(threats)} casos, {len(brands)} marcas")
 
 
 if __name__ == "__main__":

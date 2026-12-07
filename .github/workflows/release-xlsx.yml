@@ -1,4 +1,4 @@
-name: Excel de casos en cada tag
+name: Excel de casos por país en cada tag
 
 on:
   push:
@@ -30,8 +30,13 @@ jobs:
       - name: Instalar dependencias
         run: pip install pyyaml openpyxl
 
-      - name: Construir el Excel
-        run: python scripts/build_xlsx.py "condor-datos-$TAG.xlsx" "$TAG"
+      # Stable file names so the README can link to releases/latest/download/condor-datos-<country>.xlsx.
+      - name: Construir un Excel por país
+        run: |
+          for dir in threats/*/; do
+            country=$(basename "$dir")
+            python scripts/build_xlsx.py "$country" "condor-datos-$country.xlsx" "$TAG"
+          done
 
       # The release may be created right after the tag by the release tooling; wait for it before creating one.
       - name: Asegurar la release del tag
@@ -42,5 +47,5 @@ jobs:
           done
           gh release create "$TAG" --title "$TAG" --generate-notes
 
-      - name: Adjuntar el Excel
-        run: gh release upload "$TAG" "condor-datos-$TAG.xlsx" --clobber
+      - name: Adjuntar los Excel
+        run: gh release upload "$TAG" condor-datos-*.xlsx --clobber

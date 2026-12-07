@@ -17,9 +17,16 @@ Los archivos que consumen proveedores de internet, bancos e investigadores.
 - Un registro en `false_positive` sale de `domains.txt` en el mismo exporte en que se resuelve la apelación y se conserva en `threats.json` ([ADR 0005](../docs/adr/0005-apelaciones-y-falsos-positivos.md)).
 - `status: reported` significa "una fuente pública lo señala", no "verificado por nosotros". Quien bloquea a sus usuarios decide qué estados acepta ([ADR 0006](../docs/adr/0006-fuentes-estados-y-fechas.md)).
 
-## Excel por versión
+## Excel por país
 
-Cada tag `v*` de este repositorio publica una release con **`condor-datos-<tag>.xlsx`** adjunto: todos los casos, las marcas y un resumen ([`scripts/build_xlsx.py`](../scripts/build_xlsx.py)). Descárgalo en [Releases](https://github.com/proyecto-condor/condor-datos/releases).
+Cada tag `v*` publica una release con un Excel por país ([`scripts/build_xlsx.py`](../scripts/build_xlsx.py)). El del último tag siempre está en la misma dirección:
+
+| País | Descarga |
+|---|---|
+| 🇨🇴 Colombia | [`condor-datos-co.xlsx`](https://github.com/proyecto-condor/condor-datos/releases/latest/download/condor-datos-co.xlsx) |
+| 🇪🇨 Ecuador | [`condor-datos-ec.xlsx`](https://github.com/proyecto-condor/condor-datos/releases/latest/download/condor-datos-ec.xlsx) |
+
+Versiones anteriores: [Releases](https://github.com/proyecto-condor/condor-datos/releases).
 
 ## Planeado
 
