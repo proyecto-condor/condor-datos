@@ -1,0 +1,35 @@
+id: cnd-2026-000052
+indicator: "https://coopatuntaqui.com/"
+indicator_defanged: "hxxps://coopatuntaqui[.]com/"
+indicator_kind: url
+domain: "coopatuntaqui.com"
+type: phishing
+brand: cooperativa-atuntaqui
+brand_name: "Cooperativa de Ahorro y Crédito Atuntaqui"
+sector: cooperative
+country: EC
+status: confirmed
+first_seen: "2022-03-04"
+reported_at: "2022-03-04"
+channel: email
+lure: "Solicitud de crédito en un enlace que suplanta a la cooperativa"
+data_targeted: [personal_id]
+infrastructure:
+  ip: ["104.21.6.36", "172.67.154.203"]
+  hosting: null
+  registrar: null
+  tld: "com"
+  created_at: null
+campaign: null
+actor: null
+sources:
+  - url: "https://www.ecucert.gob.ec/wp-content/uploads/2022/04/EC-2022-43-Aviso-de-seguridad-Campana-de-phishing-Cooperativa-Atuntaqui-1.pdf"
+    publisher: "EcuCERT (ARCOTEL), alerta EC-2022-43"
+    date: "2022-03-04"
+    kind: csirt
+evidence:
+  description: "El EcuCERT advierte de una campaña por correo que lleva a un enlace que suplanta la página de la Cooperativa de Ahorro y Crédito Atuntaqui y pide datos personales para una supuesta solicitud de crédito. El boletín también lista las IP 104.21.6.36 y 172.67.154.203."
+verification:
+  verified_by: "EcuCERT (ARCOTEL)"
+  method: "Alerta oficial EC-2022-43 de un CSIRT nacional, con indicadores de compromiso."
+notes: "Alerta de 2022: es probable que el sitio ya no esté activo. Las IP del boletín parecen de un proveedor de CDN compartido, por lo que no deben bloquearse por sí solas."

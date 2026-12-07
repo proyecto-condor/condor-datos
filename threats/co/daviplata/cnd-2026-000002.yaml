@@ -1,0 +1,35 @@
+id: cnd-2026-000002
+indicator: "daviplata-seguridad.net"
+indicator_defanged: "daviplata-seguridad[.]net"
+indicator_kind: domain
+domain: "daviplata-seguridad.net"
+type: phishing
+brand: daviplata
+brand_name: "Daviplata"
+sector: wallet
+country: CO
+status: reported
+first_seen: "2025-07-09"
+reported_at: "2025-07-09"
+channel: unknown
+lure: null
+data_targeted: null
+infrastructure:
+  ip: null
+  hosting: null
+  registrar: null
+  tld: "net"
+  created_at: null
+campaign: null
+actor: null
+sources:
+  - url: "https://www.noticiasrcn.com/economia/links-mas-peligrosos-en-colombia-asi-son-las-estafas-digitales-910585"
+    publisher: "Noticias RCN"
+    date: "2025-07-09"
+    kind: news
+evidence:
+  description: "Noticias RCN lista este dominio como ejemplo de enlace sospechoso en estafas bancarias en Colombia (9 de julio de 2025). El artículo no confirma la marca de forma explícita."
+verification:
+  verified_by: "Noticias RCN"
+  method: "Lectura de la nota periodística; no se visitó el sitio."
+notes: "La marca se infiere del nombre del dominio; la fuente no la declara. El artículo los presenta como 'ejemplos', no como un reporte oficial."

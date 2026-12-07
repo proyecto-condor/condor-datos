@@ -1,0 +1,37 @@
+id: cnd-2026-000049
+indicator: "edificiobaldeares.linkpc.net"
+indicator_defanged: "edificiobaldeares[.]linkpc[.]net"
+indicator_kind: domain
+domain: "edificiobaldeares.linkpc.net"
+type: malware
+brand: dian
+brand_name: "DIAN"
+sector: government
+country: CO
+status: reported
+first_seen: "2024-09-05"
+reported_at: "2024-09-05"
+channel: email
+lure: "Falso aviso de embargo de la DIAN"
+data_targeted: [credentials]
+infrastructure:
+  ip: null
+  hosting: "Servicio de dominios dinámicos linkpc.net"
+  registrar: null
+  tld: "net"
+  created_at: null
+campaign: "BlotchyQuasar"
+actor: "BlindEagle"
+sources:
+  - url: "https://zscaler.com/blogs/security-research/blindeagle-targets-colombian-insurance-sector-blotchyquasar"
+    publisher: "Zscaler ThreatLabz"
+    date: "2024-09-05"
+    kind: vendor_research
+evidence:
+  description: "Zscaler ThreatLabz lo lista como dominio C2 de BlotchyQuasar en una campaña de BlindEagle que usa un falso aviso de embargo de la DIAN y apunta a empleados del sector asegurador colombiano; el malware registra credenciales de bancos y servicios de pago de Colombia y Ecuador."
+  sha256:
+    - "ec2dd6753e42f0e0b173a98f074aa41d2640390c163ae77999eb6c10ff7e2ebd"
+verification:
+  verified_by: "Zscaler ThreatLabz"
+  method: "Análisis técnico de una muestra; se leyó el informe, no se descargó ninguna muestra."
+notes: "Es infraestructura del atacante (C2), no una página que suplante a la DIAN. El hash corresponde a la muestra de BlotchyQuasar del informe; la relación exacta con este dominio la da el informe de Zscaler."

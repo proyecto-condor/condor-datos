@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/proyecto-condor/condor-datos/blob/main/schema/brand.schema.json",
+  "title": "Marca suplantada",
+  "description": "Una marca, entidad o programa que los delincuentes suplantan. Vive en brands/<slug>.yaml.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["slug", "name", "sector", "countries", "official_domains"],
+  "properties": {
+    "slug": {
+      "description": "Igual al nombre del archivo y al campo brand de las amenazas.",
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "name": { "type": "string", "minLength": 1 },
+    "sector": {
+      "enum": ["bank", "wallet", "cooperative", "finance", "payments", "insurance", "health", "utility", "telecom", "government", "retail", "other"]
+    },
+    "countries": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": { "enum": ["CO", "EC"] }
+    },
+    "official_domains": {
+      "description": "Dominios legítimos de la marca. Nunca se bloquean. Vacío si todavía no hay una fuente pública que los confirme.",
+      "type": "array",
+      "uniqueItems": true,
+      "items": { "type": "string", "pattern": "^[a-z0-9.-]+$" }
+    },
+    "official_domains_sources": {
+      "description": "Fuentes públicas (https) donde la marca o una autoridad indica sus dominios oficiales.",
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string", "format": "uri", "pattern": "^https://" }
+    },
+    "security_contact": {
+      "description": "Contacto de seguridad publicado por la marca, o null si no hay uno público.",
+      "oneOf": [
+        { "type": "null" },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["source"],
+          "properties": {
+            "email": { "type": "string", "format": "email" },
+            "url": { "type": "string", "format": "uri" },
+            "source": { "description": "Dónde la marca publica ese contacto.", "type": "string", "format": "uri" }
+          },
+          "anyOf": [{ "required": ["email"] }, { "required": ["url"] }]
+        }
+      ]
+    },
+    "notes": { "type": "string" }
+  },
+  "if": { "properties": { "official_domains": { "minItems": 1 } }, "required": ["official_domains"] },
+  "then": { "required": ["official_domains_sources"] }
+}

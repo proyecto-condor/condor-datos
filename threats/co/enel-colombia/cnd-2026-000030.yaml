@@ -1,0 +1,35 @@
+id: cnd-2026-000030
+indicator: "pagos-enel.st"
+indicator_defanged: "pagos-enel[.]st"
+indicator_kind: domain
+domain: "pagos-enel.st"
+type: phishing
+brand: enel-colombia
+brand_name: "Enel Colombia (antes Codensa)"
+sector: utility
+country: CO
+status: reported
+first_seen: "2026-06-25"
+reported_at: "2026-06-25"
+channel: web
+lure: "Portal falso de pago de facturas de servicios y entidades financieras (PSE y Bre-B)"
+data_targeted: null
+infrastructure:
+  ip: null
+  hosting: null
+  registrar: null
+  tld: "st"
+  created_at: null
+campaign: null
+actor: null
+sources:
+  - url: "https://lumu.io/blog/seo-poisoning-payment-gateway-fraud/amp/"
+    publisher: "Lumu Technologies"
+    date: "2026-06-25"
+    kind: vendor_research
+evidence:
+  description: "Lumu Technologies publica este dominio como indicador de compromiso de una red de portales de pago falsos de servicios públicos y entidades financieras en Colombia, que abusa de PSE y Bre-B (informe publicado el 25 de junio de 2026)."
+verification:
+  verified_by: "Lumu Technologies"
+  method: "Informe de investigación de un proveedor de seguridad con lista de indicadores; no se visitó el sitio."
+notes: "Marca nombrada en el informe. Fecha = publicación del informe; la infraestructura estuvo activa desde noviembre de 2025 según el informe. El informe lista 4 IP de alojamiento (entre otras, AS de Proton66) sin asociarlas a cada dominio."

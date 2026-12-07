@@ -1,0 +1,47 @@
+name: Reportar un sitio de phishing o malware
+description: Propón un caso nuevo para la base abierta. Escribe la URL desactivada.
+labels: ["nuevo-caso"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **No pegues enlaces activos.** Escribe `hxxps://sitio-falso[.]com`. No subas malware, solo su hash SHA-256. No visites el sitio para documentarlo.
+  - type: input
+    id: sitio
+    attributes:
+      label: Sitio (desactivado)
+      placeholder: hxxps://sitio-falso[.]com/login
+    validations:
+      required: true
+  - type: dropdown
+    id: tipo
+    attributes:
+      label: Tipo
+      options: [phishing, malware]
+    validations:
+      required: true
+  - type: input
+    id: marca
+    attributes:
+      label: Marca o entidad suplantada
+    validations:
+      required: true
+  - type: dropdown
+    id: pais
+    attributes:
+      label: País
+      options: [Colombia (CO), Ecuador (EC)]
+    validations:
+      required: true
+  - type: textarea
+    id: fuentes
+    attributes:
+      label: Fuentes públicas
+      description: Enlaces a la alerta, nota o informe donde se menciona el sitio (con fecha). Al menos uno.
+    validations:
+      required: true
+  - type: textarea
+    id: evidencia
+    attributes:
+      label: Evidencia
+      description: Qué se ve en el sitio, o el hash SHA-256 si es malware.

@@ -1,0 +1,411 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/proyecto-condor/condor-datos/blob/main/schema/threat.schema.json",
+  "title": "Amenaza de Proyecto Cóndor",
+  "description": "Un registro por amenaza (phishing o malware). Vive en threats/<pais>/<marca>/<id>.yaml.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "indicator",
+    "indicator_defanged",
+    "indicator_kind",
+    "domain",
+    "type",
+    "brand",
+    "country",
+    "status",
+    "first_seen",
+    "sources",
+    "evidence",
+    "verification",
+    "brand_name",
+    "sector",
+    "reported_at",
+    "channel",
+    "lure",
+    "data_targeted",
+    "infrastructure",
+    "campaign",
+    "actor"
+  ],
+  "properties": {
+    "id": {
+      "description": "Identificador estable. Nunca se reutiliza ni se cambia.",
+      "type": "string",
+      "pattern": "^cnd-[0-9]{4}-[0-9]{6}$"
+    },
+    "indicator": {
+      "description": "Dominio o URL tal como lo lee una máquina: minúsculas, sin desactivar, sin comodines.",
+      "type": "string",
+      "minLength": 3,
+      "pattern": "^[^\\s\\[\\]*]+$",
+      "not": {
+        "pattern": "^hxxp"
+      }
+    },
+    "indicator_defanged": {
+      "description": "El mismo indicador desactivado para texto humano: puntos como [.] y hxxp(s) en lugar de http(s).",
+      "type": "string",
+      "minLength": 3,
+      "pattern": "^[^\\s]+$",
+      "not": {
+        "pattern": "^https?://"
+      }
+    },
+    "indicator_kind": {
+      "description": "domain: bloquea el dominio y sus subdominios. url: solo esa ruta.",
+      "enum": [
+        "domain",
+        "url"
+      ]
+    },
+    "domain": {
+      "description": "El sitio a bloquear en DNS: el dominio del indicador o, si es una URL, su host (ej. mybank.toc.com.ec). Minúsculas, sin puerto ni ruta. Es lo que entra en exports/domains.txt.",
+      "type": "string",
+      "minLength": 3,
+      "pattern": "^[a-z0-9]([a-z0-9-]*[a-z0-9])?(\\.[a-z0-9]([a-z0-9-]*[a-z0-9])?)+$"
+    },
+    "type": {
+      "enum": [
+        "phishing",
+        "malware"
+      ]
+    },
+    "brand": {
+      "description": "Slug de brands/<marca>.yaml, o 'unknown' si la fuente no nombra la marca.",
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "country": {
+      "enum": [
+        "CO",
+        "EC"
+      ]
+    },
+    "status": {
+      "description": "reported: una fuente pública lo señala. confirmed: confirmación oficial (la marca, un CSIRT o una autoridad) o verificación nuestra con evidencia. down: ya no responde. false_positive: era legítimo.",
+      "enum": [
+        "reported",
+        "confirmed",
+        "down",
+        "false_positive"
+      ]
+    },
+    "first_seen": {
+      "description": "Fecha más antigua que conocemos de una fuente pública (AAAA-MM-DD). Puede ser la de publicación de la fuente.",
+      "type": "string",
+      "format": "date",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+    },
+    "confirmed_at": {
+      "type": "string",
+      "format": "date",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+    },
+    "down_at": {
+      "type": "string",
+      "format": "date",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "url",
+          "publisher",
+          "date",
+          "kind"
+        ],
+        "properties": {
+          "url": {
+            "type": "string",
+            "format": "uri",
+            "pattern": "^https://"
+          },
+          "publisher": {
+            "type": "string",
+            "minLength": 1
+          },
+          "date": {
+            "type": "string",
+            "format": "date",
+            "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+          },
+          "kind": {
+            "enum": [
+              "news",
+              "official_alert",
+              "csirt",
+              "community_db",
+              "vendor_research"
+            ]
+          }
+        }
+      }
+    },
+    "evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "description"
+      ],
+      "properties": {
+        "description": {
+          "type": "string",
+          "minLength": 1
+        },
+        "screenshot": {
+          "description": "Ruta relativa dentro del repositorio o URL https. Solo si viene de la fuente y su licencia lo permite.",
+          "type": "string"
+        },
+        "sha256": {
+          "description": "Hashes de archivos maliciosos asociados. Nunca el archivo.",
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "uniqueItems": true
+        }
+      }
+    },
+    "verification": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "verified_by",
+        "method"
+      ],
+      "properties": {
+        "verified_by": {
+          "description": "Quién lo verificó.",
+          "type": "string",
+          "minLength": 1
+        },
+        "method": {
+          "description": "Cómo lo verificó.",
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "appeal": {
+      "description": "Solo cuando status es false_positive: cómo se resolvió la apelación.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "issue",
+        "resolved_at",
+        "resolution"
+      ],
+      "properties": {
+        "issue": {
+          "type": "string",
+          "format": "uri"
+        },
+        "resolved_at": {
+          "type": "string",
+          "format": "date",
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+        },
+        "resolution": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "notes": {
+      "type": "string"
+    },
+    "brand_name": {
+      "description": "Nombre de la empresa o entidad suplantada, como lo escribe la fuente o su nombre oficial. null si la fuente no la nombra.",
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "sector": {
+      "description": "Sector de la marca; igual al de brands/<marca>.yaml. null si la marca es unknown.",
+      "enum": [
+        "bank",
+        "wallet",
+        "cooperative",
+        "finance",
+        "payments",
+        "insurance",
+        "health",
+        "utility",
+        "telecom",
+        "government",
+        "retail",
+        "other",
+        null
+      ]
+    },
+    "reported_at": {
+      "description": "Fecha de publicación de la fuente principal (sources[0]). first_seen es la más antigua que conocemos; reported_at es cuándo se publicó.",
+      "type": "string",
+      "format": "date",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+    },
+    "channel": {
+      "description": "Cómo llegó a las víctimas, según la fuente. unknown si no lo dice.",
+      "enum": [
+        "sms",
+        "whatsapp",
+        "email",
+        "social_media",
+        "search_ads",
+        "web",
+        "unknown"
+      ]
+    },
+    "lure": {
+      "description": "El gancho en una línea. null si la fuente no lo dice.",
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "data_targeted": {
+      "description": "Qué pide o roba. null si la fuente no lo dice.",
+      "type": [
+        "array",
+        "null"
+      ],
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "credentials",
+          "card",
+          "otp",
+          "personal_id",
+          "bank_data",
+          "bank_transfer",
+          "app_install"
+        ]
+      }
+    },
+    "infrastructure": {
+      "description": "Solo lo que una fuente afirma. Cada campo es null si no se sabe.",
+      "type": [
+        "object",
+        "null"
+      ],
+      "additionalProperties": false,
+      "required": [
+        "ip",
+        "hosting",
+        "registrar",
+        "tld",
+        "created_at"
+      ],
+      "properties": {
+        "ip": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "type": "string"
+          }
+        },
+        "hosting": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "registrar": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "tld": {
+          "description": "Sufijo final del dominio.",
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "created_at": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date",
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+        }
+      }
+    },
+    "campaign": {
+      "description": "Campaña, si una fuente la nombra.",
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "actor": {
+      "description": "Actor o grupo, si una fuente lo nombra (ej. BlindEagle).",
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "const": "false_positive"
+          }
+        },
+        "required": [
+          "status"
+        ]
+      },
+      "then": {
+        "required": [
+          "appeal"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "indicator_kind": {
+            "const": "url"
+          }
+        },
+        "required": [
+          "indicator_kind"
+        ]
+      },
+      "then": {
+        "properties": {
+          "indicator": {
+            "pattern": "^https?://"
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "indicator": {
+            "not": {
+              "pattern": "/"
+            }
+          }
+        }
+      }
+    }
+  ]
+}

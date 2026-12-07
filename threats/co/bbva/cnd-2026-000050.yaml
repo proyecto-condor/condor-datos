@@ -1,0 +1,35 @@
+id: cnd-2026-000050
+indicator: "keepz.duckdns.org"
+indicator_defanged: "keepz[.]duckdns[.]org"
+indicator_kind: domain
+domain: "keepz.duckdns.org"
+type: phishing
+brand: bbva
+brand_name: "BBVA"
+sector: bank
+country: CO
+status: reported
+first_seen: "2025-08-25"
+reported_at: "2025-08-25"
+channel: unknown
+lure: "Página falsa de BBVA"
+data_targeted: [credentials]
+infrastructure:
+  ip: null
+  hosting: "Servicio de dominios dinámicos duckdns.org"
+  registrar: null
+  tld: "org"
+  created_at: null
+campaign: "Cluster 4 de TAG-144"
+actor: "TAG-144 (BlindEagle)"
+sources:
+  - url: "https://www.recordedfuture.com/research/tag-144s-persistent-grip-on-south-american-organizations"
+    publisher: "Recorded Future (Insikt Group)"
+    date: "2025-08-25"
+    kind: vendor_research
+evidence:
+  description: "Recorded Future (Insikt Group) documenta que una página de este dominio suplantaba a BBVA, dentro del grupo de actividad TAG-144 (BlindEagle) que también usa páginas falsas de Davivienda y Bancolombia."
+verification:
+  verified_by: "Recorded Future (Insikt Group)"
+  method: "Informe técnico con análisis de infraestructura; no se visitó el sitio."
+notes: "Fecha tomada de los metadatos del PDF del informe (2025-08-25); el informe fija el corte del análisis en 2025-07-21. País inferido por el foco del informe en bancos colombianos."

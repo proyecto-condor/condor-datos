@@ -1,0 +1,35 @@
+id: cnd-2026-000048
+indicator: "laminascol.linkpc.net"
+indicator_defanged: "laminascol[.]linkpc[.]net"
+indicator_kind: domain
+domain: "laminascol.linkpc.net"
+type: malware
+brand: cancilleria-colombia
+brand_name: "Ministerio de Relaciones Exteriores (Cancillería) de Colombia"
+sector: government
+country: CO
+status: reported
+first_seen: "2023-01-05"
+reported_at: "2023-01-05"
+channel: email
+lure: "Trámite migratorio pendiente, con archivo nombrado como Migración Colombia (suplantando a la Cancillería)"
+data_targeted: [app_install]
+infrastructure:
+  ip: null
+  hosting: "Servicio de dominios dinámicos gratuitos linkpc.net"
+  registrar: null
+  tld: "net"
+  created_at: null
+campaign: "Campaña de BlindEagle contra Colombia y Ecuador"
+actor: "BlindEagle"
+sources:
+  - url: "https://research.checkpoint.com/2023/blindeagle-targeting-ecuador-with-sharpened-tools/"
+    publisher: "Check Point Research"
+    date: "2023-01-05"
+    kind: vendor_research
+evidence:
+  description: "Check Point Research lo documenta como servidor C2 de QuasarRAT en una campaña de BlindEagle con correos que suplantan al Ministerio de Relaciones Exteriores de Colombia (señuelo de trámite migratorio pendiente)."
+verification:
+  verified_by: "Check Point Research"
+  method: "Análisis técnico de una muestra; se leyó el informe, no se descargó ninguna muestra."
+notes: "Es infraestructura del atacante (C2), no la página que suplanta a la marca. El informe incluye una tabla de hashes SHA-256 de la cadena de infección; no se copian aquí porque el informe no asocia cada hash a este dominio."

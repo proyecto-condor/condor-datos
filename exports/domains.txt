@@ -1,0 +1,63 @@
+# Proyecto Cóndor · condor-datos · lista de dominios bloqueables
+# Generado a partir de threats/ (estados reported y confirmed). NO editar a mano.
+# condor-backend (app/open-data) la regenerará cada día; esta versión se construyó desde los YAML.
+# Un dominio por línea, minúsculas, ordenado y sin duplicados. Nunca incluye dominios de brands/*.yaml.
+# Dominios de plataformas compartidas (vercel.app, duckdns.org, linkpc.net...) van por subdominio completo: no bloquear la plataforma.
+# Cada dominio tiene su fuente en threats/. Licencia MIT. Total: 57 dominios.
+afiniapagarfactura.st
+afiniapagarpse.st
+afiniapagos.st
+afiniapse.st
+aguasdecartagena.st
+airepagos.st
+airepse.st
+bancamovilcol.com
+bancoalamanoya.com.co
+bancolombia-servicio.top
+bdh.regstra-bonomies.com
+bonosecuador.com
+coopatuntaqui.com
+crese-pichin-ecuayuda.vercel.app
+daviplata-seguridad.net
+descuentossplus.store
+edificiobaldeares.linkpc.net
+eenlineasura.com
+emcalipagos.st
+enelcodensapse.st
+epmfactura.st
+epmpagarfactura.st
+epmpagos.st
+epmpse.st
+facturacreditocodensaa.com
+finesa.st
+keepz.duckdns.org
+laminascol.linkpc.net
+llaves-ya.com
+mail.tullaveya.com.co
+mi-llave.com
+micancilleria.com
+mybank.toc.com.ec
+nequi-verifica.com
+pagar-factura-afinia.st
+pagar-factura-las-ceibas.st
+pagar-sufi-apps-bancolombia.st
+pagar-sufi-apps.st
+pago-acueducto.st
+pagocuotacolsanitas.com
+pagos-acueducto.st
+pagos-emcali.st
+pagos-enel.st
+pagosdefacturaenel.com
+pasp-gov.co3auth111.website
+portallavesbancol.com
+portaltransaccionalbamcolombiia.com
+psebre-b.com
+psebre-b.st
+renta-ciudadana.xyz
+soatmundiial.com
+subsidiosdps.com
+suranlinea.st
+transfiiya.com
+tu-llave.com
+tu-llaveya.com
+upxsystems.com

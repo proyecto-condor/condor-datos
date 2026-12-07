@@ -1,0 +1,35 @@
+id: cnd-2026-000053
+indicator: "crese-pichin-ecuayuda.vercel.app"
+indicator_defanged: "crese-pichin-ecuayuda[.]vercel[.]app"
+indicator_kind: domain
+domain: "crese-pichin-ecuayuda.vercel.app"
+type: phishing
+brand: banco-pichincha
+brand_name: "Banco Pichincha"
+sector: bank
+country: EC
+status: reported
+first_seen: "2026-04-21"
+reported_at: "2026-04-21"
+channel: unknown
+lure: "Página titulada 'Banco Pichincha' en un subdominio de Vercel"
+data_targeted: null
+infrastructure:
+  ip: null
+  hosting: "Vercel (subdominio vercel.app)"
+  registrar: null
+  tld: "app"
+  created_at: null
+campaign: null
+actor: null
+sources:
+  - url: "https://urlquery.net/report/e853c40c-ece2-4834-8b36-258982dc9f8a"
+    publisher: "urlquery"
+    date: "2026-04-21"
+    kind: community_db
+evidence:
+  description: "El escaneo de urlquery del 21 de abril de 2026 muestra una página titulada 'Banco Pichincha' en un subdominio de Vercel. Cloudflare DNS y DNS4EU la bloquean como maliciosa y OpenDNS como phishing; el reporte la etiqueta OpenPhish."
+verification:
+  verified_by: "urlquery (escaneo automático) y listas de bloqueo de Cloudflare, OpenDNS y DNS4EU"
+  method: "Reporte público de escaneo con veredictos de terceros; no se visitó el sitio."
+notes: "No es una verificación humana: son veredictos automáticos. Alojado en una plataforma legítima (vercel.app): bloquear solo el subdominio, nunca vercel.app."

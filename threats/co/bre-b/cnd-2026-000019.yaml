@@ -1,0 +1,35 @@
+id: cnd-2026-000019
+indicator: "bancamovilcol.com"
+indicator_defanged: "bancamovilcol[.]com"
+indicator_kind: domain
+domain: "bancamovilcol.com"
+type: phishing
+brand: bre-b
+brand_name: "Bre-B (sistema de pagos inmediatos)"
+sector: payments
+country: CO
+status: reported
+first_seen: "2025-07-27"
+reported_at: "2025-07-27"
+channel: sms
+lure: "Bre-B y el registro de llaves digitales; el SMS lleva a un portal que copia a una entidad financiera"
+data_targeted: [bank_data]
+infrastructure:
+  ip: null
+  hosting: null
+  registrar: null
+  tld: "com"
+  created_at: null
+campaign: "Campaña de phishing con Bre-B y llaves digitales (Kaspersky)"
+actor: null
+sources:
+  - url: "https://www.eltiempo.com/economia/finanzas-personales/cuidado-campana-de-phishing-aprovecha-el-auge-de-bre-b-y-las-llaves-digitales-en-colombia-para-robar-datos-bancarios-3474814"
+    publisher: "El Tiempo (cita a Kaspersky)"
+    date: "2025-07-27"
+    kind: news
+evidence:
+  description: "El Tiempo lo lista entre los dominios fraudulentos de una campaña por SMS que usa Bre-B y las llaves digitales como señuelo; atribuye el hallazgo a Kaspersky. Según el artículo, los dominios filtran por geolocalización (solo Colombia, desde móviles)."
+verification:
+  verified_by: "Kaspersky, según El Tiempo"
+  method: "Lectura de la nota periodística; no se visitó el sitio."
+notes: "La fuente no dice qué entidad suplanta cada dominio; se usa la marca 'bre-b' porque es el señuelo de la campaña."

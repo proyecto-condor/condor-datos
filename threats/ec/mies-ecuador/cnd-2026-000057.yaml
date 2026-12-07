@@ -1,0 +1,35 @@
+id: cnd-2026-000057
+indicator: "bdh.regstra-bonomies.com"
+indicator_defanged: "bdh[.]regstra-bonomies[.]com"
+indicator_kind: domain
+domain: "bdh.regstra-bonomies.com"
+type: phishing
+brand: mies-ecuador
+brand_name: "Ministerio de Inclusión Económica y Social (MIES) y bonos del Estado"
+sector: government
+country: EC
+status: reported
+first_seen: "2026-08-26"
+reported_at: "2026-08-26"
+channel: social_media
+lure: "Bono de Desarrollo Humano (canal de Telegram)"
+data_targeted: null
+infrastructure:
+  ip: null
+  hosting: null
+  registrar: null
+  tld: "com"
+  created_at: null
+campaign: null
+actor: null
+sources:
+  - url: "https://ecuadorchequea.com/la-fabrica-de-bonos-falsos-investigacion/"
+    publisher: "Ecuador Chequea"
+    date: "2026-08-26"
+    kind: news
+evidence:
+  description: "Ecuador Chequea lo identifica como destino al que redirige un canal de Telegram que se hace pasar por el Bono de Desarrollo Humano del MIES."
+verification:
+  verified_by: "Ecuador Chequea (investigación periodística)"
+  method: "Consulta WHOIS y seguimiento de redirecciones, según el artículo; no se visitó el sitio."
+notes: "Fecha = publicación del artículo."

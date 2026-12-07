@@ -1,0 +1,35 @@
+id: cnd-2026-000056
+indicator: "bonosecuador.com"
+indicator_defanged: "bonosecuador[.]com"
+indicator_kind: domain
+domain: "bonosecuador.com"
+type: phishing
+brand: mies-ecuador
+brand_name: "Ministerio de Inclusión Económica y Social (MIES) y bonos del Estado"
+sector: government
+country: EC
+status: reported
+first_seen: "2025-12-10"
+reported_at: "2026-08-26"
+channel: social_media
+lure: "Bono del Estado anunciado en un video falso del presidente"
+data_targeted: null
+infrastructure:
+  ip: null
+  hosting: null
+  registrar: null
+  tld: "com"
+  created_at: null
+campaign: null
+actor: null
+sources:
+  - url: "https://ecuadorchequea.com/la-fabrica-de-bonos-falsos-investigacion/"
+    publisher: "Ecuador Chequea"
+    date: "2026-08-26"
+    kind: news
+evidence:
+  description: "Ecuador Chequea lo identifica como sitio de captura de datos de una red de bonos falsos que imita al Ministerio de Inclusión Económica y Social, apoyada en un video falso del presidente."
+verification:
+  verified_by: "Ecuador Chequea (investigación periodística)"
+  method: "Verificación de un video falso (10 de diciembre de 2025) y consulta WHOIS de la red; no se visitó el sitio."
+notes: "Fecha = verificación del video; el artículo completo es de 2026-08-26."

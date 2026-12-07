@@ -1,0 +1,2493 @@
+[
+  {
+    "id": "cnd-2026-000027",
+    "indicator": "pago-acueducto.st",
+    "indicator_defanged": "pago-acueducto[.]st",
+    "indicator_kind": "domain",
+    "domain": "pago-acueducto.st",
+    "type": "phishing",
+    "brand": "acueducto-bogota",
+    "brand_name": "Acueducto de Bogotá (EAAB)",
+    "sector": "utility",
+    "country": "CO",
+    "status": "reported",
+    "first_seen": "2026-06-25",
+    "reported_at": "2026-06-25",
+    "channel": "web",
+    "lure": "Portal falso de pago de facturas de servicios y entidades financieras (PSE y Bre-B)",
+    "data_targeted": null,
+    "infrastructure": {
+      "ip": null,
+      "hosting": null,
+      "registrar": null,
+      "tld": "st",
+      "created_at": null
+    },
+    "campaign": null,
+    "actor": null,
+    "sources": [
+      {
+        "url": "https://lumu.io/blog/seo-poisoning-payment-gateway-fraud/amp/",
+        "publisher": "Lumu Technologies",
+        "date": "2026-06-25",
+        "kind": "vendor_research"
+      }
+    ],
+    "evidence": {
+      "description": "Lumu Technologies publica este dominio como indicador de compromiso de una red de portales de pago falsos de servicios públicos y entidades financieras en Colombia, que abusa de PSE y Bre-B (informe publicado el 25 de junio de 2026)."
+    },
+    "verification": {
+      "verified_by": "Lumu Technologies",
+      "method": "Informe de investigación de un proveedor de seguridad con lista de indicadores; no se visitó el sitio."
+    },
+    "notes": "Marca nombrada en el informe. Fecha = publicación del informe; la infraestructura estuvo activa desde noviembre de 2025 según el informe. El informe lista 4 IP de alojamiento (entre otras, AS de Proton66) sin asociarlas a cada dominio."
+  },
+  {
+    "id": "cnd-2026-000028",
+    "indicator": "pagos-acueducto.st",
+    "indicator_defanged": "pagos-acueducto[.]st",
+    "indicator_kind": "domain",
+    "domain": "pagos-acueducto.st",
+    "type": "phishing",
+    "brand": "acueducto-bogota",
+    "brand_name": "Acueducto de Bogotá (EAAB)",
+    "sector": "utility",
+    "country": "CO",
+    "status": "reported",
+    "first_seen": "2026-06-25",
+    "reported_at": "2026-06-25",
+    "channel": "web",
+    "lure": "Portal falso de pago de facturas de servicios y entidades financieras (PSE y Bre-B)",
+    "data_targeted": null,
+    "infrastructure": {
+      "ip": null,
+      "hosting": null,
+      "registrar": null,
+      "tld": "st",
+      "created_at": null
+    },
+    "campaign": null,
+    "actor": null,
+    "sources": [
+      {
+        "url": "https://lumu.io/blog/seo-poisoning-payment-gateway-fraud/amp/",
+        "publisher": "Lumu Technologies",
+        "date": "2026-06-25",
+        "kind": "vendor_research"
+      }
+    ],
+    "evidence": {
+      "description": "Lumu Technologies publica este dominio como indicador de compromiso de una red de portales de pago falsos de servicios públicos y entidades financieras en Colombia, que abusa de PSE y Bre-B (informe publicado el 25 de junio de 2026)."
+    },
+    "verification": {
+      "verified_by": "Lumu Technologies",
+      "method": "Informe de investigación de un proveedor de seguridad con lista de indicadores; no se visitó el sitio."
+    },
+    "notes": "Marca nombrada en el informe. Fecha = publicación del informe; la infraestructura estuvo activa desde noviembre de 2025 según el informe. El informe lista 4 IP de alojamiento (entre otras, AS de Proton66) sin asociarlas a cada dominio."
+  },
+  {
+    "id": "cnd-2026-000024",
+    "indicator": "pagar-factura-afinia.st",
+    "indicator_defanged": "pagar-factura-afinia[.]st",
+    "indicator_kind": "domain",
+    "domain": "pagar-factura-afinia.st",
+    "type": "phishing",
+    "brand": "afinia",
+    "brand_name": "Afinia",
+    "sector": "utility",
+    "country": "CO",
+    "status": "reported",
+    "first_seen": "2026-06-25",
+    "reported_at": "2026-06-25",
+    "channel": "web",
+    "lure": "Portal falso de pago de facturas de servicios y entidades financieras (PSE y Bre-B)",
+    "data_targeted": null,
+    "infrastructure": {
+      "ip": null,
+      "hosting": null,
+      "registrar": null,
+      "tld": "st",
+      "created_at": null
+    },
+    "campaign": null,
+    "actor": null,
+    "sources": [
+      {
+        "url": "https://lumu.io/blog/seo-poisoning-payment-gateway-fraud/amp/",
+        "publisher": "Lumu Technologies",
+        "date": "2026-06-25",
+        "kind": "vendor_research"
+      }
+    ],
+    "evidence": {
+      "description": "Lumu Technologies publica este dominio como indicador de compromiso de una red de portales de pago falsos de servicios públicos y entidades financieras en Colombia, que abusa de PSE y Bre-B (informe publicado el 25 de junio de 2026)."
+    },
+    "verification": {
+      "verified_by": "Lumu Technologies",
+      "method": "Informe de investigación de un proveedor de seguridad con lista de indicadores; no se visitó el sitio."
+    },
+    "notes": "Marca nombrada en el informe. Fecha = publicación del informe; la infraestructura estuvo activa desde noviembre de 2025 según el informe. El informe lista 4 IP de alojamiento (entre otras, AS de Proton66) sin asociarlas a cada dominio."
+  },
+  {
+    "id": "cnd-2026-000033",
+    "indicator": "afiniapagarfactura.st",
+    "indicator_defanged": "afiniapagarfactura[.]st",
+    "indicator_kind": "domain",
+    "domain": "afiniapagarfactura.st",
+    "type": "phishing",
+    "brand": "afinia",
+    "brand_name": "Afinia",
+    "sector": "utility",
+    "country": "CO",
+    "status": "reported",
+    "first_seen": "2026-06-25",
+    "reported_at": "2026-06-25",
+    "channel": "web",
+    "lure": "Portal falso de pago de facturas de servicios y entidades financieras (PSE y Bre-B)",
+    "data_targeted": null,
+    "infrastructure": {
+      "ip": null,
+      "hosting": null,
+      "registrar": null,
+      "tld": "st",
+      "created_at": null
+    },
+    "campaign": null,
+    "actor": null,
+    "sources": [
+      {
+        "url": "https://lumu.io/blog/seo-poisoning-payment-gateway-fraud/amp/",
+        "publisher": "Lumu Technologies",
+        "date": "2026-06-25",
+        "kind": "vendor_research"
+      }
+    ],
+    "evidence": {
+      "description": "Lumu Technologies publica este dominio como indicador de compromiso de una red de portales de pago falsos de servicios públicos y entidades financieras en Colombia, que abusa de PSE y Bre-B (informe publicado el 25 de junio de 2026)."
+    },
+    "verification": {
+      "verified_by": "Lumu Technologies",
+      "method": "Informe de investigación de un proveedor de seguridad con lista de indicadores; no se visitó el sitio."
+    },
+    "notes": "Marca nombrada en el informe. Fecha = publicación del informe; la infraestructura estuvo activa desde noviembre de 2025 según el informe. El informe lista 4 IP de alojamiento (entre otras, AS de Proton66) sin asociarlas a cada dominio."
+  },
+  {
+    "id": "cnd-2026-000034",
+    "indicator": "afiniapagarpse.st",
+    "indicator_defanged": "afiniapagarpse[.]st",
+    "indicator_kind": "domain",
+    "domain": "afiniapagarpse.st",
+    "type": "phishing",
+    "brand": "afinia",
+    "brand_name": "Afinia",
+    "sector": "utility",
+    "country": "CO",
+    "status": "reported",
+    "first_seen": "2026-06-25",
+    "reported_at": "2026-06-25",
+    "channel": "web",
+    "lure": "Portal falso de pago de facturas de servicios y entidades financieras (PSE y Bre-B)",
+    "data_targeted": null,
+    "infrastructure": {
+      "ip": null,
+      "hosting": null,
+      "registrar": null,
+      "tld": "st",
+      "created_at": null
+    },
+    "campaign": null,
+    "actor": null,
+    "sources": [
+      {
+        "url": "https://lumu.io/blog/seo-poisoning-payment-gateway-fraud/amp/",
+        "publisher": "Lumu Technologies",
+        "date": "2026-06-25",
+        "kind": "vendor_research"
+      }
+    ],
+    "evidence": {
+      "description": "Lumu Technologies publica este dominio como indicador de compromiso de una red de portales de pago falsos de servicios públicos y entidades financieras en Colombia, que abusa de PSE y Bre-B (informe publicado el 25 de junio de 2026)."
+    },
+    "verification": {
+      "verified_by": "Lumu Technologies",
+      "method": "Informe de investigación de un proveedor de seguridad con lista de indicadores; no se visitó el sitio."
+    },
+    "notes": "Marca nombrada en el informe. Fecha = publicación del informe; la infraestructura estuvo activa desde noviembre de 2025 según el informe. El informe lista 4 IP de alojamiento (entre otras, AS de Proton66) sin asociarlas a cada dominio."
+  },
+  {
+    "id": "cnd-2026-000035",
+    "indicator": "afiniapagos.st",
+    "indicator_defanged": "afiniapagos[.]st",
+    "indicator_kind": "domain",
+    "domain": "afiniapagos.st",
+    "type": "phishing",
+    "brand": "afinia",
+    "brand_name": "Afinia",
+    "sector": "utility",
+    "country": "CO",
+    "status": "reported",
+    "first_seen": "2026-06-25",
+    "reported_at": "2026-06-25",
+    "channel": "web",
+    "lure": "Portal falso de pago de facturas de servicios y entidades financieras (PSE y Bre-B)",
+    "data_targeted": null,
+    "infrastructure": {
+      "ip": null,
+      "hosting": null,
+      "registrar": null,
+      "tld": "st",
+      "created_at": null
+    },
+    "campaign": null,
+    "actor": null,
+    "sources": [
+      {
+        "url": "https://lumu.io/blog/seo-poisoning-payment-gateway-fraud/amp/",
+        "publisher": "Lumu Technologies",
+        "date": "2026-06-25",
+        "kind": "vendor_research"
+      }
+    ],
+    "evidence": {
+      "description": "Lumu Technologies publica este dominio como indicador de compromiso de una red de portales de pago falsos de servicios públicos y entidades financieras en Colombia, que abusa de PSE y Bre-B (informe publicado el 25 de junio de 2026)."
+    },
+    "verification": {
+      "verified_by": "Lumu Technologies",
+      "method": "Informe de investigación de un proveedor de seguridad con lista de indicadores; no se visitó el sitio."
+    },
+    "notes": "Marca nombrada en el informe. Fecha = publicación del informe; la infraestructura estuvo activa desde noviembre de 2025 según el informe. El informe lista 4 IP de alojamiento (entre otras, AS de Proton66) sin asociarlas a cada dominio."
+  },
+  {
+    "id": "cnd-2026-000036",
+    "indicator": "afiniapse.st",
+    "indicator_defanged": "afiniapse[.]st",
+    "indicator_kind": "domain",
+    "domain": "afiniapse.st",
+    "type": "phishing",
+    "brand": "afinia",
+    "brand_name": "Afinia",
+    "sector": "utility",
+    "country": "CO",
+    "status": "reported",
+    "first_seen": "2026-06-25",
+    "reported_at": "2026-06-25",
+    "channel": "web",
+    "lure": "Portal falso de pago de facturas de servicios y entidades financieras (PSE y Bre-B)",
+    "data_targeted": null,
+    "infrastructure": {
+      "ip": null,
+      "hosting": null,
+      "registrar": null,
+      "tld": "st",
+      "created_at": null
+    },
+    "campaign": null,
+    "actor": null,
+    "sources": [
+      {
+        "url": "https://lumu.io/blog/seo-poisoning-payment-gateway-fraud/amp/",
+        "publisher": "Lumu Technologies",
+        "date": "2026-06-25",
+        "kind": "vendor_research"
+      }
+    ],
+    "evidence": {
+      "description": "Lumu Technologies publica este dominio como indicador de compromiso de una red de portales de pago falsos de servicios públicos y entidades financieras en Colombia, que abusa de PSE y Bre-B (informe publicado el 25 de junio de 2026)."
+    },
+    "verification": {
+      "verified_by": "Lumu Technologies",
+      "method": "Informe de investigación de un proveedor de seguridad con lista de indicadores; no se visitó el sitio."
+    },
+    "notes": "Marca nombrada en el informe. Fecha = publicación del informe; la infraestructura estuvo activa desde noviembre de 2025 según el informe. El informe lista 4 IP de alojamiento (entre otras, AS de Proton66) sin asociarlas a cada dominio."
+  },
+  {
+    "id": "cnd-2026-000022",
+    "indicator": "aguasdecartagena.st",
+    "indicator_defanged": "aguasdecartagena[.]st",
+    "indicator_kind": "domain",
+    "domain": "aguasdecartagena.st",
+    "type": "phishing",
+    "brand": "aguas-cartagena",
+    "brand_name": "Aguas de Cartagena",
+    "sector": "utility",
+    "country": "CO",
+    "status": "reported",
+    "first_seen": "2026-06-25",
+    "reported_at": "2026-06-25",
+    "channel": "web",
+    "lure": "Portal falso de pago de facturas de servicios y entidades financieras (PSE y Bre-B)",
+    "data_targeted": null,
+    "infrastructure": {
+      "ip": null,
+      "hosting": null,
+      "registrar": null,
+      "tld": "st",
+      "created_at": null
+    },
+    "campaign": null,
+    "actor": null,
+    "sources": [
+      {
+        "url": "https://lumu.io/blog/seo-poisoning-payment-gateway-fraud/amp/",
+        "publisher": "Lumu Technologies",
+        "date": "2026-06-25",
+        "kind": "vendor_research"
+      }
+    ],
+    "evidence": {
+      "description": "Lumu Technologies publica este dominio como indicador de compromiso de una red de portales de pago falsos de servicios públicos y entidades financieras en Colombia, que abusa de PSE y Bre-B (informe publicado el 25 de junio de 2026)."
+    },
+    "verification": {
+      "verified_by": "Lumu Technologies",
+      "method": "Informe de investigación de un proveedor de seguridad con lista de indicadores; no se visitó el sitio."
+    },
+    "notes": "La marca se infiere del nombre del dominio; el informe no la nombra de forma explícita. Fecha = publicación del informe; la infraestructura estuvo activa desde noviembre de 2025 según el informe. El informe lista 4 IP de alojamiento (entre otras, AS de Proton66) sin asociarlas a cada dominio."
+  },
+  {
+    "id": "cnd-2026-000023",
+    "indicator": "airepagos.st",
+    "indicator_defanged": "airepagos[.]st",
+    "indicator_kind": "domain",
+    "domain": "airepagos.st",
+    "type": "phishing",
+    "brand": "air-e",
+    "brand_name": "Air-e",
+    "sector": "utility",
+    "country": "CO",
+    "status": "reported",
+    "first_seen": "2026-06-25",
+    "reported_at": "2026-06-25",
+    "channel": "web",
+    "lure": "Portal falso de pago de facturas de servicios y entidades financieras (PSE y Bre-B)",
+    "data_targeted": null,
+    "infrastructure": {
+      "ip": null,
+      "hosting": null,
+      "registrar": null,
+      "tld": "st",
+      "created_at": null
+    },
+    "campaign": null,
+    "actor": null,
+    "sources": [
+      {
+        "url": "https://lumu.io/blog/seo-poisoning-payment-gateway-fraud/amp/",
+        "publisher": "Lumu Technologies",
+        "date": "2026-06-25",
+        "kind": "vendor_research"
+      }
+    ],
+    "evidence": {
+      "description": "Lumu Technologies publica este dominio como indicador de compromiso de una red de portales de pago falsos de servicios públicos y entidades financieras en Colombia, que abusa de PSE y Bre-B (informe publicado el 25 de junio de 2026)."
+    },
+    "verification": {
+      "verified_by": "Lumu Technologies",
+      "method": "Informe de investigación de un proveedor de seguridad con lista de indicadores; no se visitó el sitio."
+    },
+    "notes": "Marca nombrada en el informe. Fecha = publicación del informe; la infraestructura estuvo activa desde noviembre de 2025 según el informe. El informe lista 4 IP de alojamiento (entre otras, AS de Proton66) sin asociarlas a cada dominio."
+  },
+  {
+    "id": "cnd-2026-000037",
+    "indicator": "airepse.st",
+    "indicator_defanged": "airepse[.]st",
+    "indicator_kind": "domain",
+    "domain": "airepse.st",
+    "type": "phishing",
+    "brand": "air-e",
+    "brand_name": "Air-e",
+    "sector": "utility",
+    "country": "CO",
+    "status": "reported",
+    "first_seen": "2026-06-25",
+    "reported_at": "2026-06-25",
+    "channel": "web",
+    "lure": "Portal falso de pago de facturas de servicios y entidades financieras (PSE y Bre-B)",
+    "data_targeted": null,
+    "infrastructure": {
+      "ip": null,
+      "hosting": null,
+      "registrar": null,
+      "tld": "st",
+      "created_at": null
+    },
+    "campaign": null,
+    "actor": null,
+    "sources": [
+      {
+        "url": "https://lumu.io/blog/seo-poisoning-payment-gateway-fraud/amp/",
+        "publisher": "Lumu Technologies",
+        "date": "2026-06-25",
+        "kind": "vendor_research"
+      }
+    ],
+    "evidence": {
+      "description": "Lumu Technologies publica este dominio como indicador de compromiso de una red de portales de pago falsos de servicios públicos y entidades financieras en Colombia, que abusa de PSE y Bre-B (informe publicado el 25 de junio de 2026)."
+    },
+    "verification": {
+      "verified_by": "Lumu Technologies",
+      "method": "Informe de investigación de un proveedor de seguridad con lista de indicadores; no se visitó el sitio."
+    },
+    "notes": "Marca nombrada en el informe. Fecha = publicación del informe; la infraestructura estuvo activa desde noviembre de 2025 según el informe. El informe lista 4 IP de alojamiento (entre otras, AS de Proton66) sin asociarlas a cada dominio."
+  },
+  {
+    "id": "cnd-2026-000003",
+    "indicator": "bancolombia-servicio.top",
+    "indicator_defanged": "bancolombia-servicio[.]top",
+    "indicator_kind": "domain",
+    "domain": "bancolombia-servicio.top",
+    "type": "phishing",
+    "brand": "bancolombia",
+    "brand_name": "Bancolombia",
+    "sector": "bank",
+    "country": "CO",
+    "status": "reported",
+    "first_seen": "2025-07-09",
+    "reported_at": "2025-07-09",
+    "channel": "unknown",
+    "lure": null,
+    "data_targeted": null,
+    "infrastructure": {
+      "ip": null,
+      "hosting": null,
+      "registrar": null,
+      "tld": "top",
+      "created_at": null
+    },
+    "campaign": null,
+    "actor": null,
+    "sources": [
+      {
+        "url": "https://www.noticiasrcn.com/economia/links-mas-peligrosos-en-colombia-asi-son-las-estafas-digitales-910585",
+        "publisher": "Noticias RCN",
+        "date": "2025-07-09",
+        "kind": "news"
+      }
+    ],
+    "evidence": {
+      "description": "Noticias RCN lista este dominio como ejemplo de enlace sospechoso en estafas bancarias en Colombia (9 de julio de 2025). El artículo no confirma la marca de forma explícita."
+    },
+    "verification": {
+      "verified_by": "Noticias RCN",
+      "method": "Lectura de la nota periodística; no se visitó el sitio."
+    },
+    "notes": "La marca se infiere del nombre del dominio; la fuente no la declara. El artículo los presenta como 'ejemplos', no como un reporte oficial."
+  },
+  {
+    "id": "cnd-2026-000050",
+    "indicator": "keepz.duckdns.org",
+    "indicator_defanged": "keepz[.]duckdns[.]org",
+    "indicator_kind": "domain",
+    "domain": "keepz.duckdns.org",
+    "type": "phishing",
+    "brand": "bbva",
+    "brand_name": "BBVA",
+    "sector": "bank",
+    "country": "CO",
+    "status": "reported",
+    "first_seen": "2025-08-25",
+    "reported_at": "2025-08-25",
+    "channel": "unknown",
+    "lure": "Página falsa de BBVA",
+    "data_targeted": [
+      "credentials"
+    ],
+    "infrastructure": {
+      "ip": null,
+      "hosting": "Servicio de dominios dinámicos duckdns.org",
+      "registrar": null,
+      "tld": "org",
+      "created_at": null
+    },
+    "campaign": "Cluster 4 de TAG-144",
+    "actor": "TAG-144 (BlindEagle)",
+    "sources": [
+      {
+        "url": "https://www.recordedfuture.com/research/tag-144s-persistent-grip-on-south-american-organizations",
+        "publisher": "Recorded Future (Insikt Group)",
+        "date": "2025-08-25",
+        "kind": "vendor_research"
+      }
+    ],
+    "evidence": {
+      "description": "Recorded Future (Insikt Group) documenta que una página de este dominio suplantaba a BBVA, dentro del grupo de actividad TAG-144 (BlindEagle) que también usa páginas falsas de Davivienda y Bancolombia."
+    },
+    "verification": {
+      "verified_by": "Recorded Future (Insikt Group)",
+      "method": "Informe técnico con análisis de infraestructura; no se visitó el sitio."
+    },
+    "notes": "Fecha tomada de los metadatos del PDF del informe (2025-08-25); el informe fija el corte del análisis en 2025-07-21. País inferido por el foco del informe en bancos colombianos."
+  },
+  {
+    "id": "cnd-2026-000011",
+    "indicator": "tu-llaveya.com",
+    "indicator_defanged": "tu-llaveya[.]com",
+    "indicator_kind": "domain",
+    "domain": "tu-llaveya.com",
+    "type": "phishing",
+    "brand": "bre-b",
+    "brand_name": "Bre-B (sistema de pagos inmediatos)",
+    "sector": "payments",
+    "country": "CO",
+    "status": "reported",
+    "first_seen": "2025-07-27",
+    "reported_at": "2025-07-27",
+    "channel": "sms",
+    "lure": "Bre-B y el registro de llaves digitales; el SMS lleva a un portal que copia a una entidad financiera",
+    "data_targeted": [
+      "bank_data"
+    ],
+    "infrastructure": {
+      "ip": null,
+      "hosting": null,
+      "registrar": null,
+      "tld": "com",
+      "created_at": null
+    },
+    "campaign": "Campaña de phishing con Bre-B y llaves digitales (Kaspersky)",
+    "actor": null,
+    "sources": [
+      {
+        "url": "https://www.eltiempo.com/economia/finanzas-personales/cuidado-campana-de-phishing-aprovecha-el-auge-de-bre-b-y-las-llaves-digitales-en-colombia-para-robar-datos-bancarios-3474814",
+        "publisher": "El Tiempo (cita a Kaspersky)",
+        "date": "2025-07-27",
+        "kind": "news"
+      }
+    ],
+    "evidence": {
+      "description": "El Tiempo lo lista entre los dominios fraudulentos de una campaña por SMS que usa Bre-B y las llaves digitales como señuelo; atribuye el hallazgo a Kaspersky. Según el artículo, los dominios filtran por geolocalización (solo Colombia, desde móviles)."
+    },
+    "verification": {
+      "verified_by": "Kaspersky, según El Tiempo",
+      "method": "Lectura de la nota periodística; no se visitó el sitio."
+    },
+    "notes": "La fuente no dice qué entidad suplanta cada dominio; se usa la marca 'bre-b' porque es el señuelo de la campaña."
+  },
+  {
+    "id": "cnd-2026-000012",
+    "indicator": "tu-llave.com",
+    "indicator_defanged": "tu-llave[.]com",
+    "indicator_kind": "domain",
+    "domain": "tu-llave.com",
+    "type": "phishing",
+    "brand": "bre-b",
+    "brand_name": "Bre-B (sistema de pagos inmediatos)",
+    "sector": "payments",
+    "country": "CO",
+    "status": "reported",
+    "first_seen": "2025-07-27",
+    "reported_at": "2025-07-27",
+    "channel": "sms",
+    "lure": "Bre-B y el registro de llaves digitales; el SMS lleva a un portal que copia a una entidad financiera",
+    "data_targeted": [
+      "bank_data"
+    ],
+    "infrastructure": {
+      "ip": null,
+      "hosting": null,
+      "registrar": null,
+      "tld": "com",
+      "created_at": null
+    },
+    "campaign": "Campaña de phishing con Bre-B y llaves digitales (Kaspersky)",
+    "actor": null,
+    "sources": [
+      {
+        "url": "https://www.eltiempo.com/economia/finanzas-personales/cuidado-campana-de-phishing-aprovecha-el-auge-de-bre-b-y-las-llaves-digitales-en-colombia-para-robar-datos-bancarios-3474814",
+        "publisher": "El Tiempo (cita a Kaspersky)",
+        "date": "2025-07-27",
+        "kind": "news"
+      }
+    ],
+    "evidence": {
+      "description": "El Tiempo lo lista entre los dominios fraudulentos de una campaña por SMS que usa Bre-B y las llaves digitales como señuelo; atribuye el hallazgo a Kaspersky. Según el artículo, los dominios filtran por geolocalización (solo Colombia, desde móviles)."
+    },
+    "verification": {
+      "verified_by": "Kaspersky, según El Tiempo",
+      "method": "Lectura de la nota periodística; no se visitó el sitio."
+    },
+    "notes": "La fuente no dice qué entidad suplanta cada dominio; se usa la marca 'bre-b' porque es el señuelo de la campaña."
+  },
+  {
+    "id": "cnd-2026-000013",
+    "indicator": "llaves-ya.com",
+    "indicator_defanged": "llaves-ya[.]com",
+    "indicator_kind": "domain",
+    "domain": "llaves-ya.com",
+    "type": "phishing",
+    "brand": "bre-b",
+    "brand_name": "Bre-B (sistema de pagos inmediatos)",
+    "sector": "payments",
+    "country": "CO",
+    "status": "reported",
+    "first_seen": "2025-07-27",
+    "reported_at": "2025-07-27",
+    "channel": "sms",
+    "lure": "Bre-B y el registro de llaves digitales; el SMS lleva a un portal que copia a una entidad financiera",
+    "data_targeted": [
+      "bank_data"
+    ],
+    "infrastructure": {
+      "ip": null,
+      "hosting": null,
+      "registrar": null,
+      "tld": "com",
+      "created_at": null
+    },
+    "campaign": "Campaña de phishing con Bre-B y llaves digitales (Kaspersky)",
+    "actor": null,
+    "sources": [
+      {
+        "url": "https://www.eltiempo.com/economia/finanzas-personales/cuidado-campana-de-phishing-aprovecha-el-auge-de-bre-b-y-las-llaves-digitales-en-colombia-para-robar-datos-bancarios-3474814",
+        "publisher": "El Tiempo (cita a Kaspersky)",
+        "date": "2025-07-27",
+        "kind": "news"
+      }
+    ],
+    "evidence": {
+      "description": "El Tiempo lo lista entre los dominios fraudulentos de una campaña por SMS que usa Bre-B y las llaves digitales como señuelo; atribuye el hallazgo a Kaspersky. Según el artículo, los dominios filtran por geolocalización (solo Colombia, desde móviles)."
+    },
+    "verification": {
+      "verified_by": "Kaspersky, según El Tiempo",
+      "method": "Lectura de la nota periodística; no se visitó el sitio."
+    },
+    "notes": "La fuente no dice qué entidad suplanta cada dominio; se usa la marca 'bre-b' porque es el señuelo de la campaña."
+  },
+  {
+    "id": "cnd-2026-000014",
+    "indicator": "mi-llave.com",
+    "indicator_defanged": "mi-llave[.]com",
+    "indicator_kind": "domain",
+    "domain": "mi-llave.com",
+    "type": "phishing",
+    "brand": "bre-b",
+    "brand_name": "Bre-B (sistema de pagos inmediatos)",
+    "sector": "payments",
+    "country": "CO",
+    "status": "reported",
+    "first_seen": "2025-07-27",
+    "reported_at": "2025-07-27",
+    "channel": "sms",
+    "lure": "Bre-B y el registro de llaves digitales; el SMS lleva a un portal que copia a una entidad financiera",
+    "data_targeted": [
+      "bank_data"
+    ],
+    "infrastructure": {
+      "ip": null,
+      "hosting": null,
+      "registrar": null,
+      "tld": "com",
+      "created_at": null
+    },
+    "campaign": "Campaña de phishing con Bre-B y llaves digitales (Kaspersky)",
+    "actor": null,
+    "sources": [
+      {
+        "url": "https://www.eltiempo.com/economia/finanzas-personales/cuidado-campana-de-phishing-aprovecha-el-auge-de-bre-b-y-las-llaves-digitales-en-colombia-para-robar-datos-bancarios-3474814",
+        "publisher": "El Tiempo (cita a Kaspersky)",
+        "date": "2025-07-27",
+        "kind": "news"
+      }
+    ],
+    "evidence": {
+      "description": "El Tiempo lo lista entre los dominios fraudulentos de una campaña por SMS que usa Bre-B y las llaves digitales como señuelo; atribuye el hallazgo a Kaspersky. Según el artículo, los dominios filtran por geolocalización (solo Colombia, desde móviles)."
+    },
+    "verification": {
+      "verified_by": "Kaspersky, según El Tiempo",
+      "method": "Lectura de la nota periodística; no se visitó el sitio."
+    },
+    "notes": "La fuente no dice qué entidad suplanta cada dominio; se usa la marca 'bre-b' porque es el señuelo de la campaña."
+  },
+  {
+    "id": "cnd-2026-000015",
+    "indicator": "mail.tullaveya.com.co",
+    "indicator_defanged": "mail[.]tullaveya[.]com[.]co",
+    "indicator_kind": "domain",
+    "domain": "mail.tullaveya.com.co",
+    "type": "phishing",
+    "brand": "bre-b",
+    "brand_name": "Bre-B (sistema de pagos inmediatos)",
+    "sector": "payments",
+    "country": "CO",
+    "status": "reported",
+    "first_seen": "2025-07-27",
+    "reported_at": "2025-07-27",
+    "channel": "sms",
+    "lure": "Bre-B y el registro de llaves digitales; el SMS lleva a un portal que copia a una entidad financiera",
+    "data_targeted": [
+      "bank_data"
+    ],
+    "infrastructure": {
+      "ip": null,
+      "hosting": null,
+      "registrar": null,
+      "tld": "co",
+      "created_at": null
+    },
+    "campaign": "Campaña de phishing con Bre-B y llaves digitales (Kaspersky)",
+    "actor": null,
+    "sources": [
+      {
+        "url": "https://www.eltiempo.com/economia/finanzas-personales/cuidado-campana-de-phishing-aprovecha-el-auge-de-bre-b-y-las-llaves-digitales-en-colombia-para-robar-datos-bancarios-3474814",
+        "publisher": "El Tiempo (cita a Kaspersky)",
+        "date": "2025-07-27",
+        "kind": "news"
+      }
+    ],
+    "evidence": {
+      "description": "El Tiempo lo lista entre los dominios fraudulentos de una campaña por SMS que usa Bre-B y las llaves digitales como señuelo; atribuye el hallazgo a Kaspersky. Según el artículo, los dominios filtran por geolocalización (solo Colombia, desde móviles)."
+    },
+    "verification": {
+      "verified_by": "Kaspersky, según El Tiempo",
+      "method": "Lectura de la nota periodística; no se visitó el sitio."
+    },
+    "notes": "La fuente no dice qué entidad suplanta cada dominio; se usa la marca 'bre-b' porque es el señuelo de la campaña."
+  },
+  {
+    "id": "cnd-2026-000016",
+    "indicator": "transfiiya.com",
+    "indicator_defanged": "transfiiya[.]com",
+    "indicator_kind": "domain",
+    "domain": "transfiiya.com",
+    "type": "phishing",
+    "brand": "bre-b",
+    "brand_name": "Bre-B (sistema de pagos inmediatos)",
+    "sector": "payments",
+    "country": "CO",
+    "status": "reported",
+    "first_seen": "2025-07-27",
+    "reported_at": "2025-07-27",
+    "channel": "sms",
+    "lure": "Bre-B y el registro de llaves digitales; el SMS lleva a un portal que copia a una entidad financiera",
+    "data_targeted": [
+      "bank_data"
+    ],
+    "infrastructure": {
+      "ip": null,
+      "hosting": null,
+      "registrar": null,
+      "tld": "com",
+      "created_at": null
+    },
+    "campaign": "Campaña de phishing con Bre-B y llaves digitales (Kaspersky)",
+    "actor": null,
+    "sources": [
+      {
+        "url": "https://www.eltiempo.com/economia/finanzas-personales/cuidado-campana-de-phishing-aprovecha-el-auge-de-bre-b-y-las-llaves-digitales-en-colombia-para-robar-datos-bancarios-3474814",
+        "publisher": "El Tiempo (cita a Kaspersky)",
+        "date": "2025-07-27",
+        "kind": "news"
+      }
+    ],
+    "evidence": {
+      "description": "El Tiempo lo lista entre los dominios fraudulentos de una campaña por SMS que usa Bre-B y las llaves digitales como señuelo; atribuye el hallazgo a Kaspersky. Según el artículo, los dominios filtran por geolocalización (solo Colombia, desde móviles)."
+    },
+    "verification": {
+      "verified_by": "Kaspersky, según El Tiempo",
+      "method": "Lectura de la nota periodística; no se visitó el sitio."
+    },
+    "notes": "La fuente no dice qué entidad suplanta cada dominio; se usa la marca 'bre-b' porque es el señuelo de la campaña."
+  },
+  {
+    "id": "cnd-2026-000017",
+    "indicator": "portallavesbancol.com",
+    "indicator_defanged": "portallavesbancol[.]com",
+    "indicator_kind": "domain",
+    "domain": "portallavesbancol.com",
+    "type": "phishing",
+    "brand": "bre-b",
+    "brand_name": "Bre-B (sistema de pagos inmediatos)",
+    "sector": "payments",
+    "country": "CO",
+    "status": "reported",
+    "first_seen": "2025-07-27",
+    "reported_at": "2025-07-27",
+    "channel": "sms",
+    "lure": "Bre-B y el registro de llaves digitales; el SMS lleva a un portal que copia a una entidad financiera",
+    "data_targeted": [
+      "bank_data"
+    ],
+    "infrastructure": {
+      "ip": null,
+      "hosting": null,
+      "registrar": null,
+      "tld": "com",
+      "created_at": null
+    },
+    "campaign": "Campaña de phishing con Bre-B y llaves digitales (Kaspersky)",
+    "actor": null,
+    "sources": [
+      {
+        "url": "https://www.eltiempo.com/economia/finanzas-personales/cuidado-campana-de-phishing-aprovecha-el-auge-de-bre-b-y-las-llaves-digitales-en-colombia-para-robar-datos-bancarios-3474814",
+        "publisher": "El Tiempo (cita a Kaspersky)",
+        "date": "2025-07-27",
+        "kind": "news"
+      }
+    ],
+    "evidence": {
+      "description": "El Tiempo lo lista entre los dominios fraudulentos de una campaña por SMS que usa Bre-B y las llaves digitales como señuelo; atribuye el hallazgo a Kaspersky. Según el artículo, los dominios filtran por geolocalización (solo Colombia, desde móviles)."
+    },
+    "verification": {
+      "verified_by": "Kaspersky, según El Tiempo",
+      "method": "Lectura de la nota periodística; no se visitó el sitio."
+    },
+    "notes": "La fuente no dice qué entidad suplanta cada dominio; se usa la marca 'bre-b' porque es el señuelo de la campaña."
+  },
+  {
+    "id": "cnd-2026-000018",
+    "indicator": "bancoalamanoya.com.co",
+    "indicator_defanged": "bancoalamanoya[.]com[.]co",
+    "indicator_kind": "domain",
+    "domain": "bancoalamanoya.com.co",
+    "type": "phishing",
+    "brand": "bre-b",
+    "brand_name": "Bre-B (sistema de pagos inmediatos)",
+    "sector": "payments",
+    "country": "CO",
+    "status": "reported",
+    "first_seen": "2025-07-27",
+    "reported_at": "2025-07-27",
+    "channel": "sms",
+    "lure": "Bre-B y el registro de llaves digitales; el SMS lleva a un portal que copia a una entidad financiera",
+    "data_targeted": [
+      "bank_data"
+    ],
+    "infrastructure": {
+      "ip": null,
+      "hosting": null,
+      "registrar": null,
+      "tld": "co",
+      "created_at": null
+    },
+    "campaign": "Campaña de phishing con Bre-B y llaves digitales (Kaspersky)",
+    "actor": null,
+    "sources": [
+      {
+        "url": "https://www.eltiempo.com/economia/finanzas-personales/cuidado-campana-de-phishing-aprovecha-el-auge-de-bre-b-y-las-llaves-digitales-en-colombia-para-robar-datos-bancarios-3474814",
+        "publisher": "El Tiempo (cita a Kaspersky)",
+        "date": "2025-07-27",
+        "kind": "news"
+      }
+    ],
+    "evidence": {
+      "description": "El Tiempo lo lista entre los dominios fraudulentos de una campaña por SMS que usa Bre-B y las llaves digitales como señuelo; atribuye el hallazgo a Kaspersky. Según el artículo, los dominios filtran por geolocalización (solo Colombia, desde móviles)."
+    },
+    "verification": {
+      "verified_by": "Kaspersky, según El Tiempo",
+      "method": "Lectura de la nota periodística; no se visitó el sitio."
+    },
+    "notes": "La fuente no dice qué entidad suplanta cada dominio; se usa la marca 'bre-b' porque es el señuelo de la campaña."
+  },
+  {
+    "id": "cnd-2026-000019",
+    "indicator": "bancamovilcol.com",
+    "indicator_defanged": "bancamovilcol[.]com",
+    "indicator_kind": "domain",
+    "domain": "bancamovilcol.com",
+    "type": "phishing",
+    "brand": "bre-b",
+    "brand_name": "Bre-B (sistema de pagos inmediatos)",
+    "sector": "payments",
+    "country": "CO",
+    "status": "reported",
+    "first_seen": "2025-07-27",
+    "reported_at": "2025-07-27",
+    "channel": "sms",
+    "lure": "Bre-B y el registro de llaves digitales; el SMS lleva a un portal que copia a una entidad financiera",
+    "data_targeted": [
+      "bank_data"
+    ],
+    "infrastructure": {
+      "ip": null,
+      "hosting": null,
+      "registrar": null,
+      "tld": "com",
+      "created_at": null
+    },
+    "campaign": "Campaña de phishing con Bre-B y llaves digitales (Kaspersky)",
+    "actor": null,
+    "sources": [
+      {
+        "url": "https://www.eltiempo.com/economia/finanzas-personales/cuidado-campana-de-phishing-aprovecha-el-auge-de-bre-b-y-las-llaves-digitales-en-colombia-para-robar-datos-bancarios-3474814",
+        "publisher": "El Tiempo (cita a Kaspersky)",
+        "date": "2025-07-27",
+        "kind": "news"
+      }
+    ],
+    "evidence": {
+      "description": "El Tiempo lo lista entre los dominios fraudulentos de una campaña por SMS que usa Bre-B y las llaves digitales como señuelo; atribuye el hallazgo a Kaspersky. Según el artículo, los dominios filtran por geolocalización (solo Colombia, desde móviles)."
+    },
+    "verification": {
+      "verified_by": "Kaspersky, según El Tiempo",
+      "method": "Lectura de la nota periodística; no se visitó el sitio."
+    },
+    "notes": "La fuente no dice qué entidad suplanta cada dominio; se usa la marca 'bre-b' porque es el señuelo de la campaña."
+  },
+  {
+    "id": "cnd-2026-000020",
+    "indicator": "portaltransaccionalbamcolombiia.com",
+    "indicator_defanged": "portaltransaccionalbamcolombiia[.]com",
+    "indicator_kind": "domain",
+    "domain": "portaltransaccionalbamcolombiia.com",
+    "type": "phishing",
+    "brand": "bre-b",
+    "brand_name": "Bre-B (sistema de pagos inmediatos)",
+    "sector": "payments",
+    "country": "CO",
+    "status": "reported",
+    "first_seen": "2025-07-27",
+    "reported_at": "2025-07-27",
+    "channel": "sms",
+    "lure": "Bre-B y el registro de llaves digitales; el SMS lleva a un portal que copia a una entidad financiera",
+    "data_targeted": [
+      "bank_data"
+    ],
+    "infrastructure": {
+      "ip": null,
+      "hosting": null,
+      "registrar": null,
+      "tld": "com",
+      "created_at": null
+    },
+    "campaign": "Campaña de phishing con Bre-B y llaves digitales (Kaspersky)",
+    "actor": null,
+    "sources": [
+      {
+        "url": "https://www.eltiempo.com/economia/finanzas-personales/cuidado-campana-de-phishing-aprovecha-el-auge-de-bre-b-y-las-llaves-digitales-en-colombia-para-robar-datos-bancarios-3474814",
+        "publisher": "El Tiempo (cita a Kaspersky)",
+        "date": "2025-07-27",
+        "kind": "news"
+      }
+    ],
+    "evidence": {
+      "description": "El Tiempo lo lista entre los dominios fraudulentos de una campaña por SMS que usa Bre-B y las llaves digitales como señuelo; atribuye el hallazgo a Kaspersky. Según el artículo, los dominios filtran por geolocalización (solo Colombia, desde móviles)."
+    },
+    "verification": {
+      "verified_by": "Kaspersky, según El Tiempo",
+      "method": "Lectura de la nota periodística; no se visitó el sitio."
+    },
+    "notes": "La fuente no dice qué entidad suplanta cada dominio; se usa la marca 'bre-b' porque es el señuelo de la campaña."
+  },
+  {
+    "id": "cnd-2026-000021",
+    "indicator": "psebre-b.st",
+    "indicator_defanged": "psebre-b[.]st",
+    "indicator_kind": "domain",
+    "domain": "psebre-b.st",
+    "type": "phishing",
+    "brand": "bre-b",
+    "brand_name": "Bre-B (sistema de pagos inmediatos)",
+    "sector": "payments",
+    "country": "CO",
+    "status": "reported",
+    "first_seen": "2026-06-25",
+    "reported_at": "2026-06-25",
+    "channel": "web",
+    "lure": "Portal falso de pago de facturas de servicios y entidades financieras (PSE y Bre-B)",
+    "data_targeted": null,
+    "infrastructure": {
+      "ip": null,
+      "hosting": null,
+      "registrar": null,
+      "tld": "st",
+      "created_at": null
+    },
+    "campaign": null,
+    "actor": null,
+    "sources": [
+      {
+        "url": "https://lumu.io/blog/seo-poisoning-payment-gateway-fraud/amp/",
+        "publisher": "Lumu Technologies",
+        "date": "2026-06-25",
+        "kind": "vendor_research"
+      }
+    ],
+    "evidence": {
+      "description": "Lumu Technologies publica este dominio como indicador de compromiso de una red de portales de pago falsos de servicios públicos y entidades financieras en Colombia, que abusa de PSE y Bre-B (informe publicado el 25 de junio de 2026)."
+    },
+    "verification": {
+      "verified_by": "Lumu Technologies",
+      "method": "Informe de investigación de un proveedor de seguridad con lista de indicadores; no se visitó el sitio."
+    },
+    "notes": "Marca nombrada en el informe. Fecha = publicación del informe; la infraestructura estuvo activa desde noviembre de 2025 según el informe. El informe lista 4 IP de alojamiento (entre otras, AS de Proton66) sin asociarlas a cada dominio."
+  },
+  {
+    "id": "cnd-2026-000032",
+    "indicator": "psebre-b.com",
+    "indicator_defanged": "psebre-b[.]com",
+    "indicator_kind": "domain",
+    "domain": "psebre-b.com",
+    "type": "phishing",
+    "brand": "bre-b",
+    "brand_name": "Bre-B (sistema de pagos inmediatos)",
+    "sector": "payments",
+    "country": "CO",
+    "status": "reported",
+    "first_seen": "2026-06-25",
+    "reported_at": "2026-06-25",
+    "channel": "web",
+    "lure": "Portal falso de pago de facturas de servicios y entidades financieras (PSE y Bre-B)",
+    "data_targeted": null,
+    "infrastructure": {
+      "ip": null,
+      "hosting": null,
+      "registrar": null,
+      "tld": "com",
+      "created_at": null
+    },
+    "campaign": null,
+    "actor": null,
+    "sources": [
+      {
+        "url": "https://lumu.io/blog/seo-poisoning-payment-gateway-fraud/amp/",
+        "publisher": "Lumu Technologies",
+        "date": "2026-06-25",
+        "kind": "vendor_research"
+      }
+    ],
+    "evidence": {
+      "description": "Lumu Technologies publica este dominio como indicador de compromiso de una red de portales de pago falsos de servicios públicos y entidades financieras en Colombia, que abusa de PSE y Bre-B (informe publicado el 25 de junio de 2026)."
+    },
+    "verification": {
+      "verified_by": "Lumu Technologies",
+      "method": "Informe de investigación de un proveedor de seguridad con lista de indicadores; no se visitó el sitio."
+    },
+    "notes": "Marca nombrada en el informe. Fecha = publicación del informe; la infraestructura estuvo activa desde noviembre de 2025 según el informe. El informe lista 4 IP de alojamiento (entre otras, AS de Proton66) sin asociarlas a cada dominio."
+  },
+  {
+    "id": "cnd-2026-000046",
+    "indicator": "pasp-gov.co3auth111.website",
+    "indicator_defanged": "pasp-gov[.]co3auth111[.]website",
+    "indicator_kind": "domain",
+    "domain": "pasp-gov.co3auth111.website",
+    "type": "phishing",
+    "brand": "cancilleria-colombia",
+    "brand_name": "Ministerio de Relaciones Exteriores (Cancillería) de Colombia",
+    "sector": "government",
+    "country": "CO",
+    "status": "confirmed",
+    "first_seen": "2026-06-04",
+    "reported_at": "2026-06-04",
+    "channel": "web",
+    "lure": "Citas para pasaporte",
+    "data_targeted": null,
+    "infrastructure": {
+      "ip": null,
+      "hosting": null,
+      "registrar": null,
+      "tld": "website",
+      "created_at": null
+    },
+    "campaign": null,
+    "actor": null,
+    "sources": [
+      {
+        "url": "https://www.vanguardia.com/colombia/2026/06/04/cancilleria-denuncia-una-pagina-web-falsa-que-estafa-con-citas-para-el-pasaporte",
+        "publisher": "Vanguardia (cita la alerta del Ministerio de Relaciones Exteriores)",
+        "date": "2026-06-04",
+        "kind": "news"
+      }
+    ],
+    "evidence": {
+      "description": "Vanguardia reporta que el Ministerio de Relaciones Exteriores denunció este portal falso que vendía citas de pasaporte y copia su identidad visual. El portal oficial es www.cancilleria.gov.co."
+    },
+    "verification": {
+      "verified_by": "Ministerio de Relaciones Exteriores de Colombia",
+      "method": "Alerta pública del propio Ministerio, leída a través de la nota de Vanguardia."
+    },
+    "notes": "Se marca 'confirmed' porque la entidad suplantada emitió la alerta. No se leyó el comunicado original del Ministerio."
+  },
+  {
+    "id": "cnd-2026-000047",
+    "indicator": "micancilleria.com",
+    "indicator_defanged": "micancilleria[.]com",
+    "indicator_kind": "domain",
+    "domain": "micancilleria.com",
+    "type": "phishing",
+    "brand": "cancilleria-colombia",
+    "brand_name": "Ministerio de Relaciones Exteriores (Cancillería) de Colombia",
+    "sector": "government",
+    "country": "CO",
+    "status": "reported",
+    "first_seen": "2026-09-30",
+    "reported_at": "2026-09-30",
+    "channel": "web",
+    "lure": "Trámite de pasaporte en un sitio que simula ser oficial",
+    "data_targeted": null,
+    "infrastructure": {
+      "ip": null,
+      "hosting": null,
+      "registrar": null,
+      "tld": "com",
+      "created_at": null
+    },
+    "campaign": null,
+    "actor": null,
+    "sources": [
+      {
+        "url": "https://www.noticiasrcn.com/colombia/estafan-a-mas-de-200-personas-que-tramitaron-su-pasaporte-en-pagina-web-falsa-1066814",
+        "publisher": "Noticias RCN (cita la alerta de la Gobernación de Bolívar)",
+        "date": "2026-09-30",
+        "kind": "news"
+      }
+    ],
+    "evidence": {
+      "description": "Noticias RCN reporta una alerta de la Gobernación de Bolívar sobre este sitio que simula ser oficial para trámites de pasaporte; indica más de 200 personas estafadas y que el dominio seguía activo."
+    },
+    "verification": {
+      "verified_by": "Gobernación de Bolívar, según Noticias RCN",
+      "method": "Lectura de la nota periodística; no se visitó el sitio."
+    },
+    "notes": "La marca se infiere (trámite de pasaporte); la nota no nombra a la Cancillería de forma explícita. El sitio oficial indicado por la Gobernación es www.gobernaciondebolivar.gov.co."
+  },
+  {
+    "id": "cnd-2026-000048",
+    "indicator": "laminascol.linkpc.net",
+    "indicator_defanged": "laminascol[.]linkpc[.]net",
+    "indicator_kind": "domain",
+    "domain": "laminascol.linkpc.net",
+    "type": "malware",
+    "brand": "cancilleria-colombia",
+    "brand_name": "Ministerio de Relaciones Exteriores (Cancillería) de Colombia",
+    "sector": "government",
+    "country": "CO",
+    "status": "reported",
+    "first_seen": "2023-01-05",
+    "reported_at": "2023-01-05",
+    "channel": "email",
+    "lure": "Trámite migratorio pendiente, con archivo nombrado como Migración Colombia (suplantando a la Cancillería)",
+    "data_targeted": [
+      "app_install"
+    ],
+    "infrastructure": {
+      "ip": null,
+      "hosting": "Servicio de dominios dinámicos gratuitos linkpc.net",
+      "registrar": null,
+      "tld": "net",
+      "created_at": null
+    },
+    "campaign": "Campaña de BlindEagle contra Colombia y Ecuador",
+    "actor": "BlindEagle",
+    "sources": [
+      {
+        "url": "https://research.checkpoint.com/2023/blindeagle-targeting-ecuador-with-sharpened-tools/",
+        "publisher": "Check Point Research",
+        "date": "2023-01-05",
+        "kind": "vendor_research"
+      }
+    ],
+    "evidence": {
+      "description": "Check Point Research lo documenta como servidor C2 de QuasarRAT en una campaña de BlindEagle con correos que suplantan al Ministerio de Relaciones Exteriores de Colombia (señuelo de trámite migratorio pendiente)."
+    },
+    "verification": {
+      "verified_by": "Check Point Research",
+      "method": "Análisis técnico de una muestra; se leyó el informe, no se descargó ninguna muestra."
+    },
+    "notes": "Es infraestructura del atacante (C2), no la página que suplanta a la marca. El informe incluye una tabla de hashes SHA-256 de la cadena de infección; no se copian aquí porque el informe no asocia cada hash a este dominio."
+  },
+  {
+    "id": "cnd-2026-000010",
+    "indicator": "pagocuotacolsanitas.com",
+    "indicator_defanged": "pagocuotacolsanitas[.]com",
+    "indicator_kind": "domain",
+    "domain": "pagocuotacolsanitas.com",
+    "type": "phishing",
+    "brand": "colsanitas",
+    "brand_name": "Colsanitas",
+    "sector": "health",
+    "country": "CO",
+    "status": "reported",
+    "first_seen": "2025-07-04",
+    "reported_at": "2025-07-04",
+    "channel": "unknown",
+    "lure": "Pago de factura o cuota de un servicio en un portal de pago falso",
+    "data_targeted": null,
+    "infrastructure": {
+      "ip": null,
+      "hosting": null,
+      "registrar": null,
+      "tld": "com",
+      "created_at": null
+    },
+    "campaign": null,
+    "actor": null,
+    "sources": [
+      {
+        "url": "https://lakalle.bluradio.com/noticias/tecnologia/ojo-al-pagar-por-internet-revelan-lista-de-paginas-con-las-que-mas-estafan-en-colombia-so35",
+        "publisher": "La Kalle (Blu Radio)",
+        "date": "2025-07-04",
+        "kind": "news"
+      }
+    ],
+    "evidence": {
+      "description": "La Kalle (Blu Radio) lo incluye en una lista de 'solo algunos ejemplos' de páginas de pago falsas, a partir de una publicación del investigador independiente Ivan ZaM (@IvanZaM1) del 3 de julio de 2025. El artículo indica que los sitios estaban inactivos al analizarlos."
+    },
+    "verification": {
+      "verified_by": "La Kalle (Blu Radio)",
+      "method": "Lectura de la nota periodística; no se visitó el sitio."
+    },
+    "notes": "La marca se infiere del nombre del dominio; la fuente solo nombra a las empresas suplantadas en general. El estado real hoy es desconocido: la fuente dice que estaban inactivos y podían reactivarse."
+  },
+  {
+    "id": "cnd-2026-000002",
+    "indicator": "daviplata-seguridad.net",
+    "indicator_defanged": "daviplata-seguridad[.]net",
+    "indicator_kind": "domain",
+    "domain": "daviplata-seguridad.net",
+    "type": "phishing",
+    "brand": "daviplata",
+    "brand_name": "Daviplata",
+    "sector": "wallet",
+    "country": "CO",
+    "status": "reported",
+    "first_seen": "2025-07-09",
+    "reported_at": "2025-07-09",
+    "channel": "unknown",
+    "lure": null,
+    "data_targeted": null,
+    "infrastructure": {
+      "ip": null,
+      "hosting": null,
+      "registrar": null,
+      "tld": "net",
+      "created_at": null
+    },
+    "campaign": null,
+    "actor": null,
+    "sources": [
+      {
+        "url": "https://www.noticiasrcn.com/economia/links-mas-peligrosos-en-colombia-asi-son-las-estafas-digitales-910585",
+        "publisher": "Noticias RCN",
+        "date": "2025-07-09",
+        "kind": "news"
+      }
+    ],
+    "evidence": {
+      "description": "Noticias RCN lista este dominio como ejemplo de enlace sospechoso en estafas bancarias en Colombia (9 de julio de 2025). El artículo no confirma la marca de forma explícita."
+    },
+    "verification": {
+      "verified_by": "Noticias RCN",
+      "method": "Lectura de la nota periodística; no se visitó el sitio."
+    },
+    "notes": "La marca se infiere del nombre del dominio; la fuente no la declara. El artículo los presenta como 'ejemplos', no como un reporte oficial."
+  },
+  {
+    "id": "cnd-2026-000049",
+    "indicator": "edificiobaldeares.linkpc.net",
+    "indicator_defanged": "edificiobaldeares[.]linkpc[.]net",
+    "indicator_kind": "domain",
+    "domain": "edificiobaldeares.linkpc.net",
+    "type": "malware",
+    "brand": "dian",
+    "brand_name": "DIAN",
+    "sector": "government",
+    "country": "CO",
+    "status": "reported",
+    "first_seen": "2024-09-05",
+    "reported_at": "2024-09-05",
+    "channel": "email",
+    "lure": "Falso aviso de embargo de la DIAN",
+    "data_targeted": [
+      "credentials"
+    ],
+    "infrastructure": {
+      "ip": null,
+      "hosting": "Servicio de dominios dinámicos linkpc.net",
+      "registrar": null,
+      "tld": "net",
+      "created_at": null
+    },
+    "campaign": "BlotchyQuasar",
+    "actor": "BlindEagle",
+    "sources": [
+      {
+        "url": "https://zscaler.com/blogs/security-research/blindeagle-targets-colombian-insurance-sector-blotchyquasar",
+        "publisher": "Zscaler ThreatLabz",
+        "date": "2024-09-05",
+        "kind": "vendor_research"
+      }
+    ],
+    "evidence": {
+      "description": "Zscaler ThreatLabz lo lista como dominio C2 de BlotchyQuasar en una campaña de BlindEagle que usa un falso aviso de embargo de la DIAN y apunta a empleados del sector asegurador colombiano; el malware registra credenciales de bancos y servicios de pago de Colombia y Ecuador.",
+      "sha256": [
+        "ec2dd6753e42f0e0b173a98f074aa41d2640390c163ae77999eb6c10ff7e2ebd"
+      ]
+    },
+    "verification": {
+      "verified_by": "Zscaler ThreatLabz",
+      "method": "Análisis técnico de una muestra; se leyó el informe, no se descargó ninguna muestra."
+    },
+    "notes": "Es infraestructura del atacante (C2), no una página que suplante a la DIAN. El hash corresponde a la muestra de BlotchyQuasar del informe; la relación exacta con este dominio la da el informe de Zscaler."
+  },
+  {
+    "id": "cnd-2026-000029",
+    "indicator": "pagos-emcali.st",
+    "indicator_defanged": "pagos-emcali[.]st",
+    "indicator_kind": "domain",
+    "domain": "pagos-emcali.st",
+    "type": "phishing",
+    "brand": "emcali",
+    "brand_name": "Emcali",
+    "sector": "utility",
+    "country": "CO",
+    "status": "reported",
+    "first_seen": "2026-06-25",
+    "reported_at": "2026-06-25",
+    "channel": "web",
+    "lure": "Portal falso de pago de facturas de servicios y entidades financieras (PSE y Bre-B)",
+    "data_targeted": null,
+    "infrastructure": {
+      "ip": null,
+      "hosting": null,
+      "registrar": null,
+      "tld": "st",
+      "created_at": null
+    },
+    "campaign": null,
+    "actor": null,
+    "sources": [
+      {
+        "url": "https://lumu.io/blog/seo-poisoning-payment-gateway-fraud/amp/",
+        "publisher": "Lumu Technologies",
+        "date": "2026-06-25",
+        "kind": "vendor_research"
+      }
+    ],
+    "evidence": {
+      "description": "Lumu Technologies publica este dominio como indicador de compromiso de una red de portales de pago falsos de servicios públicos y entidades financieras en Colombia, que abusa de PSE y Bre-B (informe publicado el 25 de junio de 2026)."
+    },
+    "verification": {
+      "verified_by": "Lumu Technologies",
+      "method": "Informe de investigación de un proveedor de seguridad con lista de indicadores; no se visitó el sitio."
+    },
+    "notes": "La marca se infiere del nombre del dominio; el informe no la nombra de forma explícita. Fecha = publicación del informe; la infraestructura estuvo activa desde noviembre de 2025 según el informe. El informe lista 4 IP de alojamiento (entre otras, AS de Proton66) sin asociarlas a cada dominio."
+  },
+  {
+    "id": "cnd-2026-000038",
+    "indicator": "emcalipagos.st",
+    "indicator_defanged": "emcalipagos[.]st",
+    "indicator_kind": "domain",
+    "domain": "emcalipagos.st",
+    "type": "phishing",
+    "brand": "emcali",
+    "brand_name": "Emcali",
+    "sector": "utility",
+    "country": "CO",
+    "status": "reported",
+    "first_seen": "2026-06-25",
+    "reported_at": "2026-06-25",
+    "channel": "web",
+    "lure": "Portal falso de pago de facturas de servicios y entidades financieras (PSE y Bre-B)",
+    "data_targeted": null,
+    "infrastructure": {
+      "ip": null,
+      "hosting": null,
+      "registrar": null,
+      "tld": "st",
+      "created_at": null
+    },
+    "campaign": null,
+    "actor": null,
+    "sources": [
+      {
+        "url": "https://lumu.io/blog/seo-poisoning-payment-gateway-fraud/amp/",
+        "publisher": "Lumu Technologies",
+        "date": "2026-06-25",
+        "kind": "vendor_research"
+      }
+    ],
+    "evidence": {
+      "description": "Lumu Technologies publica este dominio como indicador de compromiso de una red de portales de pago falsos de servicios públicos y entidades financieras en Colombia, que abusa de PSE y Bre-B (informe publicado el 25 de junio de 2026)."
+    },
+    "verification": {
+      "verified_by": "Lumu Technologies",
+      "method": "Informe de investigación de un proveedor de seguridad con lista de indicadores; no se visitó el sitio."
+    },
+    "notes": "La marca se infiere del nombre del dominio; el informe no la nombra de forma explícita. Fecha = publicación del informe; la infraestructura estuvo activa desde noviembre de 2025 según el informe. El informe lista 4 IP de alojamiento (entre otras, AS de Proton66) sin asociarlas a cada dominio."
+  },
+  {
+    "id": "cnd-2026-000006",
+    "indicator": "pagosdefacturaenel.com",
+    "indicator_defanged": "pagosdefacturaenel[.]com",
+    "indicator_kind": "domain",
+    "domain": "pagosdefacturaenel.com",
+    "type": "phishing",
+    "brand": "enel-colombia",
+    "brand_name": "Enel Colombia (antes Codensa)",
+    "sector": "utility",
+    "country": "CO",
+    "status": "reported",
+    "first_seen": "2025-07-04",
+    "reported_at": "2025-07-04",
+    "channel": "unknown",
+    "lure": "Pago de factura o cuota de un servicio en un portal de pago falso",
+    "data_targeted": null,
+    "infrastructure": {
+      "ip": null,
+      "hosting": null,
+      "registrar": null,
+      "tld": "com",
+      "created_at": null
+    },
+    "campaign": null,
+    "actor": null,
+    "sources": [
+      {
+        "url": "https://lakalle.bluradio.com/noticias/tecnologia/ojo-al-pagar-por-internet-revelan-lista-de-paginas-con-las-que-mas-estafan-en-colombia-so35",
+        "publisher": "La Kalle (Blu Radio)",
+        "date": "2025-07-04",
+        "kind": "news"
+      }
+    ],
+    "evidence": {
+      "description": "La Kalle (Blu Radio) lo incluye en una lista de 'solo algunos ejemplos' de páginas de pago falsas, a partir de una publicación del investigador independiente Ivan ZaM (@IvanZaM1) del 3 de julio de 2025. El artículo indica que los sitios estaban inactivos al analizarlos."
+    },
+    "verification": {
+      "verified_by": "La Kalle (Blu Radio)",
+      "method": "Lectura de la nota periodística; no se visitó el sitio."
+    },
+    "notes": "La marca se infiere del nombre del dominio; la fuente solo nombra a las empresas suplantadas en general. El estado real hoy es desconocido: la fuente dice que estaban inactivos y podían reactivarse."
+  },
+  {
+    "id": "cnd-2026-000009",
+    "indicator": "facturacreditocodensaa.com",
+    "indicator_defanged": "facturacreditocodensaa[.]com",
+    "indicator_kind": "domain",
+    "domain": "facturacreditocodensaa.com",
+    "type": "phishing",
+    "brand": "enel-colombia",
+    "brand_name": "Enel Colombia (antes Codensa)",
+    "sector": "utility",
+    "country": "CO",
+    "status": "reported",
+    "first_seen": "2025-07-04",
+    "reported_at": "2025-07-04",
+    "channel": "unknown",
+    "lure": "Pago de factura o cuota de un servicio en un portal de pago falso",
+    "data_targeted": null,
+    "infrastructure": {
+      "ip": null,
+      "hosting": null,
+      "registrar": null,
+      "tld": "com",
+      "created_at": null
+    },
+    "campaign": null,
+    "actor": null,
+    "sources": [
+      {
+        "url": "https://lakalle.bluradio.com/noticias/tecnologia/ojo-al-pagar-por-internet-revelan-lista-de-paginas-con-las-que-mas-estafan-en-colombia-so35",
+        "publisher": "La Kalle (Blu Radio)",
+        "date": "2025-07-04",
+        "kind": "news"
+      }
+    ],
+    "evidence": {
+      "description": "La Kalle (Blu Radio) lo incluye en una lista de 'solo algunos ejemplos' de páginas de pago falsas, a partir de una publicación del investigador independiente Ivan ZaM (@IvanZaM1) del 3 de julio de 2025. El artículo indica que los sitios estaban inactivos al analizarlos."
+    },
+    "verification": {
+      "verified_by": "La Kalle (Blu Radio)",
+      "method": "Lectura de la nota periodística; no se visitó el sitio."
+    },
+    "notes": "La marca se infiere del nombre del dominio; la fuente solo nombra a las empresas suplantadas en general. El estado real hoy es desconocido: la fuente dice que estaban inactivos y podían reactivarse."
+  },
+  {
+    "id": "cnd-2026-000030",
+    "indicator": "pagos-enel.st",
+    "indicator_defanged": "pagos-enel[.]st",
+    "indicator_kind": "domain",
+    "domain": "pagos-enel.st",
+    "type": "phishing",
+    "brand": "enel-colombia",
+    "brand_name": "Enel Colombia (antes Codensa)",
+    "sector": "utility",
+    "country": "CO",
+    "status": "reported",
+    "first_seen": "2026-06-25",
+    "reported_at": "2026-06-25",
+    "channel": "web",
+    "lure": "Portal falso de pago de facturas de servicios y entidades financieras (PSE y Bre-B)",
+    "data_targeted": null,
+    "infrastructure": {
+      "ip": null,
+      "hosting": null,
+      "registrar": null,
+      "tld": "st",
+      "created_at": null
+    },
+    "campaign": null,
+    "actor": null,
+    "sources": [
+      {
+        "url": "https://lumu.io/blog/seo-poisoning-payment-gateway-fraud/amp/",
+        "publisher": "Lumu Technologies",
+        "date": "2026-06-25",
+        "kind": "vendor_research"
+      }
+    ],
+    "evidence": {
+      "description": "Lumu Technologies publica este dominio como indicador de compromiso de una red de portales de pago falsos de servicios públicos y entidades financieras en Colombia, que abusa de PSE y Bre-B (informe publicado el 25 de junio de 2026)."
+    },
+    "verification": {
+      "verified_by": "Lumu Technologies",
+      "method": "Informe de investigación de un proveedor de seguridad con lista de indicadores; no se visitó el sitio."
+    },
+    "notes": "Marca nombrada en el informe. Fecha = publicación del informe; la infraestructura estuvo activa desde noviembre de 2025 según el informe. El informe lista 4 IP de alojamiento (entre otras, AS de Proton66) sin asociarlas a cada dominio."
+  },
+  {
+    "id": "cnd-2026-000039",
+    "indicator": "enelcodensapse.st",
+    "indicator_defanged": "enelcodensapse[.]st",
+    "indicator_kind": "domain",
+    "domain": "enelcodensapse.st",
+    "type": "phishing",
+    "brand": "enel-colombia",
+    "brand_name": "Enel Colombia (antes Codensa)",
+    "sector": "utility",
+    "country": "CO",
+    "status": "reported",
+    "first_seen": "2026-06-25",
+    "reported_at": "2026-06-25",
+    "channel": "web",
+    "lure": "Portal falso de pago de facturas de servicios y entidades financieras (PSE y Bre-B)",
+    "data_targeted": null,
+    "infrastructure": {
+      "ip": null,
+      "hosting": null,
+      "registrar": null,
+      "tld": "st",
+      "created_at": null
+    },
+    "campaign": null,
+    "actor": null,
+    "sources": [
+      {
+        "url": "https://lumu.io/blog/seo-poisoning-payment-gateway-fraud/amp/",
+        "publisher": "Lumu Technologies",
+        "date": "2026-06-25",
+        "kind": "vendor_research"
+      }
+    ],
+    "evidence": {
+      "description": "Lumu Technologies publica este dominio como indicador de compromiso de una red de portales de pago falsos de servicios públicos y entidades financieras en Colombia, que abusa de PSE y Bre-B (informe publicado el 25 de junio de 2026)."
+    },
+    "verification": {
+      "verified_by": "Lumu Technologies",
+      "method": "Informe de investigación de un proveedor de seguridad con lista de indicadores; no se visitó el sitio."
+    },
+    "notes": "Marca nombrada en el informe. Fecha = publicación del informe; la infraestructura estuvo activa desde noviembre de 2025 según el informe. El informe lista 4 IP de alojamiento (entre otras, AS de Proton66) sin asociarlas a cada dominio."
+  },
+  {
+    "id": "cnd-2026-000040",
+    "indicator": "epmfactura.st",
+    "indicator_defanged": "epmfactura[.]st",
+    "indicator_kind": "domain",
+    "domain": "epmfactura.st",
+    "type": "phishing",
+    "brand": "epm",
+    "brand_name": "Empresas Públicas de Medellín (EPM)",
+    "sector": "utility",
+    "country": "CO",
+    "status": "reported",
+    "first_seen": "2026-06-25",
+    "reported_at": "2026-06-25",
+    "channel": "web",
+    "lure": "Portal falso de pago de facturas de servicios y entidades financieras (PSE y Bre-B)",
+    "data_targeted": null,
+    "infrastructure": {
+      "ip": null,
+      "hosting": null,
+      "registrar": null,
+      "tld": "st",
+      "created_at": null
+    },
+    "campaign": null,
+    "actor": null,
+    "sources": [
+      {
+        "url": "https://lumu.io/blog/seo-poisoning-payment-gateway-fraud/amp/",
+        "publisher": "Lumu Technologies",
+        "date": "2026-06-25",
+        "kind": "vendor_research"
+      }
+    ],
+    "evidence": {
+      "description": "Lumu Technologies publica este dominio como indicador de compromiso de una red de portales de pago falsos de servicios públicos y entidades financieras en Colombia, que abusa de PSE y Bre-B (informe publicado el 25 de junio de 2026)."
+    },
+    "verification": {
+      "verified_by": "Lumu Technologies",
+      "method": "Informe de investigación de un proveedor de seguridad con lista de indicadores; no se visitó el sitio."
+    },
+    "notes": "La marca se infiere del nombre del dominio; el informe no la nombra de forma explícita. Fecha = publicación del informe; la infraestructura estuvo activa desde noviembre de 2025 según el informe. El informe lista 4 IP de alojamiento (entre otras, AS de Proton66) sin asociarlas a cada dominio."
+  },
+  {
+    "id": "cnd-2026-000041",
+    "indicator": "epmpagarfactura.st",
+    "indicator_defanged": "epmpagarfactura[.]st",
+    "indicator_kind": "domain",
+    "domain": "epmpagarfactura.st",
+    "type": "phishing",
+    "brand": "epm",
+    "brand_name": "Empresas Públicas de Medellín (EPM)",
+    "sector": "utility",
+    "country": "CO",
+    "status": "reported",
+    "first_seen": "2026-06-25",
+    "reported_at": "2026-06-25",
+    "channel": "web",
+    "lure": "Portal falso de pago de facturas de servicios y entidades financieras (PSE y Bre-B)",
+    "data_targeted": null,
+    "infrastructure": {
+      "ip": null,
+      "hosting": null,
+      "registrar": null,
+      "tld": "st",
+      "created_at": null
+    },
+    "campaign": null,
+    "actor": null,
+    "sources": [
+      {
+        "url": "https://lumu.io/blog/seo-poisoning-payment-gateway-fraud/amp/",
+        "publisher": "Lumu Technologies",
+        "date": "2026-06-25",
+        "kind": "vendor_research"
+      }
+    ],
+    "evidence": {
+      "description": "Lumu Technologies publica este dominio como indicador de compromiso de una red de portales de pago falsos de servicios públicos y entidades financieras en Colombia, que abusa de PSE y Bre-B (informe publicado el 25 de junio de 2026)."
+    },
+    "verification": {
+      "verified_by": "Lumu Technologies",
+      "method": "Informe de investigación de un proveedor de seguridad con lista de indicadores; no se visitó el sitio."
+    },
+    "notes": "La marca se infiere del nombre del dominio; el informe no la nombra de forma explícita. Fecha = publicación del informe; la infraestructura estuvo activa desde noviembre de 2025 según el informe. El informe lista 4 IP de alojamiento (entre otras, AS de Proton66) sin asociarlas a cada dominio."
+  },
+  {
+    "id": "cnd-2026-000042",
+    "indicator": "epmpagos.st",
+    "indicator_defanged": "epmpagos[.]st",
+    "indicator_kind": "domain",
+    "domain": "epmpagos.st",
+    "type": "phishing",
+    "brand": "epm",
+    "brand_name": "Empresas Públicas de Medellín (EPM)",
+    "sector": "utility",
+    "country": "CO",
+    "status": "reported",
+    "first_seen": "2026-06-25",
+    "reported_at": "2026-06-25",
+    "channel": "web",
+    "lure": "Portal falso de pago de facturas de servicios y entidades financieras (PSE y Bre-B)",
+    "data_targeted": null,
+    "infrastructure": {
+      "ip": null,
+      "hosting": null,
+      "registrar": null,
+      "tld": "st",
+      "created_at": null
+    },
+    "campaign": null,
+    "actor": null,
+    "sources": [
+      {
+        "url": "https://lumu.io/blog/seo-poisoning-payment-gateway-fraud/amp/",
+        "publisher": "Lumu Technologies",
+        "date": "2026-06-25",
+        "kind": "vendor_research"
+      }
+    ],
+    "evidence": {
+      "description": "Lumu Technologies publica este dominio como indicador de compromiso de una red de portales de pago falsos de servicios públicos y entidades financieras en Colombia, que abusa de PSE y Bre-B (informe publicado el 25 de junio de 2026)."
+    },
+    "verification": {
+      "verified_by": "Lumu Technologies",
+      "method": "Informe de investigación de un proveedor de seguridad con lista de indicadores; no se visitó el sitio."
+    },
+    "notes": "La marca se infiere del nombre del dominio; el informe no la nombra de forma explícita. Fecha = publicación del informe; la infraestructura estuvo activa desde noviembre de 2025 según el informe. El informe lista 4 IP de alojamiento (entre otras, AS de Proton66) sin asociarlas a cada dominio."
+  },
+  {
+    "id": "cnd-2026-000043",
+    "indicator": "epmpse.st",
+    "indicator_defanged": "epmpse[.]st",
+    "indicator_kind": "domain",
+    "domain": "epmpse.st",
+    "type": "phishing",
+    "brand": "epm",
+    "brand_name": "Empresas Públicas de Medellín (EPM)",
+    "sector": "utility",
+    "country": "CO",
+    "status": "reported",
+    "first_seen": "2026-06-25",
+    "reported_at": "2026-06-25",
+    "channel": "web",
+    "lure": "Portal falso de pago de facturas de servicios y entidades financieras (PSE y Bre-B)",
+    "data_targeted": null,
+    "infrastructure": {
+      "ip": null,
+      "hosting": null,
+      "registrar": null,
+      "tld": "st",
+      "created_at": null
+    },
+    "campaign": null,
+    "actor": null,
+    "sources": [
+      {
+        "url": "https://lumu.io/blog/seo-poisoning-payment-gateway-fraud/amp/",
+        "publisher": "Lumu Technologies",
+        "date": "2026-06-25",
+        "kind": "vendor_research"
+      }
+    ],
+    "evidence": {
+      "description": "Lumu Technologies publica este dominio como indicador de compromiso de una red de portales de pago falsos de servicios públicos y entidades financieras en Colombia, que abusa de PSE y Bre-B (informe publicado el 25 de junio de 2026)."
+    },
+    "verification": {
+      "verified_by": "Lumu Technologies",
+      "method": "Informe de investigación de un proveedor de seguridad con lista de indicadores; no se visitó el sitio."
+    },
+    "notes": "La marca se infiere del nombre del dominio; el informe no la nombra de forma explícita. Fecha = publicación del informe; la infraestructura estuvo activa desde noviembre de 2025 según el informe. El informe lista 4 IP de alojamiento (entre otras, AS de Proton66) sin asociarlas a cada dominio."
+  },
+  {
+    "id": "cnd-2026-000044",
+    "indicator": "finesa.st",
+    "indicator_defanged": "finesa[.]st",
+    "indicator_kind": "domain",
+    "domain": "finesa.st",
+    "type": "phishing",
+    "brand": "finesa",
+    "brand_name": "Finesa",
+    "sector": "finance",
+    "country": "CO",
+    "status": "reported",
+    "first_seen": "2026-06-25",
+    "reported_at": "2026-06-25",
+    "channel": "web",
+    "lure": "Portal falso de pago de facturas de servicios y entidades financieras (PSE y Bre-B)",
+    "data_targeted": null,
+    "infrastructure": {
+      "ip": null,
+      "hosting": null,
+      "registrar": null,
+      "tld": "st",
+      "created_at": null
+    },
+    "campaign": null,
+    "actor": null,
+    "sources": [
+      {
+        "url": "https://lumu.io/blog/seo-poisoning-payment-gateway-fraud/amp/",
+        "publisher": "Lumu Technologies",
+        "date": "2026-06-25",
+        "kind": "vendor_research"
+      }
+    ],
+    "evidence": {
+      "description": "Lumu Technologies publica este dominio como indicador de compromiso de una red de portales de pago falsos de servicios públicos y entidades financieras en Colombia, que abusa de PSE y Bre-B (informe publicado el 25 de junio de 2026)."
+    },
+    "verification": {
+      "verified_by": "Lumu Technologies",
+      "method": "Informe de investigación de un proveedor de seguridad con lista de indicadores; no se visitó el sitio."
+    },
+    "notes": "Marca nombrada en el informe. Fecha = publicación del informe; la infraestructura estuvo activa desde noviembre de 2025 según el informe. El informe lista 4 IP de alojamiento (entre otras, AS de Proton66) sin asociarlas a cada dominio."
+  },
+  {
+    "id": "cnd-2026-000025",
+    "indicator": "pagar-factura-las-ceibas.st",
+    "indicator_defanged": "pagar-factura-las-ceibas[.]st",
+    "indicator_kind": "domain",
+    "domain": "pagar-factura-las-ceibas.st",
+    "type": "phishing",
+    "brand": "las-ceibas",
+    "brand_name": "Las Ceibas",
+    "sector": "utility",
+    "country": "CO",
+    "status": "reported",
+    "first_seen": "2026-06-25",
+    "reported_at": "2026-06-25",
+    "channel": "web",
+    "lure": "Portal falso de pago de facturas de servicios y entidades financieras (PSE y Bre-B)",
+    "data_targeted": null,
+    "infrastructure": {
+      "ip": null,
+      "hosting": null,
+      "registrar": null,
+      "tld": "st",
+      "created_at": null
+    },
+    "campaign": null,
+    "actor": null,
+    "sources": [
+      {
+        "url": "https://lumu.io/blog/seo-poisoning-payment-gateway-fraud/amp/",
+        "publisher": "Lumu Technologies",
+        "date": "2026-06-25",
+        "kind": "vendor_research"
+      }
+    ],
+    "evidence": {
+      "description": "Lumu Technologies publica este dominio como indicador de compromiso de una red de portales de pago falsos de servicios públicos y entidades financieras en Colombia, que abusa de PSE y Bre-B (informe publicado el 25 de junio de 2026)."
+    },
+    "verification": {
+      "verified_by": "Lumu Technologies",
+      "method": "Informe de investigación de un proveedor de seguridad con lista de indicadores; no se visitó el sitio."
+    },
+    "notes": "Marca nombrada en el informe. Fecha = publicación del informe; la infraestructura estuvo activa desde noviembre de 2025 según el informe. El informe lista 4 IP de alojamiento (entre otras, AS de Proton66) sin asociarlas a cada dominio."
+  },
+  {
+    "id": "cnd-2026-000008",
+    "indicator": "soatmundiial.com",
+    "indicator_defanged": "soatmundiial[.]com",
+    "indicator_kind": "domain",
+    "domain": "soatmundiial.com",
+    "type": "phishing",
+    "brand": "mundial-seguros",
+    "brand_name": "Mundial de Seguros",
+    "sector": "insurance",
+    "country": "CO",
+    "status": "reported",
+    "first_seen": "2025-07-04",
+    "reported_at": "2025-07-04",
+    "channel": "unknown",
+    "lure": "Pago de factura o cuota de un servicio en un portal de pago falso",
+    "data_targeted": null,
+    "infrastructure": {
+      "ip": null,
+      "hosting": null,
+      "registrar": null,
+      "tld": "com",
+      "created_at": null
+    },
+    "campaign": null,
+    "actor": null,
+    "sources": [
+      {
+        "url": "https://lakalle.bluradio.com/noticias/tecnologia/ojo-al-pagar-por-internet-revelan-lista-de-paginas-con-las-que-mas-estafan-en-colombia-so35",
+        "publisher": "La Kalle (Blu Radio)",
+        "date": "2025-07-04",
+        "kind": "news"
+      }
+    ],
+    "evidence": {
+      "description": "La Kalle (Blu Radio) lo incluye en una lista de 'solo algunos ejemplos' de páginas de pago falsas, a partir de una publicación del investigador independiente Ivan ZaM (@IvanZaM1) del 3 de julio de 2025. El artículo indica que los sitios estaban inactivos al analizarlos."
+    },
+    "verification": {
+      "verified_by": "La Kalle (Blu Radio)",
+      "method": "Lectura de la nota periodística; no se visitó el sitio."
+    },
+    "notes": "La marca se infiere del nombre del dominio; la fuente solo nombra a las empresas suplantadas en general. El estado real hoy es desconocido: la fuente dice que estaban inactivos y podían reactivarse."
+  },
+  {
+    "id": "cnd-2026-000001",
+    "indicator": "nequi-verifica.com",
+    "indicator_defanged": "nequi-verifica[.]com",
+    "indicator_kind": "domain",
+    "domain": "nequi-verifica.com",
+    "type": "phishing",
+    "brand": "nequi",
+    "brand_name": "Nequi",
+    "sector": "wallet",
+    "country": "CO",
+    "status": "reported",
+    "first_seen": "2025-07-09",
+    "reported_at": "2025-07-09",
+    "channel": "unknown",
+    "lure": null,
+    "data_targeted": null,
+    "infrastructure": {
+      "ip": null,
+      "hosting": null,
+      "registrar": null,
+      "tld": "com",
+      "created_at": null
+    },
+    "campaign": null,
+    "actor": null,
+    "sources": [
+      {
+        "url": "https://www.noticiasrcn.com/economia/links-mas-peligrosos-en-colombia-asi-son-las-estafas-digitales-910585",
+        "publisher": "Noticias RCN",
+        "date": "2025-07-09",
+        "kind": "news"
+      }
+    ],
+    "evidence": {
+      "description": "Noticias RCN lista este dominio como ejemplo de enlace sospechoso en estafas bancarias en Colombia (9 de julio de 2025). El artículo no confirma la marca de forma explícita."
+    },
+    "verification": {
+      "verified_by": "Noticias RCN",
+      "method": "Lectura de la nota periodística; no se visitó el sitio."
+    },
+    "notes": "La marca se infiere del nombre del dominio; la fuente no la declara. El artículo los presenta como 'ejemplos', no como un reporte oficial."
+  },
+  {
+    "id": "cnd-2026-000004",
+    "indicator": "subsidiosdps.com",
+    "indicator_defanged": "subsidiosdps[.]com",
+    "indicator_kind": "domain",
+    "domain": "subsidiosdps.com",
+    "type": "phishing",
+    "brand": "prosperidad-social",
+    "brand_name": "Prosperidad Social (DPS) y programa Renta Ciudadana",
+    "sector": "government",
+    "country": "CO",
+    "status": "reported",
+    "first_seen": "2025-07-09",
+    "reported_at": "2025-07-09",
+    "channel": "unknown",
+    "lure": "Subsidio del Estado (Prosperidad Social)",
+    "data_targeted": null,
+    "infrastructure": {
+      "ip": null,
+      "hosting": null,
+      "registrar": null,
+      "tld": "com",
+      "created_at": null
+    },
+    "campaign": null,
+    "actor": null,
+    "sources": [
+      {
+        "url": "https://www.noticiasrcn.com/economia/links-mas-peligrosos-en-colombia-asi-son-las-estafas-digitales-910585",
+        "publisher": "Noticias RCN",
+        "date": "2025-07-09",
+        "kind": "news"
+      }
+    ],
+    "evidence": {
+      "description": "Noticias RCN lista este dominio como ejemplo de enlace sospechoso en estafas bancarias en Colombia (9 de julio de 2025). El artículo no confirma la marca de forma explícita."
+    },
+    "verification": {
+      "verified_by": "Noticias RCN",
+      "method": "Lectura de la nota periodística; no se visitó el sitio."
+    },
+    "notes": "La marca se infiere del nombre del dominio; la fuente no la declara. El artículo los presenta como 'ejemplos', no como un reporte oficial."
+  },
+  {
+    "id": "cnd-2026-000005",
+    "indicator": "renta-ciudadana.xyz",
+    "indicator_defanged": "renta-ciudadana[.]xyz",
+    "indicator_kind": "domain",
+    "domain": "renta-ciudadana.xyz",
+    "type": "phishing",
+    "brand": "prosperidad-social",
+    "brand_name": "Prosperidad Social (DPS) y programa Renta Ciudadana",
+    "sector": "government",
+    "country": "CO",
+    "status": "reported",
+    "first_seen": "2025-07-09",
+    "reported_at": "2025-07-09",
+    "channel": "unknown",
+    "lure": "Subsidio Renta Ciudadana",
+    "data_targeted": null,
+    "infrastructure": {
+      "ip": null,
+      "hosting": null,
+      "registrar": null,
+      "tld": "xyz",
+      "created_at": null
+    },
+    "campaign": null,
+    "actor": null,
+    "sources": [
+      {
+        "url": "https://www.noticiasrcn.com/economia/links-mas-peligrosos-en-colombia-asi-son-las-estafas-digitales-910585",
+        "publisher": "Noticias RCN",
+        "date": "2025-07-09",
+        "kind": "news"
+      }
+    ],
+    "evidence": {
+      "description": "Noticias RCN lista este dominio como ejemplo de enlace sospechoso en estafas bancarias en Colombia (9 de julio de 2025). El artículo no confirma la marca de forma explícita."
+    },
+    "verification": {
+      "verified_by": "Noticias RCN",
+      "method": "Lectura de la nota periodística; no se visitó el sitio."
+    },
+    "notes": "La marca se infiere del nombre del dominio; la fuente no la declara. El artículo los presenta como 'ejemplos', no como un reporte oficial."
+  },
+  {
+    "id": "cnd-2026-000026",
+    "indicator": "pagar-sufi-apps-bancolombia.st",
+    "indicator_defanged": "pagar-sufi-apps-bancolombia[.]st",
+    "indicator_kind": "domain",
+    "domain": "pagar-sufi-apps-bancolombia.st",
+    "type": "phishing",
+    "brand": "sufi",
+    "brand_name": "Sufi",
+    "sector": "finance",
+    "country": "CO",
+    "status": "reported",
+    "first_seen": "2026-06-25",
+    "reported_at": "2026-06-25",
+    "channel": "web",
+    "lure": "Portal falso de pago de facturas de servicios y entidades financieras (PSE y Bre-B)",
+    "data_targeted": null,
+    "infrastructure": {
+      "ip": null,
+      "hosting": null,
+      "registrar": null,
+      "tld": "st",
+      "created_at": null
+    },
+    "campaign": null,
+    "actor": null,
+    "sources": [
+      {
+        "url": "https://lumu.io/blog/seo-poisoning-payment-gateway-fraud/amp/",
+        "publisher": "Lumu Technologies",
+        "date": "2026-06-25",
+        "kind": "vendor_research"
+      }
+    ],
+    "evidence": {
+      "description": "Lumu Technologies publica este dominio como indicador de compromiso de una red de portales de pago falsos de servicios públicos y entidades financieras en Colombia, que abusa de PSE y Bre-B (informe publicado el 25 de junio de 2026)."
+    },
+    "verification": {
+      "verified_by": "Lumu Technologies",
+      "method": "Informe de investigación de un proveedor de seguridad con lista de indicadores; no se visitó el sitio."
+    },
+    "notes": "El informe nombra a Sufi; el dominio contiene 'bancolombia', y esa marca se infiere del nombre. Fecha = publicación del informe; la infraestructura estuvo activa desde noviembre de 2025 según el informe. El informe lista 4 IP de alojamiento (entre otras, AS de Proton66) sin asociarlas a cada dominio."
+  },
+  {
+    "id": "cnd-2026-000045",
+    "indicator": "pagar-sufi-apps.st",
+    "indicator_defanged": "pagar-sufi-apps[.]st",
+    "indicator_kind": "domain",
+    "domain": "pagar-sufi-apps.st",
+    "type": "phishing",
+    "brand": "sufi",
+    "brand_name": "Sufi",
+    "sector": "finance",
+    "country": "CO",
+    "status": "reported",
+    "first_seen": "2026-06-25",
+    "reported_at": "2026-06-25",
+    "channel": "web",
+    "lure": "Portal falso de pago de facturas de servicios y entidades financieras (PSE y Bre-B)",
+    "data_targeted": null,
+    "infrastructure": {
+      "ip": null,
+      "hosting": null,
+      "registrar": null,
+      "tld": "st",
+      "created_at": null
+    },
+    "campaign": null,
+    "actor": null,
+    "sources": [
+      {
+        "url": "https://lumu.io/blog/seo-poisoning-payment-gateway-fraud/amp/",
+        "publisher": "Lumu Technologies",
+        "date": "2026-06-25",
+        "kind": "vendor_research"
+      }
+    ],
+    "evidence": {
+      "description": "Lumu Technologies publica este dominio como indicador de compromiso de una red de portales de pago falsos de servicios públicos y entidades financieras en Colombia, que abusa de PSE y Bre-B (informe publicado el 25 de junio de 2026)."
+    },
+    "verification": {
+      "verified_by": "Lumu Technologies",
+      "method": "Informe de investigación de un proveedor de seguridad con lista de indicadores; no se visitó el sitio."
+    },
+    "notes": "Marca nombrada en el informe. Fecha = publicación del informe; la infraestructura estuvo activa desde noviembre de 2025 según el informe. El informe lista 4 IP de alojamiento (entre otras, AS de Proton66) sin asociarlas a cada dominio."
+  },
+  {
+    "id": "cnd-2026-000007",
+    "indicator": "eenlineasura.com",
+    "indicator_defanged": "eenlineasura[.]com",
+    "indicator_kind": "domain",
+    "domain": "eenlineasura.com",
+    "type": "phishing",
+    "brand": "sura",
+    "brand_name": "Sura (Suramericana)",
+    "sector": "insurance",
+    "country": "CO",
+    "status": "reported",
+    "first_seen": "2025-07-04",
+    "reported_at": "2025-07-04",
+    "channel": "unknown",
+    "lure": "Pago de factura o cuota de un servicio en un portal de pago falso",
+    "data_targeted": null,
+    "infrastructure": {
+      "ip": null,
+      "hosting": null,
+      "registrar": null,
+      "tld": "com",
+      "created_at": null
+    },
+    "campaign": null,
+    "actor": null,
+    "sources": [
+      {
+        "url": "https://lakalle.bluradio.com/noticias/tecnologia/ojo-al-pagar-por-internet-revelan-lista-de-paginas-con-las-que-mas-estafan-en-colombia-so35",
+        "publisher": "La Kalle (Blu Radio)",
+        "date": "2025-07-04",
+        "kind": "news"
+      }
+    ],
+    "evidence": {
+      "description": "La Kalle (Blu Radio) lo incluye en una lista de 'solo algunos ejemplos' de páginas de pago falsas, a partir de una publicación del investigador independiente Ivan ZaM (@IvanZaM1) del 3 de julio de 2025. El artículo indica que los sitios estaban inactivos al analizarlos."
+    },
+    "verification": {
+      "verified_by": "La Kalle (Blu Radio)",
+      "method": "Lectura de la nota periodística; no se visitó el sitio."
+    },
+    "notes": "La marca se infiere del nombre del dominio; la fuente solo nombra a las empresas suplantadas en general. El estado real hoy es desconocido: la fuente dice que estaban inactivos y podían reactivarse."
+  },
+  {
+    "id": "cnd-2026-000031",
+    "indicator": "suranlinea.st",
+    "indicator_defanged": "suranlinea[.]st",
+    "indicator_kind": "domain",
+    "domain": "suranlinea.st",
+    "type": "phishing",
+    "brand": "sura",
+    "brand_name": "Sura (Suramericana)",
+    "sector": "insurance",
+    "country": "CO",
+    "status": "reported",
+    "first_seen": "2026-06-25",
+    "reported_at": "2026-06-25",
+    "channel": "web",
+    "lure": "Portal falso de pago de facturas de servicios y entidades financieras (PSE y Bre-B)",
+    "data_targeted": null,
+    "infrastructure": {
+      "ip": null,
+      "hosting": null,
+      "registrar": null,
+      "tld": "st",
+      "created_at": null
+    },
+    "campaign": null,
+    "actor": null,
+    "sources": [
+      {
+        "url": "https://lumu.io/blog/seo-poisoning-payment-gateway-fraud/amp/",
+        "publisher": "Lumu Technologies",
+        "date": "2026-06-25",
+        "kind": "vendor_research"
+      }
+    ],
+    "evidence": {
+      "description": "Lumu Technologies publica este dominio como indicador de compromiso de una red de portales de pago falsos de servicios públicos y entidades financieras en Colombia, que abusa de PSE y Bre-B (informe publicado el 25 de junio de 2026)."
+    },
+    "verification": {
+      "verified_by": "Lumu Technologies",
+      "method": "Informe de investigación de un proveedor de seguridad con lista de indicadores; no se visitó el sitio."
+    },
+    "notes": "Marca nombrada en el informe. Fecha = publicación del informe; la infraestructura estuvo activa desde noviembre de 2025 según el informe. El informe lista 4 IP de alojamiento (entre otras, AS de Proton66) sin asociarlas a cada dominio."
+  },
+  {
+    "id": "cnd-2026-000051",
+    "indicator": "https://mybank.toc.com.ec/login",
+    "indicator_defanged": "hxxps://mybank[.]toc[.]com[.]ec/login",
+    "indicator_kind": "url",
+    "domain": "mybank.toc.com.ec",
+    "type": "phishing",
+    "brand": "banco-pichincha",
+    "brand_name": "Banco Pichincha",
+    "sector": "bank",
+    "country": "EC",
+    "status": "confirmed",
+    "first_seen": "2022-02-25",
+    "reported_at": "2022-02-25",
+    "channel": "email",
+    "lure": "Correo que invita a ingresar a enlaces que suplantan la página del banco",
+    "data_targeted": [
+      "credentials"
+    ],
+    "infrastructure": {
+      "ip": null,
+      "hosting": null,
+      "registrar": null,
+      "tld": "ec",
+      "created_at": null
+    },
+    "campaign": null,
+    "actor": null,
+    "sources": [
+      {
+        "url": "https://www.ecucert.gob.ec/wp-content/uploads/2022/04/EC-2022-41-Aviso-de-seguridad-Campana-de-phishing-Banco-Pichincha-1.pdf",
+        "publisher": "EcuCERT (ARCOTEL), alerta EC-2022-41",
+        "date": "2022-02-25",
+        "kind": "csirt"
+      }
+    ],
+    "evidence": {
+      "description": "El EcuCERT advierte de una campaña por correo electrónico que lleva a enlaces que suplantan la página del Banco del Pichincha para capturar credenciales de banca electrónica (clase: fraude, riesgo alto)."
+    },
+    "verification": {
+      "verified_by": "EcuCERT (ARCOTEL)",
+      "method": "Alerta oficial EC-2022-41 de un CSIRT nacional, con indicador de compromiso."
+    },
+    "notes": "El indicador está escrito en el boletín como https://mybank.toc[.]com[.]ec/login. Alerta de 2022: es probable que el sitio ya no esté activo."
+  },
+  {
+    "id": "cnd-2026-000053",
+    "indicator": "crese-pichin-ecuayuda.vercel.app",
+    "indicator_defanged": "crese-pichin-ecuayuda[.]vercel[.]app",
+    "indicator_kind": "domain",
+    "domain": "crese-pichin-ecuayuda.vercel.app",
+    "type": "phishing",
+    "brand": "banco-pichincha",
+    "brand_name": "Banco Pichincha",
+    "sector": "bank",
+    "country": "EC",
+    "status": "reported",
+    "first_seen": "2026-04-21",
+    "reported_at": "2026-04-21",
+    "channel": "unknown",
+    "lure": "Página titulada 'Banco Pichincha' en un subdominio de Vercel",
+    "data_targeted": null,
+    "infrastructure": {
+      "ip": null,
+      "hosting": "Vercel (subdominio vercel.app)",
+      "registrar": null,
+      "tld": "app",
+      "created_at": null
+    },
+    "campaign": null,
+    "actor": null,
+    "sources": [
+      {
+        "url": "https://urlquery.net/report/e853c40c-ece2-4834-8b36-258982dc9f8a",
+        "publisher": "urlquery",
+        "date": "2026-04-21",
+        "kind": "community_db"
+      }
+    ],
+    "evidence": {
+      "description": "El escaneo de urlquery del 21 de abril de 2026 muestra una página titulada 'Banco Pichincha' en un subdominio de Vercel. Cloudflare DNS y DNS4EU la bloquean como maliciosa y OpenDNS como phishing; el reporte la etiqueta OpenPhish."
+    },
+    "verification": {
+      "verified_by": "urlquery (escaneo automático) y listas de bloqueo de Cloudflare, OpenDNS y DNS4EU",
+      "method": "Reporte público de escaneo con veredictos de terceros; no se visitó el sitio."
+    },
+    "notes": "No es una verificación humana: son veredictos automáticos. Alojado en una plataforma legítima (vercel.app): bloquear solo el subdominio, nunca vercel.app."
+  },
+  {
+    "id": "cnd-2026-000052",
+    "indicator": "https://coopatuntaqui.com/",
+    "indicator_defanged": "hxxps://coopatuntaqui[.]com/",
+    "indicator_kind": "url",
+    "domain": "coopatuntaqui.com",
+    "type": "phishing",
+    "brand": "cooperativa-atuntaqui",
+    "brand_name": "Cooperativa de Ahorro y Crédito Atuntaqui",
+    "sector": "cooperative",
+    "country": "EC",
+    "status": "confirmed",
+    "first_seen": "2022-03-04",
+    "reported_at": "2022-03-04",
+    "channel": "email",
+    "lure": "Solicitud de crédito en un enlace que suplanta a la cooperativa",
+    "data_targeted": [
+      "personal_id"
+    ],
+    "infrastructure": {
+      "ip": [
+        "104.21.6.36",
+        "172.67.154.203"
+      ],
+      "hosting": null,
+      "registrar": null,
+      "tld": "com",
+      "created_at": null
+    },
+    "campaign": null,
+    "actor": null,
+    "sources": [
+      {
+        "url": "https://www.ecucert.gob.ec/wp-content/uploads/2022/04/EC-2022-43-Aviso-de-seguridad-Campana-de-phishing-Cooperativa-Atuntaqui-1.pdf",
+        "publisher": "EcuCERT (ARCOTEL), alerta EC-2022-43",
+        "date": "2022-03-04",
+        "kind": "csirt"
+      }
+    ],
+    "evidence": {
+      "description": "El EcuCERT advierte de una campaña por correo que lleva a un enlace que suplanta la página de la Cooperativa de Ahorro y Crédito Atuntaqui y pide datos personales para una supuesta solicitud de crédito. El boletín también lista las IP 104.21.6.36 y 172.67.154.203."
+    },
+    "verification": {
+      "verified_by": "EcuCERT (ARCOTEL)",
+      "method": "Alerta oficial EC-2022-43 de un CSIRT nacional, con indicadores de compromiso."
+    },
+    "notes": "Alerta de 2022: es probable que el sitio ya no esté activo. Las IP del boletín parecen de un proveedor de CDN compartido, por lo que no deben bloquearse por sí solas."
+  },
+  {
+    "id": "cnd-2026-000055",
+    "indicator": "descuentossplus.store",
+    "indicator_defanged": "descuentossplus[.]store",
+    "indicator_kind": "domain",
+    "domain": "descuentossplus.store",
+    "type": "phishing",
+    "brand": "fybeca",
+    "brand_name": "Fybeca",
+    "sector": "retail",
+    "country": "EC",
+    "status": "reported",
+    "first_seen": "2026-02-27",
+    "reported_at": "2026-02-27",
+    "channel": "social_media",
+    "lure": "Kit La Roche-Posay por USD 10,50 a cambio de una falsa encuesta",
+    "data_targeted": [
+      "bank_data"
+    ],
+    "infrastructure": {
+      "ip": null,
+      "hosting": null,
+      "registrar": null,
+      "tld": "store",
+      "created_at": null
+    },
+    "campaign": null,
+    "actor": null,
+    "sources": [
+      {
+        "url": "https://ecuadorchequea.com/fybeca-estafa-facebook-kit-la-roche-posay-ia/",
+        "publisher": "Ecuador Chequea",
+        "date": "2026-02-27",
+        "kind": "news"
+      }
+    ],
+    "evidence": {
+      "description": "Ecuador Chequea verificó que una publicación de Facebook que suplantaba a Fybeca redirigía a este sitio, con una falsa encuesta que ofrecía un kit La Roche-Posay por USD 10,50 y pedía datos bancarios."
+    },
+    "verification": {
+      "verified_by": "Ecuador Chequea (verificación periodística)",
+      "method": "Seguimiento de las cuentas oficiales de Fybeca y confirmación directa de la empresa de que el enlace no es suyo."
+    },
+    "notes": "Es una estafa de comercio electrónico con robo de datos bancarios; se incluye por suplantar a una marca ecuatoriana."
+  },
+  {
+    "id": "cnd-2026-000056",
+    "indicator": "bonosecuador.com",
+    "indicator_defanged": "bonosecuador[.]com",
+    "indicator_kind": "domain",
+    "domain": "bonosecuador.com",
+    "type": "phishing",
+    "brand": "mies-ecuador",
+    "brand_name": "Ministerio de Inclusión Económica y Social (MIES) y bonos del Estado",
+    "sector": "government",
+    "country": "EC",
+    "status": "reported",
+    "first_seen": "2025-12-10",
+    "reported_at": "2026-08-26",
+    "channel": "social_media",
+    "lure": "Bono del Estado anunciado en un video falso del presidente",
+    "data_targeted": null,
+    "infrastructure": {
+      "ip": null,
+      "hosting": null,
+      "registrar": null,
+      "tld": "com",
+      "created_at": null
+    },
+    "campaign": null,
+    "actor": null,
+    "sources": [
+      {
+        "url": "https://ecuadorchequea.com/la-fabrica-de-bonos-falsos-investigacion/",
+        "publisher": "Ecuador Chequea",
+        "date": "2026-08-26",
+        "kind": "news"
+      }
+    ],
+    "evidence": {
+      "description": "Ecuador Chequea lo identifica como sitio de captura de datos de una red de bonos falsos que imita al Ministerio de Inclusión Económica y Social, apoyada en un video falso del presidente."
+    },
+    "verification": {
+      "verified_by": "Ecuador Chequea (investigación periodística)",
+      "method": "Verificación de un video falso (10 de diciembre de 2025) y consulta WHOIS de la red; no se visitó el sitio."
+    },
+    "notes": "Fecha = verificación del video; el artículo completo es de 2026-08-26."
+  },
+  {
+    "id": "cnd-2026-000057",
+    "indicator": "bdh.regstra-bonomies.com",
+    "indicator_defanged": "bdh[.]regstra-bonomies[.]com",
+    "indicator_kind": "domain",
+    "domain": "bdh.regstra-bonomies.com",
+    "type": "phishing",
+    "brand": "mies-ecuador",
+    "brand_name": "Ministerio de Inclusión Económica y Social (MIES) y bonos del Estado",
+    "sector": "government",
+    "country": "EC",
+    "status": "reported",
+    "first_seen": "2026-08-26",
+    "reported_at": "2026-08-26",
+    "channel": "social_media",
+    "lure": "Bono de Desarrollo Humano (canal de Telegram)",
+    "data_targeted": null,
+    "infrastructure": {
+      "ip": null,
+      "hosting": null,
+      "registrar": null,
+      "tld": "com",
+      "created_at": null
+    },
+    "campaign": null,
+    "actor": null,
+    "sources": [
+      {
+        "url": "https://ecuadorchequea.com/la-fabrica-de-bonos-falsos-investigacion/",
+        "publisher": "Ecuador Chequea",
+        "date": "2026-08-26",
+        "kind": "news"
+      }
+    ],
+    "evidence": {
+      "description": "Ecuador Chequea lo identifica como destino al que redirige un canal de Telegram que se hace pasar por el Bono de Desarrollo Humano del MIES."
+    },
+    "verification": {
+      "verified_by": "Ecuador Chequea (investigación periodística)",
+      "method": "Consulta WHOIS y seguimiento de redirecciones, según el artículo; no se visitó el sitio."
+    },
+    "notes": "Fecha = publicación del artículo."
+  },
+  {
+    "id": "cnd-2026-000054",
+    "indicator": "upxsystems.com",
+    "indicator_defanged": "upxsystems[.]com",
+    "indicator_kind": "domain",
+    "domain": "upxsystems.com",
+    "type": "malware",
+    "brand": "unknown",
+    "brand_name": null,
+    "sector": null,
+    "country": "EC",
+    "status": "reported",
+    "first_seen": "2023-01-05",
+    "reported_at": "2023-01-05",
+    "channel": "email",
+    "lure": "Muestra ligada a una institución del gobierno ecuatoriano que el informe no nombra",
+    "data_targeted": [
+      "app_install"
+    ],
+    "infrastructure": {
+      "ip": null,
+      "hosting": null,
+      "registrar": null,
+      "tld": "com",
+      "created_at": null
+    },
+    "campaign": "Campaña de BlindEagle contra Colombia y Ecuador",
+    "actor": "BlindEagle",
+    "sources": [
+      {
+        "url": "https://research.checkpoint.com/2023/blindeagle-targeting-ecuador-with-sharpened-tools/",
+        "publisher": "Check Point Research",
+        "date": "2023-01-05",
+        "kind": "vendor_research"
+      }
+    ],
+    "evidence": {
+      "description": "Check Point Research lo documenta como servidor C2 intermedio de una infección en Ecuador dentro de la campaña de BlindEagle; las solicitudes desde fuera de Ecuador y Colombia se redirigen al sitio del SRI."
+    },
+    "verification": {
+      "verified_by": "Check Point Research",
+      "method": "Análisis técnico de una muestra; se leyó el informe, no se descargó ninguna muestra."
+    },
+    "notes": "El informe describe una muestra ligada a una institución del gobierno ecuatoriano sin nombrarla; por eso la marca es 'unknown'. Es infraestructura del atacante."
+  }
+]

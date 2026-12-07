@@ -1,0 +1,35 @@
+id: cnd-2026-000055
+indicator: "descuentossplus.store"
+indicator_defanged: "descuentossplus[.]store"
+indicator_kind: domain
+domain: "descuentossplus.store"
+type: phishing
+brand: fybeca
+brand_name: "Fybeca"
+sector: retail
+country: EC
+status: reported
+first_seen: "2026-02-27"
+reported_at: "2026-02-27"
+channel: social_media
+lure: "Kit La Roche-Posay por USD 10,50 a cambio de una falsa encuesta"
+data_targeted: [bank_data]
+infrastructure:
+  ip: null
+  hosting: null
+  registrar: null
+  tld: "store"
+  created_at: null
+campaign: null
+actor: null
+sources:
+  - url: "https://ecuadorchequea.com/fybeca-estafa-facebook-kit-la-roche-posay-ia/"
+    publisher: "Ecuador Chequea"
+    date: "2026-02-27"
+    kind: news
+evidence:
+  description: "Ecuador Chequea verificó que una publicación de Facebook que suplantaba a Fybeca redirigía a este sitio, con una falsa encuesta que ofrecía un kit La Roche-Posay por USD 10,50 y pedía datos bancarios."
+verification:
+  verified_by: "Ecuador Chequea (verificación periodística)"
+  method: "Seguimiento de las cuentas oficiales de Fybeca y confirmación directa de la empresa de que el enlace no es suyo."
+notes: "Es una estafa de comercio electrónico con robo de datos bancarios; se incluye por suplantar a una marca ecuatoriana."

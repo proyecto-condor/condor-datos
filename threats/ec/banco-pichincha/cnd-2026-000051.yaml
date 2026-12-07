@@ -1,0 +1,35 @@
+id: cnd-2026-000051
+indicator: "https://mybank.toc.com.ec/login"
+indicator_defanged: "hxxps://mybank[.]toc[.]com[.]ec/login"
+indicator_kind: url
+domain: "mybank.toc.com.ec"
+type: phishing
+brand: banco-pichincha
+brand_name: "Banco Pichincha"
+sector: bank
+country: EC
+status: confirmed
+first_seen: "2022-02-25"
+reported_at: "2022-02-25"
+channel: email
+lure: "Correo que invita a ingresar a enlaces que suplantan la página del banco"
+data_targeted: [credentials]
+infrastructure:
+  ip: null
+  hosting: null
+  registrar: null
+  tld: "ec"
+  created_at: null
+campaign: null
+actor: null
+sources:
+  - url: "https://www.ecucert.gob.ec/wp-content/uploads/2022/04/EC-2022-41-Aviso-de-seguridad-Campana-de-phishing-Banco-Pichincha-1.pdf"
+    publisher: "EcuCERT (ARCOTEL), alerta EC-2022-41"
+    date: "2022-02-25"
+    kind: csirt
+evidence:
+  description: "El EcuCERT advierte de una campaña por correo electrónico que lleva a enlaces que suplantan la página del Banco del Pichincha para capturar credenciales de banca electrónica (clase: fraude, riesgo alto)."
+verification:
+  verified_by: "EcuCERT (ARCOTEL)"
+  method: "Alerta oficial EC-2022-41 de un CSIRT nacional, con indicador de compromiso."
+notes: "El indicador está escrito en el boletín como https://mybank.toc[.]com[.]ec/login. Alerta de 2022: es probable que el sitio ya no esté activo."

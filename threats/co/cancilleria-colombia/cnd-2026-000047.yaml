@@ -1,0 +1,35 @@
+id: cnd-2026-000047
+indicator: "micancilleria.com"
+indicator_defanged: "micancilleria[.]com"
+indicator_kind: domain
+domain: "micancilleria.com"
+type: phishing
+brand: cancilleria-colombia
+brand_name: "Ministerio de Relaciones Exteriores (Cancillería) de Colombia"
+sector: government
+country: CO
+status: reported
+first_seen: "2026-09-30"
+reported_at: "2026-09-30"
+channel: web
+lure: "Trámite de pasaporte en un sitio que simula ser oficial"
+data_targeted: null
+infrastructure:
+  ip: null
+  hosting: null
+  registrar: null
+  tld: "com"
+  created_at: null
+campaign: null
+actor: null
+sources:
+  - url: "https://www.noticiasrcn.com/colombia/estafan-a-mas-de-200-personas-que-tramitaron-su-pasaporte-en-pagina-web-falsa-1066814"
+    publisher: "Noticias RCN (cita la alerta de la Gobernación de Bolívar)"
+    date: "2026-09-30"
+    kind: news
+evidence:
+  description: "Noticias RCN reporta una alerta de la Gobernación de Bolívar sobre este sitio que simula ser oficial para trámites de pasaporte; indica más de 200 personas estafadas y que el dominio seguía activo."
+verification:
+  verified_by: "Gobernación de Bolívar, según Noticias RCN"
+  method: "Lectura de la nota periodística; no se visitó el sitio."
+notes: "La marca se infiere (trámite de pasaporte); la nota no nombra a la Cancillería de forma explícita. El sitio oficial indicado por la Gobernación es www.gobernaciondebolivar.gov.co."

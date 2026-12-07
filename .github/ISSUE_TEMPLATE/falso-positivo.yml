@@ -1,0 +1,27 @@
+name: Falso positivo (mi sitio es legítimo)
+description: Un sitio legítimo aparece en la base. Tiene prioridad sobre todo lo demás.
+labels: ["falso-positivo"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Lamentamos el error. Lo atendemos primero que todo; la meta es responderte en 72 horas.
+  - type: input
+    id: dominio
+    attributes:
+      label: Dominio que aparece bloqueado
+      placeholder: ejemplo.com
+    validations:
+      required: true
+  - type: textarea
+    id: dueno
+    attributes:
+      label: ¿Quién eres y cómo lo comprobamos?
+      description: Tu relación con el sitio y algo que podamos verificar (registro del dominio, perfil oficial de la empresa que enlaza al sitio, etc.). No incluyas contraseñas ni datos personales sensibles.
+    validations:
+      required: true
+  - type: input
+    id: id
+    attributes:
+      label: Id del registro (si lo conoces)
+      placeholder: cnd-2026-000001

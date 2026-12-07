@@ -1,0 +1,35 @@
+id: cnd-2026-000046
+indicator: "pasp-gov.co3auth111.website"
+indicator_defanged: "pasp-gov[.]co3auth111[.]website"
+indicator_kind: domain
+domain: "pasp-gov.co3auth111.website"
+type: phishing
+brand: cancilleria-colombia
+brand_name: "Ministerio de Relaciones Exteriores (Cancillería) de Colombia"
+sector: government
+country: CO
+status: confirmed
+first_seen: "2026-06-04"
+reported_at: "2026-06-04"
+channel: web
+lure: "Citas para pasaporte"
+data_targeted: null
+infrastructure:
+  ip: null
+  hosting: null
+  registrar: null
+  tld: "website"
+  created_at: null
+campaign: null
+actor: null
+sources:
+  - url: "https://www.vanguardia.com/colombia/2026/06/04/cancilleria-denuncia-una-pagina-web-falsa-que-estafa-con-citas-para-el-pasaporte"
+    publisher: "Vanguardia (cita la alerta del Ministerio de Relaciones Exteriores)"
+    date: "2026-06-04"
+    kind: news
+evidence:
+  description: "Vanguardia reporta que el Ministerio de Relaciones Exteriores denunció este portal falso que vendía citas de pasaporte y copia su identidad visual. El portal oficial es www.cancilleria.gov.co."
+verification:
+  verified_by: "Ministerio de Relaciones Exteriores de Colombia"
+  method: "Alerta pública del propio Ministerio, leída a través de la nota de Vanguardia."
+notes: "Se marca 'confirmed' porque la entidad suplantada emitió la alerta. No se leyó el comunicado original del Ministerio."

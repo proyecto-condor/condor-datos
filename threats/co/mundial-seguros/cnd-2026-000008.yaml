@@ -1,0 +1,35 @@
+id: cnd-2026-000008
+indicator: "soatmundiial.com"
+indicator_defanged: "soatmundiial[.]com"
+indicator_kind: domain
+domain: "soatmundiial.com"
+type: phishing
+brand: mundial-seguros
+brand_name: "Mundial de Seguros"
+sector: insurance
+country: CO
+status: reported
+first_seen: "2025-07-04"
+reported_at: "2025-07-04"
+channel: unknown
+lure: "Pago de factura o cuota de un servicio en un portal de pago falso"
+data_targeted: null
+infrastructure:
+  ip: null
+  hosting: null
+  registrar: null
+  tld: "com"
+  created_at: null
+campaign: null
+actor: null
+sources:
+  - url: "https://lakalle.bluradio.com/noticias/tecnologia/ojo-al-pagar-por-internet-revelan-lista-de-paginas-con-las-que-mas-estafan-en-colombia-so35"
+    publisher: "La Kalle (Blu Radio)"
+    date: "2025-07-04"
+    kind: news
+evidence:
+  description: "La Kalle (Blu Radio) lo incluye en una lista de 'solo algunos ejemplos' de páginas de pago falsas, a partir de una publicación del investigador independiente Ivan ZaM (@IvanZaM1) del 3 de julio de 2025. El artículo indica que los sitios estaban inactivos al analizarlos."
+verification:
+  verified_by: "La Kalle (Blu Radio)"
+  method: "Lectura de la nota periodística; no se visitó el sitio."
+notes: "La marca se infiere del nombre del dominio; la fuente solo nombra a las empresas suplantadas en general. El estado real hoy es desconocido: la fuente dice que estaban inactivos y podían reactivarse."
