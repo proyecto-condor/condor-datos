@@ -157,6 +157,7 @@ Todas las reglas, en [CONTRIBUTING.md](CONTRIBUTING.md).
 |---|---|---|
 | [`condor-apps`](https://github.com/proyecto-condor/condor-apps) | Apps móviles para Android e iOS | |
 | [`condor-desktop`](https://github.com/proyecto-condor/condor-desktop) | App de escritorio para Windows, macOS y Linux | |
+| [`condor-web`](https://github.com/proyecto-condor/condor-web) | Sitio web: descargas, buscador de sitios fraudulentos, reportes y empresas | |
 | [`condor-backend`](https://github.com/proyecto-condor/condor-backend) | Ingesta, analizador IA, API, denuncias y exportes | |
 | `condor-datos` | La base abierta de amenazas | 📍 **estás aquí** |
 
