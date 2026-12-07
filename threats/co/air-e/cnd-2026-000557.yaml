@@ -1,0 +1,35 @@
+id: cnd-2026-000557
+indicator: "facturaire.com"
+indicator_defanged: "facturaire[.]com"
+indicator_kind: domain
+domain: "facturaire.com"
+type: phishing
+brand: air-e
+brand_name: "Air-e"
+sector: utility
+country: CO
+status: reported
+first_seen: "2026-11-16"
+reported_at: "2026-11-16"
+channel: unknown
+lure: "Título de la página: «Consultar Factura Air-e con NIC: Saldo, Duplicado y Pago PSE | Factura Air-e»"
+data_targeted: null
+infrastructure:
+  ip: ["172.67.139.132"]
+  hosting: "CLOUDFLARENET - Cloudflare, Inc., US"
+  registrar: null
+  tld: "com"
+  created_at: null
+campaign: null
+actor: null
+sources:
+  - url: "https://urlscan.io/result/01a1e68f-0782-7368-ba7c-93ea50a756b8/"
+    publisher: "urlscan.io"
+    date: "2026-11-16"
+    kind: community_db
+evidence:
+  description: "Resultado público de urlscan.io del 2026-11-16 con título de página «Consultar Factura Air-e con NIC: Saldo, Duplicado y Pago PSE | Factura Air-e» y etiquetas de quien lo envió: phishing, colombia, takedown."
+verification:
+  verified_by: "urlscan.io"
+  method: "Metadatos del resultado público de urlscan.io (título, etiquetas, IP); no es un veredicto verificado. No se visitó el sitio."
+notes: "la marca se atribuye porque el dominio y el título de la página suplantan a Air-e y no es un dominio oficial. Fecha = primera fecha pública que conocemos (envío a la base). Estado reported."

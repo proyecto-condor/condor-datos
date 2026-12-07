@@ -1,0 +1,35 @@
+id: cnd-2026-001092
+indicator: "mipicoypfaca-solidario.com"
+indicator_defanged: "mipicoypfaca-solidario[.]com"
+indicator_kind: domain
+domain: "mipicoypfaca-solidario.com"
+type: phishing
+brand: secretaria-movilidad-bogota
+brand_name: "Secretaría Distrital de Movilidad de Bogotá (Pico y Placa Solidario)"
+sector: government
+country: CO
+status: down
+first_seen: "2026-10-07"
+reported_at: "2026-10-07"
+channel: web
+lure: "Portal falso que copia la plataforma oficial de Pico y Placa Solidario de Bogotá con nombres casi idénticos al oficial"
+data_targeted: [personal_id, bank_transfer]
+infrastructure:
+  ip: null
+  hosting: null
+  registrar: null
+  tld: "com"
+  created_at: null
+campaign: null
+actor: null
+sources:
+  - url: "https://bogota.gov.co/mi-ciudad/movilidad/movilidad-alerta-sobre-paginas-fraudulentas-de-pico-y-placa-solidario"
+    publisher: "Alcaldía de Bogotá (Secretaría Distrital de Movilidad)"
+    date: "2026-10-07"
+    kind: official_alert
+evidence:
+  description: "La Alcaldía de Bogotá (7-oct-2026) lista http://mipicoypfaca-solidario.com/picopiaco entre tres sitios falsos denunciados y dados de baja; la plataforma oficial es picoyplacasolidario.movilidadbogota.gov.co."
+verification:
+  verified_by: "Secretaría Distrital de Movilidad de Bogotá"
+  method: "Lectura de la alerta oficial publicada en bogota.gov.co; no se visitó el sitio."
+notes: "La alerta dice que los sitios fueron denunciados y dados de baja, así que probablemente ya no responden. Los otros dos sitios de la lista aparecen mal escritos en la fuente (sin separar el dominio de la ruta) y no se registran. \"personal_id\"/\"bank_transfer\" son inferencias de la alerta, que habla de perder dinero y entregar datos personales."

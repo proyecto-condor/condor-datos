@@ -1,0 +1,35 @@
+id: cnd-2026-001004
+indicator: "login.miesbonos2025.com"
+indicator_defanged: "login[.]miesbonos2025[.]com"
+indicator_kind: domain
+domain: "login.miesbonos2025.com"
+type: phishing
+brand: mies-ecuador
+brand_name: "Ministerio de Inclusión Económica y Social (MIES) y bonos del Estado"
+sector: government
+country: EC
+status: confirmed
+first_seen: "2025-10-31"
+reported_at: "2025-10-31"
+channel: social_media
+lure: "Páginas que imitan al MIES anuncian un 'bono' de USD 1.000 y piden datos personales y bancarios y un pago previo"
+data_targeted: [personal_id, bank_data, bank_transfer]
+infrastructure:
+  ip: null
+  hosting: null
+  registrar: null
+  tld: "com"
+  created_at: null
+campaign: null
+actor: null
+sources:
+  - url: "https://www.ecucert.gob.ec/wp-content/uploads/2025/10/AL-2025-056-MIES.pdf"
+    publisher: "EcuCERT (ARCOTEL)"
+    date: "2025-10-31"
+    kind: csirt
+evidence:
+  description: "EcuCERT (alerta EC-2025-056, 31-oct-2025) lista https://login.miesbonos2025.com/login y un canal de Telegram \"MIES BONOS\" como indicadores de una campaña que suplanta al MIES."
+verification:
+  verified_by: "EcuCERT (ARCOTEL)"
+  method: "Alerta oficial EC-2025-056 del CSIRT nacional de Ecuador, que lista el dominio como indicador de compromiso; se leyó el PDF, no se visitó el sitio."
+notes: "El alerta dice que los enlaces se difunden por redes sociales, mensajería instantánea y correo. Lista también dos IP (149.154.167.99 y 75.2.60.68) sin asociarlas al dominio."

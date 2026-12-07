@@ -13,7 +13,8 @@ first_seen: '2026-07-30'
 reported_at: '2026-07-30'
 channel: social_media
 lure: Supuesta plataforma de trading de criptomonedas promocionada por la página falsa de El Tiempo
-data_targeted: null
+data_targeted:
+- personal_id
 infrastructure:
   ip: null
   hosting: null
@@ -32,4 +33,4 @@ evidence:
 verification:
   verified_by: Colombiacheck
   method: Verificación periodística (Colombiacheck) a partir de la publicación de Facebook pautada y su archivo; el sitio no se visitó. Reporte comunitario recogido por un verificador.
-notes: 'Marca unknown: es una plataforma de inversión fraudulenta, no suplanta una marca concreta.'
+notes: 'Marca unknown: es una plataforma de inversión fraudulenta, no suplanta una marca concreta. Fusionado con cnd-2026-001085 (misma URL reportada por otra fuente).'

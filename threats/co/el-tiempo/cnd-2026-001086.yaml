@@ -1,0 +1,35 @@
+id: cnd-2026-001086
+indicator: "jesens.com"
+indicator_defanged: "jesens[.]com"
+indicator_kind: domain
+domain: "jesens.com"
+type: phishing
+brand: el-tiempo
+brand_name: "El Tiempo (medio suplantado)"
+sector: other
+country: CO
+status: reported
+first_seen: "2024-12-11"
+reported_at: "2024-12-11"
+channel: social_media
+lure: "Falsa nota de El Tiempo sobre la supuesta detención de Alejandro Riaño que lleva a una página de 'Coinmaster' con una plataforma de cripto (Coinsterix) que promete hasta 7 millones de pesos diarios"
+data_targeted: [personal_id]
+infrastructure:
+  ip: null
+  hosting: null
+  registrar: null
+  tld: "com"
+  created_at: null
+campaign: null
+actor: null
+sources:
+  - url: "https://colombiacheck.com/chequeos/con-montaje-el-tiempo-sobre-alejandro-riano-buscan-estafar-por-redes-sociales"
+    publisher: "Colombiacheck"
+    date: "2024-12-11"
+    kind: news
+evidence:
+  description: "Colombiacheck (11-dic-2024) dice que el enlace de la falsa nota redirige a una web externa en jesens.com, donde sigue la página de Coinmaster; la pauta en Meta empezó el 15 de noviembre."
+verification:
+  verified_by: "Colombiacheck"
+  method: "Lectura de la nota; no se visitó el sitio."
+notes: "Pide datos personales para una \"asesoría personalizada\". Registro de 2024."

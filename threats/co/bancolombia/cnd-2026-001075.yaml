@@ -1,0 +1,35 @@
+id: cnd-2026-001075
+indicator: "virtualsucursaldemonitoreo.ru"
+indicator_defanged: "virtualsucursaldemonitoreo[.]ru"
+indicator_kind: domain
+domain: "virtualsucursaldemonitoreo.ru"
+type: phishing
+brand: bancolombia
+brand_name: "Bancolombia"
+sector: bank
+country: CO
+status: reported
+first_seen: "2025-01-22"
+reported_at: "2025-01-22"
+channel: sms
+lure: "SMS dice que se activó un 'PLAN CARDIF' por 109.990 pesos y ofrece un enlace para cancelar el cobro; lleva a una réplica del portal transaccional del banco"
+data_targeted: [credentials]
+infrastructure:
+  ip: null
+  hosting: null
+  registrar: null
+  tld: "ru"
+  created_at: null
+campaign: null
+actor: null
+sources:
+  - url: "https://www.lasillavacia.com/detector-de-mentiras/falso/cuidado-supuesto-mensaje-de-bancolombia-sobre-plan-cardif-es-una-estafa/"
+    publisher: "La Silla Vacía (Detector de Mentiras)"
+    date: "2025-01-22"
+    kind: news
+evidence:
+  description: "El Detector de Mentiras (22-ene-2025) identifica virtualsucursaldemonitoreo.ru como el sitio de phishing que imita el portal de Bancolombia, tras la alerta del banco del 17-ene-2025; la nota dice que VirusTotal lo marcó como malicioso."
+verification:
+  verified_by: "La Silla Vacía (Detector de Mentiras), que cita la alerta de Bancolombia"
+  method: "Lectura de la nota; no se visitó el sitio."
+notes: "Algunos mensajes ocultan el enlace tras acortadores (cutt.ly y otros), que no se registran. El remitente reportado fue el 87020. \"credentials\" porque el sitio imita el portal transaccional (la nota no lista los datos pedidos)."

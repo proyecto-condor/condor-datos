@@ -1,0 +1,35 @@
+id: cnd-2026-001065
+indicator: "antsystemaweb.com"
+indicator_defanged: "antsystemaweb[.]com"
+indicator_kind: domain
+domain: "antsystemaweb.com"
+type: phishing
+brand: ant-ecuador
+brand_name: "Agencia Nacional de Tránsito (ANT)"
+sector: government
+country: EC
+status: reported
+first_seen: "2026-07-17"
+reported_at: "2026-07-17"
+channel: email
+lure: "Correo que dice cobrar impuestos vehiculares o multas de la ANT pendientes, con un botón 'pagar ahora'"
+data_targeted: [bank_transfer]
+infrastructure:
+  ip: null
+  hosting: null
+  registrar: null
+  tld: "com"
+  created_at: null
+campaign: null
+actor: null
+sources:
+  - url: "https://ecuadorchequea.com/estafa-correo-falso-ant-verificacion-impuestos-pago-valores-pendientes/"
+    publisher: "Ecuador Chequea"
+    date: "2026-07-17"
+    kind: news
+evidence:
+  description: "Ecuador Chequea (17-jul-2026) nombra https://antsystemaweb.com/ como enlace alterno de pago del correo falso que suplanta a la ANT; los dominios oficiales son ant.gob.ec y amt.gob.ec."
+verification:
+  verified_by: "Ecuador Chequea"
+  method: "Lectura de la nota; no se visitó el sitio."
+notes: "La nota cita también el remitente info@geimshospital.com (un hospital de la India usado como identidad falsa); no se registra por no ser un sitio de la campaña."

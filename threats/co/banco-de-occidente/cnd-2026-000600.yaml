@@ -1,0 +1,35 @@
+id: cnd-2026-000600
+indicator: "bancaoccidente1.webcindario.com"
+indicator_defanged: "bancaoccidente1[.]webcindario[.]com"
+indicator_kind: domain
+domain: "bancaoccidente1.webcindario.com"
+type: phishing
+brand: banco-de-occidente
+brand_name: "Banco de Occidente"
+sector: bank
+country: CO
+status: reported
+first_seen: "2025-01-30"
+reported_at: "2025-01-30"
+channel: unknown
+lure: null
+data_targeted: null
+infrastructure:
+  ip: null
+  hosting: null
+  registrar: null
+  tld: "com"
+  created_at: null
+campaign: null
+actor: null
+sources:
+  - url: "https://www.phishtank.com/phish_detail.php?phish_id=8957225"
+    publisher: "PhishTank"
+    date: "2025-01-30"
+    kind: community_db
+evidence:
+  description: "PhishTank registra la URL https://bancaoccidente1.webcindario.com/?fbclid=IwZXh0bgNhZW0BMABhZGlkAasX-UE1pm0BHSuvg7a5qH90WNgIrNCdX2ebR5YfQ7JfSHUsaP (entrada 8957225, enviada el 2025-01-30, verificada por la comunidad el 2025-01-30)."
+verification:
+  verified_by: "PhishTank"
+  method: "Entrada de PhishTank marcada como verificada por la comunidad (verified: yes) y en línea en el volcado online-valid del 2026-12-07. No se visitó el sitio."
+notes: "La base de datos no declara la marca (PhishTank objetivo: 'Other'); la marca se atribuye porque el dominio suplantan a Banco de Occidente y no es un dominio oficial. Fecha = primera fecha pública que conocemos (envío a la base). Estado reported."

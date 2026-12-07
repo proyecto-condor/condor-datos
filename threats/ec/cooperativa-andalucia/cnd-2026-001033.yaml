@@ -1,0 +1,35 @@
+id: cnd-2026-001033
+indicator: "dev-andalucia-avisos.pantheonsite.io"
+indicator_defanged: "dev-andalucia-avisos[.]pantheonsite[.]io"
+indicator_kind: domain
+domain: "dev-andalucia-avisos.pantheonsite.io"
+type: phishing
+brand: cooperativa-andalucia
+brand_name: "Cooperativa de Ahorro y Crédito Andalucía"
+sector: cooperative
+country: EC
+status: down
+first_seen: "2022-10-03"
+reported_at: "2022-10-03"
+channel: social_media
+lure: "Enlace malicioso similar al de la Cooperativa Andalucía compartido en redes sociales para recopilar datos de quien ingrese"
+data_targeted: null
+infrastructure:
+  ip: null
+  hosting: null
+  registrar: null
+  tld: "io"
+  created_at: null
+campaign: null
+actor: null
+sources:
+  - url: "https://www.ecucert.gob.ec/wp-content/uploads/2022/10/EC-2022-85-ALERTA.pdf"
+    publisher: "EcuCERT (ARCOTEL)"
+    date: "2022-10-03"
+    kind: csirt
+evidence:
+  description: "EcuCERT (alerta EC-2022-85, 3-oct-2022) lista hxxps://dev-andalucia-avisos[.]pantheonsite[.]io/Andalucia/andalucia[.]html, activo en agosto de 2022 y ya dado de baja al publicar el alerta."
+verification:
+  verified_by: "EcuCERT (ARCOTEL)"
+  method: "Alerta oficial EC-2022-85 del CSIRT nacional de Ecuador, que lista el dominio como indicador de compromiso; se leyó el PDF, no se visitó el sitio."
+notes: "El alerta dice que el enlace \"actualmente se encuentra dado de baja\". Es un subdominio de la plataforma compartida pantheonsite.io: no bloquear la plataforma."

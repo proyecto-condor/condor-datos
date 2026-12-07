@@ -1,0 +1,39 @@
+id: cnd-2026-001077
+indicator: "infojuradosregv.com"
+indicator_defanged: "infojuradosregv[.]com"
+indicator_kind: domain
+domain: "infojuradosregv.com"
+type: phishing
+brand: registraduria
+brand_name: "Registraduría Nacional del Estado Civil"
+sector: government
+country: CO
+status: confirmed
+first_seen: "2025-10-22"
+reported_at: "2025-10-22"
+channel: email
+lure: "Correo 'Notificación oficial - Designación como jurado de votación (Consulta Popular 26/10/2025)' con un PDF protegido con clave que oculta un enlace malicioso"
+data_targeted: null
+infrastructure:
+  ip: null
+  hosting: null
+  registrar: null
+  tld: "com"
+  created_at: null
+campaign: null
+actor: null
+sources:
+  - url: "https://www.asuntoslegales.com.co/actualidad/registraduria-alerto-sobre-correos-falsos-de-eleccion-de-jurados-para-consulta-del-pacto-4253689"
+    publisher: "Asuntos Legales"
+    date: "2025-10-22"
+    kind: news
+  - url: "https://www.noticiascaracol.com/colombia/consultas-26-de-octubre-registraduria-advierte-sobre-correos-falsos-que-notifican-ser-jurado-de-votacion-so35"
+    publisher: "Noticias Caracol"
+    date: "2025-10-23"
+    kind: news
+evidence:
+  description: "Asuntos Legales (22-oct-2025) y Noticias Caracol (23-oct-2025) reportan la alerta de la Registraduría sobre correos falsos enviados desde registradorcne@infojuradosregv.com, que imitan a notificacionconsultas@registraduria.gov.co."
+verification:
+  verified_by: "Registraduría Nacional del Estado Civil (alerta citada por la prensa)"
+  method: "Lectura de las notas que citan la alerta de la Registraduría; no se visitó ningún sitio ni se abrió el PDF."
+notes: "El dominio es el del remitente del correo; el PDF adjunto contiene un enlace que las notas no publican. La clave del PDF era PACTO2025."

@@ -1,0 +1,35 @@
+id: cnd-2026-001082
+indicator: "w5mtav827repuoiu2lt2v362.sportburns.com"
+indicator_defanged: "w5mtav827repuoiu2lt2v362[.]sportburns[.]com"
+indicator_kind: domain
+domain: "w5mtav827repuoiu2lt2v362.sportburns.com"
+type: phishing
+brand: semana
+brand_name: "Revista Semana"
+sector: other
+country: CO
+status: reported
+first_seen: "2024-03-12"
+reported_at: "2024-03-12"
+channel: whatsapp
+lure: "Falso artículo de Semana según el cual David Vélez invirtió un millón de pesos en cripto; promociona la plataforma 'Trade Cipro 500'"
+data_targeted: null
+infrastructure:
+  ip: null
+  hosting: null
+  registrar: null
+  tld: "com"
+  created_at: null
+campaign: null
+actor: null
+sources:
+  - url: "https://colombiacheck.com/chequeos/con-montajes-al-empresario-david-velez-divulgan-criptoestafa"
+    publisher: "Colombiacheck"
+    date: "2024-03-12"
+    kind: news
+evidence:
+  description: "Colombiacheck (marzo de 2024) nombra w5mtav827repuoiu2lt2v362.sportburns.com (ruta /co-david-ethereum-code-semana-asfsgd/) como el sitio del falso artículo de Semana compartido por WhatsApp."
+verification:
+  verified_by: "Colombiacheck"
+  method: "Lectura de la nota; no se visitó el sitio."
+notes: "La fecha exacta del chequeo no aparece en el texto leído: la nota habla de la verificación en marzo de 2024 y de una publicación en X del 11-mar-2024; se usa 2024-03-12 como aproximación. Subdominio aleatorio. Registro de 2024."

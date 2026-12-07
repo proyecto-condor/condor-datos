@@ -1,0 +1,35 @@
+id: cnd-2026-001048
+indicator: "caulifusno.fun"
+indicator_defanged: "caulifusno[.]fun"
+indicator_kind: domain
+domain: "caulifusno.fun"
+type: phishing
+brand: el-universal-mexico
+brand_name: "El Universal (México)"
+sector: other
+country: CO
+status: reported
+first_seen: "2022-11-23"
+reported_at: "2022-11-23"
+channel: social_media
+lure: "Falsa entrevista de Carlos Calero en una página que imita a El Universal (México) y promociona 'Bitcoin Prime' con ganancias de 250 a 2.500 USD por día"
+data_targeted: [personal_id]
+infrastructure:
+  ip: null
+  hosting: null
+  registrar: null
+  tld: "fun"
+  created_at: null
+campaign: null
+actor: null
+sources:
+  - url: "https://colombiacheck.com/chequeos/cuidado-esta-pagina-que-muestra-supuesta-entrevista-de-carlos-calero-es-una-estafa"
+    publisher: "Colombiacheck"
+    date: "2022-11-23"
+    kind: news
+evidence:
+  description: "Colombiacheck (23-nov-2022) dice que la página sospechosa tiene la dirección caulifusno.fun, no eluniversal.com.mx, y la califica como estafa de inversión en cripto dirigida a Colombia."
+verification:
+  verified_by: "Colombiacheck"
+  method: "Lectura de la nota; no se visitó el sitio."
+notes: "La nota menciona otro clon de El Colombiano sin dominio. Registro antiguo: puede haber caído."

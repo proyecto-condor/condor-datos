@@ -1,0 +1,35 @@
+id: cnd-2026-001005
+indicator: "aportefamiliar.info"
+indicator_defanged: "aportefamiliar[.]info"
+indicator_kind: domain
+domain: "aportefamiliar.info"
+type: phishing
+brand: mies-ecuador
+brand_name: "Ministerio de Inclusión Económica y Social (MIES) y bonos del Estado"
+sector: government
+country: EC
+status: confirmed
+first_seen: "2026-05-08"
+reported_at: "2026-05-08"
+channel: web
+lure: "Página móvil falsa que suplanta al MIES y promete un bono de USD 750 por el Día de la Madre"
+data_targeted: [personal_id]
+infrastructure:
+  ip: ["145.223.124.238"]
+  hosting: null
+  registrar: null
+  tld: "info"
+  created_at: null
+campaign: null
+actor: null
+sources:
+  - url: "https://www.ecucert.gob.ec/wp-content/uploads/2026/05/AL-2026-026-Aviso-de-seguridad-suplantacion-MIES.pdf"
+    publisher: "EcuCERT (ARCOTEL)"
+    date: "2026-05-08"
+    kind: csirt
+evidence:
+  description: "EcuCERT (alerta AL-2026-026, 8-may-2026) lista hxxps://aportefamiliar[.]info/consultar como sitio fraudulento que suplanta al (extinto) MIES con un bono de USD 750."
+verification:
+  verified_by: "EcuCERT (ARCOTEL)"
+  method: "Alerta oficial AL-2026-026 del CSIRT nacional de Ecuador, que lista el dominio como indicador de compromiso; se leyó el PDF, no se visitó el sitio."
+notes: "El alerta dice que el sitio solo se muestra en móviles y pide datos personales. La IP viene de VirusTotal según el alerta. En el listado de EcuCERT esta alerta aparece con fecha 27-02-26, pero el PDF dice 08-may-26."

@@ -13,7 +13,8 @@ first_seen: '2024-04-30'
 reported_at: '2024-04-30'
 channel: search_ads
 lure: Anuncio patrocinado en Google al buscar "Recarga Nequi por PSE" que lleva a un sitio falso
-data_targeted: null
+data_targeted:
+- credentials
 infrastructure:
   ip: null
   hosting: null
@@ -32,4 +33,4 @@ evidence:
 verification:
   verified_by: Noticias RCN
   method: Nota de prensa que reporta la denuncia de usuarios; no se visitó el sitio.
-notes: La fuente escribe www.negui.com.co; se registra el dominio. No dice qué datos pide el sitio.
+notes: La fuente escribe www.negui.com.co; se registra el dominio. No dice qué datos pide el sitio. Fusionado con cnd-2026-001042 (misma URL reportada por otra fuente).

@@ -1,0 +1,35 @@
+id: cnd-2026-001000
+indicator: "pilahuinahorro.com"
+indicator_defanged: "pilahuinahorro[.]com"
+indicator_kind: domain
+domain: "pilahuinahorro.com"
+type: phishing
+brand: unknown
+brand_name: null
+sector: null
+country: EC
+status: confirmed
+first_seen: "2025-09-29"
+reported_at: "2025-09-29"
+channel: web
+lure: "Falso crédito de una supuesta 'Cooperativa Pilahuin Ahorro': piden datos personales, datos bancarios y un depósito previo para desembolsar el crédito"
+data_targeted: [personal_id, bank_data, bank_transfer]
+infrastructure:
+  ip: ["216.246.47.39"]
+  hosting: null
+  registrar: null
+  tld: "com"
+  created_at: null
+campaign: null
+actor: null
+sources:
+  - url: "https://www.ecucert.gob.ec/wp-content/uploads/2025/09/AL-2025-053-Aviso-de-seguridad-entidad-bancaria.pdf"
+    publisher: "EcuCERT (ARCOTEL)"
+    date: "2025-09-29"
+    kind: csirt
+evidence:
+  description: "EcuCERT (alerta AL-2025-053, 29-sep-2025) lista https://www.pilahuinahorro.com/ como sitio fraudulento de un falso crédito en línea que usa el nombre inventado \"Cooperativa Pilahuin Ahorro\"."
+verification:
+  verified_by: "EcuCERT (ARCOTEL)"
+  method: "Alerta oficial AL-2025-053 del CSIRT nacional de Ecuador, que lista el dominio como indicador de compromiso; se leyó el PDF, no se visitó el sitio."
+notes: "La entidad es un nombre falso, no una marca real suplantada; por eso la marca es unknown. El indicador se escribe sin \"www.\". El alerta incluye la IP 216.246.47.39."

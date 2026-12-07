@@ -1,0 +1,35 @@
+id: cnd-2026-001026
+indicator: "lpr.onlinepromoteam.com"
+indicator_defanged: "lpr[.]onlinepromoteam[.]com"
+indicator_kind: domain
+domain: "lpr.onlinepromoteam.com"
+type: phishing
+brand: corporacion-la-favorita
+brand_name: "Corporación La Favorita"
+sector: retail
+country: EC
+status: confirmed
+first_seen: "2024-06-05"
+reported_at: "2024-06-05"
+channel: unknown
+lure: null
+data_targeted: null
+infrastructure:
+  ip: null
+  hosting: null
+  registrar: null
+  tld: "com"
+  created_at: null
+campaign: null
+actor: null
+sources:
+  - url: "https://www.ecucert.gob.ec/wp-content/uploads/2022/04/AL-2024-012-Aviso-de-seguridad-phishing-Corp.-La-Favorita-3.pdf"
+    publisher: "EcuCERT (ARCOTEL)"
+    date: "2024-06-05"
+    kind: csirt
+evidence:
+  description: "EcuCERT (alerta AL-2024-012, 5-jun-2024) lista lpr.onlinepromoteam.com entre los enlaces verificados de una campaña de phishing que suplanta a Corporación La Favorita."
+verification:
+  verified_by: "EcuCERT (ARCOTEL)"
+  method: "Alerta oficial AL-2024-012 del CSIRT nacional de Ecuador, que lista el dominio como indicador de compromiso; se leyó el PDF, no se visitó el sitio."
+notes: "La campaña se ejecuta, según el alerta, con enlaces en la web, redes sociales y correo; el alerta no describe el gancho. Los parámetros de los enlaces (anuncios) no se guardan. Los dominios thegroup-galaxy.com y digiuid-file.com de la misma lista no se registran porque el PDF corta el guion en el salto de línea y no se puede copiar exacto."

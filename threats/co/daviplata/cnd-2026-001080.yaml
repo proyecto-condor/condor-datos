@@ -1,0 +1,35 @@
+id: cnd-2026-001080
+indicator: "daviplatawex.eshost.com.ar"
+indicator_defanged: "daviplatawex[.]eshost[.]com[.]ar"
+indicator_kind: domain
+domain: "daviplatawex.eshost.com.ar"
+type: phishing
+brand: daviplata
+brand_name: "Daviplata"
+sector: wallet
+country: CO
+status: reported
+first_seen: "2023-05-10"
+reported_at: "2023-05-10"
+channel: email
+lure: "Correo que dice ser de Prosperidad Social (Ingreso Solidario) y promete 320.000 pesos en la cuenta Daviplata; pide visitar un enlace para 'verificar el pago'"
+data_targeted: null
+infrastructure:
+  ip: null
+  hosting: null
+  registrar: null
+  tld: "ar"
+  created_at: null
+campaign: null
+actor: null
+sources:
+  - url: "https://colombiacheck.com/chequeos/cuidado-con-correo-falso-que-anuncia-subsidios-de-ingreso-solidario"
+    publisher: "Colombiacheck"
+    date: "2023-05-10"
+    kind: news
+evidence:
+  description: "Colombiacheck (10-may-2023) nombra daviplatawex.eshost.com.ar como el dominio del enlace del correo falso; el programa Ingreso Solidario terminó el 31-dic-2022."
+verification:
+  verified_by: "Colombiacheck"
+  method: "Lectura de la nota; no se visitó el sitio."
+notes: "Es un subdominio del alojamiento eshost.com.ar: no bloquear la plataforma. Registro de 2023: puede haber caído."

@@ -33,4 +33,4 @@ evidence:
 verification:
   verified_by: DIAN (alerta citada por Infobae)
   method: Nota de prensa que cita una alerta de la propia DIAN; no se visitó el sitio.
-notes: La fuente escribe www.diancolombia.co; se registra el dominio. La DIAN indica que solo usa www.dian.gov.co.
+notes: La fuente escribe www.diancolombia.co; se registra el dominio. La DIAN indica que solo usa www.dian.gov.co. Fusionado con cnd-2026-001034 (misma URL reportada por otra fuente).

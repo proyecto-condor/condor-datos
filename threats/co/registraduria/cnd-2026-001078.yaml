@@ -1,0 +1,39 @@
+id: cnd-2026-001078
+indicator: "kamtridit.cz"
+indicator_defanged: "kamtridit[.]cz"
+indicator_kind: domain
+domain: "kamtridit.cz"
+type: phishing
+brand: registraduria
+brand_name: "Registraduría Nacional del Estado Civil"
+sector: government
+country: CO
+status: confirmed
+first_seen: "2026-06-05"
+reported_at: "2026-06-05"
+channel: email
+lure: "Correo 'Cambio de puesto de votación segunda vuelta presidencial' que dice que hubo verificación exitosa y lleva a un enlace para ver el 'nuevo lugar de votación'"
+data_targeted: null
+infrastructure:
+  ip: null
+  hosting: null
+  registrar: null
+  tld: "cz"
+  created_at: null
+campaign: null
+actor: null
+sources:
+  - url: "https://www.portafolio.co/economia/registraduria-alerta-por-correos-falsos-que-buscan-enganar-a-votantes-antes-de-la-segunda-vuelta-presidencial-495605"
+    publisher: "Portafolio"
+    date: "2026-06-05"
+    kind: news
+  - url: "https://www.lasillavacia.com/detector-de-mentiras/falso/correo-sobre-cambio-de-puesto-de-votacion-no-es-oficial-de-la-registraduria/"
+    publisher: "La Silla Vacía (Detector de Mentiras)"
+    date: "2026-06-12"
+    kind: news
+evidence:
+  description: "Portafolio (5-jun-2026) y La Silla Vacía (12-jun-2026) reportan la alerta de la Registraduría sobre correos falsos enviados, entre otros, desde noreply@kamtridit.cz; no existe ningún cambio de puesto de votación para la segunda vuelta del 21-jun-2026."
+verification:
+  verified_by: "Registraduría Nacional del Estado Civil (alerta citada por la prensa)"
+  method: "Lectura de las notas que citan la alerta; no se visitó ningún sitio."
+notes: "Portafolio lo presenta solo como \"un ejemplo\" de remitentes; la Registraduría habla de varios dominios no institucionales que no se nombran. El correo suplanta a inscripcioncedulas2026@registraduria.gov.co."

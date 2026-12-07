@@ -1,0 +1,35 @@
+id: cnd-2026-001068
+indicator: "financieracotocollao.com"
+indicator_defanged: "financieracotocollao[.]com"
+indicator_kind: domain
+domain: "financieracotocollao.com"
+type: phishing
+brand: unknown
+brand_name: null
+sector: null
+country: EC
+status: reported
+first_seen: "2026-10-21"
+reported_at: "2026-10-21"
+channel: web
+lure: "Entidad no autorizada por la SEPS para realizar intermediación financiera, con sitio web propio"
+data_targeted: null
+infrastructure:
+  ip: null
+  hosting: null
+  registrar: null
+  tld: "com"
+  created_at: null
+campaign: null
+actor: null
+sources:
+  - url: "https://www.seps.gob.ec/entidades-financieras-no-autorizadas-por-la-superintendencia-de-economia-popular-y-solidaria-seps/"
+    publisher: "Superintendencia de Economía Popular y Solidaria (SEPS)"
+    date: "2026-10-21"
+    kind: official_alert
+evidence:
+  description: "La lista oficial de la SEPS de entidades no autorizadas a realizar intermediación financiera incluye financieracotocollao.com como sitio web de una entidad no autorizada."
+verification:
+  verified_by: "SEPS"
+  method: "Lectura de la lista oficial de la SEPS; no se visitó el sitio."
+notes: "La SEPS lista la entidad como \"no autorizada\"; la página no dice qué ofrece ni qué marca suplanta, salvo lo indicado. La página no muestra fecha: se usa la del anuncio de la SEPS de 21-oct-2026 (lista de 134 entidades) según Primicias. La SEPS aclara que no guarda relación con la 'Cooperativa de Ahorro y Crédito Cotocollao Ltda', que sí está registrada."

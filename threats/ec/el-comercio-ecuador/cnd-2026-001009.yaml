@@ -1,0 +1,35 @@
+id: cnd-2026-001009
+indicator: "fearfuuafh.com"
+indicator_defanged: "fearfuuafh[.]com"
+indicator_kind: domain
+domain: "fearfuuafh.com"
+type: phishing
+brand: el-comercio-ecuador
+brand_name: "El Comercio (Ecuador)"
+sector: other
+country: EC
+status: confirmed
+first_seen: "2026-02-26"
+reported_at: "2026-02-26"
+channel: social_media
+lure: "Video deepfake del Ministro del Interior promociona una inversión (USD 100 iniciales) y redirige a una página que imita a El Comercio"
+data_targeted: [personal_id, bank_transfer]
+infrastructure:
+  ip: null
+  hosting: null
+  registrar: null
+  tld: "com"
+  created_at: null
+campaign: null
+actor: null
+sources:
+  - url: "https://www.ecucert.gob.ec/wp-content/uploads/2026/02/AL-2025-012-Min-Interior.pdf"
+    publisher: "EcuCERT (ARCOTEL)"
+    date: "2026-02-26"
+    kind: csirt
+evidence:
+  description: "EcuCERT (alerta EC-2026-012) lista https://fearfuuafh.com/ (con parámetros de anuncio pagado) como sitio que suplanta a El Comercio y lleva a una plataforma de inversión fraudulenta."
+verification:
+  verified_by: "EcuCERT (ARCOTEL)"
+  method: "Alerta oficial EC-2026-012 del CSIRT nacional de Ecuador, que lista el dominio como indicador de compromiso; se leyó el PDF, no se visitó el sitio."
+notes: "El texto del PDF fecha la alerta en 26-feb-2025 y la numera EC-2026-012; el listado de EcuCERT dice 26-02-26, y se usa 2026. El alerta también lista algobi.com (plataforma a donde dirige el engaño), que no se registra por no estar descrita como sitio fraudulento propio."

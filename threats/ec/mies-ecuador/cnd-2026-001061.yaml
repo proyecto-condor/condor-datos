@@ -1,0 +1,35 @@
+id: cnd-2026-001061
+indicator: "travelmilesplus.com"
+indicator_defanged: "travelmilesplus[.]com"
+indicator_kind: domain
+domain: "travelmilesplus.com"
+type: phishing
+brand: mies-ecuador
+brand_name: "Ministerio de Inclusión Económica y Social (MIES) y bonos del Estado"
+sector: government
+country: EC
+status: reported
+first_seen: "2026-08-26"
+reported_at: "2026-08-26"
+channel: social_media
+lure: "Red de páginas y grupos que difunden falsos bonos del Estado (MIES, Desarrollo Humano) y llevan a portales que no son del Gobierno"
+data_targeted: null
+infrastructure:
+  ip: null
+  hosting: null
+  registrar: "GoDaddy"
+  tld: "com"
+  created_at: null
+campaign: "Red de bonos falsos investigada por Ecuador Chequea (La fábrica de bonos falsos)"
+actor: null
+sources:
+  - url: "https://ecuadorchequea.com/la-fabrica-de-bonos-falsos-investigacion/"
+    publisher: "Ecuador Chequea"
+    date: "2026-08-26"
+    kind: news
+evidence:
+  description: "Ecuador Chequea (investigación del 26-ago-2026) nombra travelmilesplus.com como parte de la red de bonos falsos: Dominio de viajes reciclado dentro de la red; su rol no es un bono."
+verification:
+  verified_by: "Ecuador Chequea"
+  method: "Lectura de la nota; no se visitó el sitio."
+notes: "Registrado en septiembre de 2023 (GoDaddy). La fecha es la de la investigación, no la del primer uso. El propio informe dice que su papel en la red no es un bono; verificar antes de bloquear."

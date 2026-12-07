@@ -1,0 +1,35 @@
+id: cnd-2026-001002
+indicator: "sriimpuestos-ec.com"
+indicator_defanged: "sriimpuestos-ec[.]com"
+indicator_kind: domain
+domain: "sriimpuestos-ec.com"
+type: malware
+brand: sri-ecuador
+brand_name: "Servicio de Rentas Internas (SRI)"
+sector: government
+country: EC
+status: confirmed
+first_seen: "2025-12-04"
+reported_at: "2025-12-04"
+channel: web
+lure: "Página web falsa del SRI que induce a descargar una app 'SRI Móvil.apk' y pide teléfono, clave de acceso y contraseñas de consulta y de transacción"
+data_targeted: [app_install, credentials]
+infrastructure:
+  ip: ["172.67.214.231"]
+  hosting: null
+  registrar: null
+  tld: "com"
+  created_at: null
+campaign: null
+actor: null
+sources:
+  - url: "https://www.ecucert.gob.ec/wp-content/uploads/2025/12/AL-2025-061-Aviso-de-seguridad-suplantacion-SRI.pdf"
+    publisher: "EcuCERT (ARCOTEL)"
+    date: "2025-12-04"
+    kind: csirt
+evidence:
+  description: "EcuCERT (alerta AL-2025-061, 4-dic-2025) lista https://sriimpuestos-ec.com/ y el aplicativo SRI Móvil.apk como indicadores de una campaña de fraude con app móvil que suplanta al SRI."
+verification:
+  verified_by: "EcuCERT (ARCOTEL)"
+  method: "Alerta oficial AL-2025-061 del CSIRT nacional de Ecuador, que lista el dominio como indicador de compromiso; se leyó el PDF, no se visitó el sitio."
+notes: "La IP 172.67.214.231 la cita el alerta con fuente VirusTotal."

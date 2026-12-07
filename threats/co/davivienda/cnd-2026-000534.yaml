@@ -1,0 +1,35 @@
+id: cnd-2026-000534
+indicator: "davivienda.zv.holdings"
+indicator_defanged: "davivienda[.]zv[.]holdings"
+indicator_kind: domain
+domain: "davivienda.zv.holdings"
+type: phishing
+brand: davivienda
+brand_name: "Davivienda"
+sector: bank
+country: CO
+status: reported
+first_seen: "2026-11-30"
+reported_at: "2026-11-30"
+channel: unknown
+lure: "Título de la página: «Davivienda · Acceso»"
+data_targeted: null
+infrastructure:
+  ip: ["216.150.1.193"]
+  hosting: "AMAZON-02 - Amazon.com, Inc., US"
+  registrar: null
+  tld: "holdings"
+  created_at: null
+campaign: null
+actor: null
+sources:
+  - url: "https://urlscan.io/result/01a229ff-49b5-7158-8577-f9ddb146a7d6/"
+    publisher: "urlscan.io"
+    date: "2026-11-30"
+    kind: community_db
+evidence:
+  description: "Resultado público de urlscan.io del 2026-11-30 con título de página «Davivienda · Acceso»."
+verification:
+  verified_by: "urlscan.io"
+  method: "Metadatos del resultado público de urlscan.io (título, etiquetas, IP); no es un veredicto verificado. No se visitó el sitio."
+notes: "la marca se atribuye porque el dominio y el título de la página suplantan a Davivienda y no es un dominio oficial. Davivienda opera también fuera de Colombia; la fuente no indica el país de las víctimas, se asigna CO por ser un banco colombiano. Fecha = primera fecha pública que conocemos (envío a la base). Estado reported."

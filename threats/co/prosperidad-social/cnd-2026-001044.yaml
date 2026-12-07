@@ -1,0 +1,35 @@
+id: cnd-2026-001044
+indicator: "apoyo-economico.com"
+indicator_defanged: "apoyo-economico[.]com"
+indicator_kind: domain
+domain: "apoyo-economico.com"
+type: phishing
+brand: prosperidad-social
+brand_name: "Prosperidad Social (DPS) y programa Renta Ciudadana"
+sector: government
+country: CO
+status: reported
+first_seen: "2021-01-20"
+reported_at: "2021-01-20"
+channel: social_media
+lure: "Formulario falso para recibir un pago de 240.000 pesos de 'Ingreso Solidario' (el real es de 160.000 y no requiere inscripción)"
+data_targeted: [personal_id]
+infrastructure:
+  ip: null
+  hosting: null
+  registrar: null
+  tld: "com"
+  created_at: "2021-01-02"
+campaign: null
+actor: null
+sources:
+  - url: "https://colombiacheck.com/index.php/chequeos/ojo-sitio-web-que-solicita-inscripcion-para-acceder-ingreso-solidario-es-falso"
+    publisher: "Colombiacheck"
+    date: "2021-01-20"
+    kind: news
+evidence:
+  description: "Colombiacheck verifica como falso el sitio apoyo-economico.com que pedía inscripción a Ingreso Solidario; según su consulta Who.is, el dominio se registró el 2-ene-2021."
+verification:
+  verified_by: "Colombiacheck"
+  method: "Lectura de la nota; no se visitó el sitio."
+notes: "La fecha de la nota es aproximada: Colombiacheck dice que la página circuló en las semanas previas al 20-ene-2021 (se usa esa fecha como referencia). Registro antiguo."

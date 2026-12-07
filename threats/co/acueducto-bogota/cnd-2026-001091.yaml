@@ -1,0 +1,35 @@
+id: cnd-2026-001091
+indicator: "acueductobogota.com"
+indicator_defanged: "acueductobogota[.]com"
+indicator_kind: domain
+domain: "acueductobogota.com"
+type: phishing
+brand: acueducto-bogota
+brand_name: "Acueducto de Bogotá (EAAB)"
+sector: utility
+country: CO
+status: confirmed
+first_seen: "2024-06-27"
+reported_at: "2024-06-27"
+channel: search_ads
+lure: "Anuncio patrocinado en buscadores que lleva a un enlace de pago falso de la factura del Acueducto de Bogotá"
+data_targeted: null
+infrastructure:
+  ip: null
+  hosting: null
+  registrar: null
+  tld: "com"
+  created_at: null
+campaign: null
+actor: null
+sources:
+  - url: "https://bogota.gov.co/mi-ciudad/habitat/pago-factura-del-acueducto-en-linea-conoce-la-plataforma-autorizada"
+    publisher: "Alcaldía de Bogotá (Empresa de Acueducto y Alcantarillado de Bogotá)"
+    date: "2024-06-27"
+    kind: official_alert
+evidence:
+  description: "La Alcaldía de Bogotá (27-jun-2024) alerta por la suplantación del enlace de pagos del Acueducto con el dominio www.acueductobogota.com (sin .co); los canales oficiales son www.acueducto.com.co y pagos.acueducto.com.co."
+verification:
+  verified_by: "Empresa de Acueducto y Alcantarillado de Bogotá (EAAB)"
+  method: "Lectura de la alerta oficial publicada en bogota.gov.co; no se visitó el sitio."
+notes: "El indicador se escribe sin \"www.\". Alerta de 2024: el sitio puede haber caído."

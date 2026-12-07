@@ -1,0 +1,34 @@
+id: cnd-2026-001076
+indicator: "dianrecaudoweb.com"
+indicator_defanged: "dianrecaudoweb[.]com"
+indicator_kind: domain
+domain: "dianrecaudoweb.com"
+type: phishing
+brand: dian
+brand_name: "DIAN"
+sector: government
+country: CO
+status: reported
+first_seen: "2025-08-29"
+reported_at: "2025-08-29"
+channel: sms
+lure: "SMS de 'mora fiscal' que amenaza con intereses, sanciones y cobro coactivo antes del 31 de agosto y ofrece un enlace con 'más información'"
+data_targeted: null
+infrastructure:
+  ip: null
+  hosting: null
+  registrar: null
+  tld: "com"
+  created_at: null
+campaign: null
+actor: null
+sources:
+  - url: "https://www.lasillavacia.com/detector-de-mentiras/falso/dian-no-envia-mensajes-de-texto-sobre-mora-en-la-declaracion-de-renta/"
+    publisher: "La Silla Vacía (Detector de Mentiras)"
+    date: "2025-08-29"
+    kind: news
+evidence:
+  description: "El Detector de Mentiras (29-ago-2025) señala dianrecaudoweb.com como dominio del enlace de los SMS falsos de mora fiscal; la DIAN advirtió de mensajes similares el 10-ago-2025 y no envía notificaciones por SMS con enlaces."
+verification:
+  verified_by: "La Silla Vacía (Detector de Mentiras)"
+  method: "Lectura de la nota; no se visitó el sitio."

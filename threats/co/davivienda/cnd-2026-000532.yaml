@@ -1,0 +1,35 @@
+id: cnd-2026-000532
+indicator: "validacionesdavivienda.gt.tc"
+indicator_defanged: "validacionesdavivienda[.]gt[.]tc"
+indicator_kind: domain
+domain: "validacionesdavivienda.gt.tc"
+type: phishing
+brand: davivienda
+brand_name: "Davivienda"
+sector: bank
+country: CO
+status: reported
+first_seen: "2026-11-19"
+reported_at: "2026-11-19"
+channel: unknown
+lure: "Título de la página: «Davivienda»"
+data_targeted: null
+infrastructure:
+  ip: ["185.27.134.130"]
+  hosting: "WILDCARD-AS Wildcard UK Limited, GB"
+  registrar: null
+  tld: "tc"
+  created_at: null
+campaign: null
+actor: null
+sources:
+  - url: "https://urlscan.io/result/01a1f61d-1ff5-76e4-9aaf-d8139c81f8fd/"
+    publisher: "urlscan.io"
+    date: "2026-11-19"
+    kind: community_db
+evidence:
+  description: "Resultado público de urlscan.io del 2026-11-19 con título de página «Davivienda»."
+verification:
+  verified_by: "urlscan.io"
+  method: "Metadatos del resultado público de urlscan.io (título, etiquetas, IP); no es un veredicto verificado. No se visitó el sitio."
+notes: "la marca se atribuye porque el dominio y el título de la página suplantan a Davivienda y no es un dominio oficial. Davivienda opera también fuera de Colombia; la fuente no indica el país de las víctimas, se asigna CO por ser un banco colombiano. Fecha = primera fecha pública que conocemos (envío a la base). Estado reported."

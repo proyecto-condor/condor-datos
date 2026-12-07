@@ -1,0 +1,35 @@
+id: cnd-2026-001038
+indicator: "faradll.com"
+indicator_defanged: "faradll[.]com"
+indicator_kind: domain
+domain: "faradll.com"
+type: phishing
+brand: falabella
+brand_name: "Falabella Colombia"
+sector: retail
+country: CO
+status: reported
+first_seen: "2023-11-09"
+reported_at: "2023-11-09"
+channel: social_media
+lure: "Anuncios en Instagram con productos rebajados llevan a una tienda que copia el diseño de Falabella"
+data_targeted: [card]
+infrastructure:
+  ip: null
+  hosting: null
+  registrar: null
+  tld: "com"
+  created_at: null
+campaign: null
+actor: null
+sources:
+  - url: "https://www.pulzo.com/economia/falabella-colombia-engano-con-pagina-web-que-estan-cayendo-personas-PP3216714"
+    publisher: "Pulzo"
+    date: "2023-11-09"
+    kind: news
+evidence:
+  description: "Pulzo (9-nov-2023) describe el caso de una compradora llevada por un anuncio de Instagram a faradll.com, página que copia la tipografía y el diseño de Falabella."
+verification:
+  verified_by: "Pulzo"
+  method: "Lectura de la nota; no se visitó el sitio."
+notes: "La nota no dice qué datos pide el sitio; \"card\" se infiere de que es una tienda en línea (verificar). Nota de 2023: el sitio puede haber caído."

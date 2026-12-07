@@ -1,0 +1,35 @@
+id: cnd-2026-001040
+indicator: "ktronixcolombia.com"
+indicator_defanged: "ktronixcolombia[.]com"
+indicator_kind: domain
+domain: "ktronixcolombia.com"
+type: phishing
+brand: ktronix
+brand_name: "Ktronix"
+sector: retail
+country: CO
+status: reported
+first_seen: "2021-02-08"
+reported_at: "2021-02-08"
+channel: web
+lure: "Tienda clonada de Ktronix con descuentos muy grandes para captar datos y dinero"
+data_targeted: null
+infrastructure:
+  ip: null
+  hosting: null
+  registrar: null
+  tld: "com"
+  created_at: null
+campaign: null
+actor: null
+sources:
+  - url: "https://www.elpais.com.co/colombia/tenga-cuidado-denuncian-clonacion-de-portal-web-de-empresa-de-tecnologia-ktronix.html"
+    publisher: "El País (Cali)"
+    date: "2021-02-08"
+    kind: news
+evidence:
+  description: "El País (8-feb-2021, actualizada 27-jun-2023) reporta la alerta de Ktronix en Twitter (7-feb-2021) sobre el sitio clonado www.ktronixcolombia.com, que seguía activo al publicar."
+verification:
+  verified_by: "El País (Cali), que cita la alerta de Ktronix"
+  method: "Lectura de la nota; no se visitó el sitio."
+notes: "Registro antiguo (2021): el sitio puede haber caído. El indicador se escribe sin \"www.\". La marca alertó en Twitter; la nota no dice que la alerta nombrara el dominio."

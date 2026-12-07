@@ -1,0 +1,35 @@
+id: cnd-2026-000562
+indicator: "asistencia-sura.duckdns.org"
+indicator_defanged: "asistencia-sura[.]duckdns[.]org"
+indicator_kind: domain
+domain: "asistencia-sura.duckdns.org"
+type: phishing
+brand: sura
+brand_name: "Sura"
+sector: insurance
+country: CO
+status: reported
+first_seen: "2026-12-07"
+reported_at: "2026-12-07"
+channel: unknown
+lure: null
+data_targeted: null
+infrastructure:
+  ip: null
+  hosting: null
+  registrar: null
+  tld: "org"
+  created_at: null
+campaign: null
+actor: null
+sources:
+  - url: "https://www.phishtank.com/phish_detail.php?phish_id=9571191"
+    publisher: "PhishTank"
+    date: "2026-12-07"
+    kind: community_db
+evidence:
+  description: "PhishTank registra la URL https://asistencia-sura.duckdns.org/ (entrada 9571191, enviada el 2026-12-07, verificada por la comunidad el 2026-12-07)."
+verification:
+  verified_by: "PhishTank"
+  method: "Entrada de PhishTank marcada como verificada por la comunidad (verified: yes) y en línea en el volcado online-valid del 2026-12-07. No se visitó el sitio."
+notes: "La base de datos no declara la marca (PhishTank objetivo: 'Other'); la marca se atribuye porque el dominio suplantan a Sura y no es un dominio oficial. Fecha = primera fecha pública que conocemos (envío a la base). Estado reported."

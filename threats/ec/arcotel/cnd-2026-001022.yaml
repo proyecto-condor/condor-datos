@@ -1,0 +1,35 @@
+id: cnd-2026-001022
+indicator: "arcotel-gob.ec"
+indicator_defanged: "arcotel-gob[.]ec"
+indicator_kind: domain
+domain: "arcotel-gob.ec"
+type: phishing
+brand: arcotel
+brand_name: "Agencia de Regulación y Control de las Telecomunicaciones (ARCOTEL)"
+sector: government
+country: EC
+status: confirmed
+first_seen: "2025-06-23"
+reported_at: "2025-06-23"
+channel: email
+lure: "Correo que dice invitar a una capacitación sobre 'Actualización Normativa' de ARCOTEL con un enlace a un 'Formulario de Registro'"
+data_targeted: null
+infrastructure:
+  ip: null
+  hosting: null
+  registrar: null
+  tld: "ec"
+  created_at: null
+campaign: null
+actor: null
+sources:
+  - url: "https://www.ecucert.gob.ec/wp-content/uploads/2025/06/AL-2025-027-Suplantacion-de-identidad-ARCOTEL.pdf"
+    publisher: "EcuCERT (ARCOTEL)"
+    date: "2025-06-23"
+    kind: csirt
+evidence:
+  description: "EcuCERT (alerta AL-2025-027, 23-jun-2025) lista comunicación@arcotel-gob[.]ec como remitente de los correos maliciosos que suplantan a ARCOTEL."
+verification:
+  verified_by: "EcuCERT (ARCOTEL)"
+  method: "Alerta oficial AL-2025-027 del CSIRT nacional de Ecuador, que lista el dominio como indicador de compromiso; se leyó el PDF, no se visitó el sitio."
+notes: "El indicador del alerta es una dirección de correo; el dominio de envío (arcotel-gob.ec, distinto del oficial arcotel.gob.ec) se registra para bloquear correo y enlaces. El alerta no da el dominio del enlace del formulario."

@@ -1,0 +1,35 @@
+id: cnd-2026-000594
+indicator: "pichinchaencuesta.sbs"
+indicator_defanged: "pichinchaencuesta[.]sbs"
+indicator_kind: domain
+domain: "pichinchaencuesta.sbs"
+type: phishing
+brand: banco-pichincha
+brand_name: "Banco Pichincha"
+sector: bank
+country: EC
+status: reported
+first_seen: "2026-07-18"
+reported_at: "2026-07-18"
+channel: unknown
+lure: null
+data_targeted: null
+infrastructure:
+  ip: null
+  hosting: null
+  registrar: null
+  tld: "sbs"
+  created_at: null
+campaign: null
+actor: null
+sources:
+  - url: "https://www.phishtank.com/phish_detail.php?phish_id=9482722"
+    publisher: "PhishTank"
+    date: "2026-07-18"
+    kind: community_db
+evidence:
+  description: "PhishTank registra la URL https://pichinchaencuesta.sbs/9vuYRrw1cF?adset_name=%7B%7Badset.name%7D%7D&adset_id=%7B%7Badset.id%7D%7D&ad_id=%7B%7Bad. (entrada 9482722, enviada el 2026-07-18, verificada por la comunidad el 2026-07-18)."
+verification:
+  verified_by: "PhishTank"
+  method: "Entrada de PhishTank marcada como verificada por la comunidad (verified: yes) y en línea en el volcado online-valid del 2026-12-07. No se visitó el sitio."
+notes: "La base de datos no declara la marca (PhishTank objetivo: 'Other'); la marca se atribuye porque el dominio suplantan a Banco Pichincha y no es un dominio oficial. Fecha = primera fecha pública que conocemos (envío a la base). Estado reported."

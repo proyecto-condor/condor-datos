@@ -1,0 +1,35 @@
+id: cnd-2026-000603
+indicator: "tarjetasprodubancsosiality.vercel.app"
+indicator_defanged: "tarjetasprodubancsosiality[.]vercel[.]app"
+indicator_kind: domain
+domain: "tarjetasprodubancsosiality.vercel.app"
+type: phishing
+brand: produbanco
+brand_name: "Produbanco"
+sector: bank
+country: EC
+status: reported
+first_seen: "2026-06-01"
+reported_at: "2026-06-01"
+channel: unknown
+lure: null
+data_targeted: null
+infrastructure:
+  ip: null
+  hosting: null
+  registrar: null
+  tld: "app"
+  created_at: null
+campaign: null
+actor: null
+sources:
+  - url: "https://www.phishtank.com/phish_detail.php?phish_id=9441095"
+    publisher: "PhishTank"
+    date: "2026-06-01"
+    kind: community_db
+evidence:
+  description: "PhishTank registra la URL https://tarjetasprodubancsosiality.vercel.app (entrada 9441095, enviada el 2026-06-01, verificada por la comunidad el 2026-06-01)."
+verification:
+  verified_by: "PhishTank"
+  method: "Entrada de PhishTank marcada como verificada por la comunidad (verified: yes) y en línea en el volcado online-valid del 2026-12-07. No se visitó el sitio."
+notes: "La base de datos no declara la marca (PhishTank objetivo: 'Other'); la marca se atribuye porque el dominio suplantan a Produbanco y no es un dominio oficial. Fecha = primera fecha pública que conocemos (envío a la base). Estado reported."

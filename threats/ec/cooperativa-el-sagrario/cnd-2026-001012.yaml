@@ -1,0 +1,35 @@
+id: cnd-2026-001012
+indicator: "coopsagrario.online"
+indicator_defanged: "coopsagrario[.]online"
+indicator_kind: domain
+domain: "coopsagrario.online"
+type: phishing
+brand: cooperativa-el-sagrario
+brand_name: "Cooperativa de Ahorro y Crédito El Sagrario"
+sector: cooperative
+country: EC
+status: confirmed
+first_seen: "2024-05-09"
+reported_at: "2024-05-09"
+channel: social_media
+lure: "Falsos créditos a nombre de la Cooperativa El Sagrario por páginas de Facebook y cuentas de WhatsApp; piden depósitos a cuentas de otros bancos"
+data_targeted: [bank_transfer]
+infrastructure:
+  ip: null
+  hosting: null
+  registrar: null
+  tld: "online"
+  created_at: null
+campaign: null
+actor: null
+sources:
+  - url: "https://www.ecucert.gob.ec/wp-content/uploads/2024/05/EC-2024-05-Aviso-de-seguridad-suplantacion-Coop-el-Sagrario.pdf"
+    publisher: "EcuCERT (ARCOTEL)"
+    date: "2024-05-09"
+    kind: csirt
+evidence:
+  description: "EcuCERT (alerta EC-2024-05, 9-may-2024) lista https://coopsagrario.online/ como indicador de una campaña que suplanta a la Cooperativa de Ahorro y Crédito El Sagrario."
+verification:
+  verified_by: "EcuCERT (ARCOTEL)"
+  method: "Alerta oficial EC-2024-05 del CSIRT nacional de Ecuador, que lista el dominio como indicador de compromiso; se leyó el PDF, no se visitó el sitio."
+notes: "La alerta escribe el sitio parcialmente desactivado (https[:]//coopsagrario[.]online/). Canal: páginas de Facebook y WhatsApp (se registra social_media)."

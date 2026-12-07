@@ -1,0 +1,35 @@
+id: cnd-2026-000544
+indicator: "185994.online"
+indicator_defanged: "185994[.]online"
+indicator_kind: domain
+domain: "185994.online"
+type: phishing
+brand: banco-popular
+brand_name: "Banco Popular"
+sector: bank
+country: CO
+status: reported
+first_seen: "2026-12-03"
+reported_at: "2026-12-03"
+channel: unknown
+lure: "Título de la página: «Banco Popular - Portal Transaccional»"
+data_targeted: null
+infrastructure:
+  ip: ["2a02:4780:42:1246:4073:6231:6fae:4ec8"]
+  hosting: "AS-HOSTINGER Hostinger Operations UAB, LT"
+  registrar: null
+  tld: "online"
+  created_at: null
+campaign: null
+actor: null
+sources:
+  - url: "https://urlscan.io/result/01a23e34-0380-73ce-8278-66ab4180a041/"
+    publisher: "urlscan.io"
+    date: "2026-12-03"
+    kind: community_db
+evidence:
+  description: "Resultado público de urlscan.io del 2026-12-03 con título de página «Banco Popular - Portal Transaccional» y etiquetas de quien lo envió: @ecarlesi, possiblethreat, phishing."
+verification:
+  verified_by: "urlscan.io"
+  method: "Metadatos del resultado público de urlscan.io (título, etiquetas, IP); no es un veredicto verificado. No se visitó el sitio."
+notes: "la marca se atribuye porque el dominio y el título de la página suplantan a Banco Popular y no es un dominio oficial. El título 'Portal Transaccional' coincide con el nombre del portal de Banco Popular (Colombia), pero la fuente no indica el país. Fecha = primera fecha pública que conocemos (envío a la base). Estado reported."

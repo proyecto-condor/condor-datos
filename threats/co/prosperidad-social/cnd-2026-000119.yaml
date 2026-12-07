@@ -8,12 +8,14 @@ brand: prosperidad-social
 brand_name: Prosperidad Social
 sector: government
 country: CO
-status: reported
+status: down
 first_seen: '2026-03-12'
 reported_at: '2026-03-12'
-channel: unknown
+channel: whatsapp
 lure: Falso "bono mujer" de $850.000 con dominio que simula ser oficial
-data_targeted: null
+data_targeted:
+- personal_id
+- bank_data
 infrastructure:
   ip: null
   hosting: null
@@ -27,9 +29,13 @@ sources:
   publisher: La Silla Vacía (Detector de Mentiras)
   date: '2026-03-12'
   kind: news
+- url: https://colombiacheck.com/chequeos/falso-gobierno-colombiano-no-entregara-nuevo-bono-mujer-como-circula-en-cadenas-de
+  publisher: Colombiacheck
+  date: '2025-02-25'
+  kind: news
 evidence:
   description: La Silla Vacía lista este dominio como uno de los usados "en el pasado" para el mismo falso bono.
 verification:
   verified_by: La Silla Vacía (Detector de Mentiras)
   method: Chequeo periodístico de un medio verificador que cita publicaciones de usuarios/redes; no se visitó el sitio. Es un reporte comunitario recogido por un verificador, sin confirmación de la marca en esta fuente.
-notes: La fuente no da fecha ni canal de este dominio; puede estar inactivo. first_seen es la fecha del artículo.
+notes: La fuente no da fecha ni canal de este dominio; puede estar inactivo. first_seen es la fecha del artículo. Fusionado con cnd-2026-001088 (misma URL reportada por otra fuente).

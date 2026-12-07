@@ -1,0 +1,35 @@
+id: cnd-2026-001035
+indicator: "nuevaoficinavirtualsdh.top"
+indicator_defanged: "nuevaoficinavirtualsdh[.]top"
+indicator_kind: domain
+domain: "nuevaoficinavirtualsdh.top"
+type: phishing
+brand: secretaria-hacienda-bogota
+brand_name: "Secretaría de Hacienda de Bogotá"
+sector: government
+country: CO
+status: reported
+first_seen: "2026-04-23"
+reported_at: "2026-04-23"
+channel: social_media
+lure: "Falsos descuentos en el pago de impuestos (predial y vehicular) en una falsa oficina virtual, difundidos por redes, SMS y canales de WhatsApp"
+data_targeted: null
+infrastructure:
+  ip: null
+  hosting: null
+  registrar: null
+  tld: "top"
+  created_at: null
+campaign: null
+actor: null
+sources:
+  - url: "https://www.elespectador.com/bogota/pago-de-impuestos-con-esta-pagina-web-han-estafado-a-mas-de-mil-contribuyentes/"
+    publisher: "El Espectador"
+    date: "2026-04-23"
+    kind: news
+evidence:
+  description: "El Espectador (23-abr-2026) nombra www.nuevaoficinavirtualsdh.top como la página falsa con la que se estafó a más de mil contribuyentes con falsos descuentos de impuestos."
+verification:
+  verified_by: "El Espectador"
+  method: "Lectura de la nota; no se visitó el sitio."
+notes: "El indicador se escribe sin \"www.\". La fecha es la de la nota, no la del primer uso del sitio. La nota no dice quién detectó el sitio más allá de la alerta de Bogotá."

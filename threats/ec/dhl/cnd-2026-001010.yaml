@@ -1,0 +1,35 @@
+id: cnd-2026-001010
+indicator: "deliveiry-report.info"
+indicator_defanged: "deliveiry-report[.]info"
+indicator_kind: domain
+domain: "deliveiry-report.info"
+type: phishing
+brand: dhl
+brand_name: "DHL"
+sector: other
+country: EC
+status: confirmed
+first_seen: "2025-08-25"
+reported_at: "2025-08-25"
+channel: email
+lure: "Correo con el logo de DHL que pide actualizar datos para la entrega de un paquete y lleva a una página de inicio de sesión falsa"
+data_targeted: [credentials, card, bank_data]
+infrastructure:
+  ip: null
+  hosting: null
+  registrar: null
+  tld: "info"
+  created_at: null
+campaign: null
+actor: null
+sources:
+  - url: "https://www.ecucert.gob.ec/wp-content/uploads/2025/08/AL-2025-045-Aviso-de-seguridad-DHL.pdf"
+    publisher: "EcuCERT (ARCOTEL)"
+    date: "2025-08-25"
+    kind: csirt
+evidence:
+  description: "EcuCERT (alerta EC-2025-45, 25-ago-2025) lista https://deliveiry-report.info/Envio_dhI/login.php como enlace de una campaña de suplantación de DHL por correo."
+verification:
+  verified_by: "EcuCERT (ARCOTEL)"
+  method: "Alerta oficial EC-2025-45 del CSIRT nacional de Ecuador, que lista el dominio como indicador de compromiso; se leyó el PDF, no se visitó el sitio."
+notes: "El alerta lista también el remitente infos_id-ef47@assectra.com.br y dos IP de VirusTotal; no se registran. Los parámetros del enlace no se guardan."

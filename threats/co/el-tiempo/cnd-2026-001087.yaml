@@ -1,0 +1,35 @@
+id: cnd-2026-001087
+indicator: "vetrixos.top"
+indicator_defanged: "vetrixos[.]top"
+indicator_kind: domain
+domain: "vetrixos.top"
+type: phishing
+brand: el-tiempo
+brand_name: "El Tiempo (medio suplantado)"
+sector: other
+country: CO
+status: reported
+first_seen: "2025-06-27"
+reported_at: "2025-06-27"
+channel: social_media
+lure: "Video con voces de IA de Juan Diego Alvira y Jaime Gilinski promociona un 'proyecto de inversión' (mínimo 440.000 pesos) y lleva a una falsa nota de El Tiempo"
+data_targeted: [personal_id]
+infrastructure:
+  ip: null
+  hosting: null
+  registrar: null
+  tld: "top"
+  created_at: null
+campaign: null
+actor: null
+sources:
+  - url: "https://colombiacheck.com/chequeos/montaje-con-ia-usa-juan-diego-alvira-y-jaime-gilinski-para-promocionar-falsa-inversion-y"
+    publisher: "Colombiacheck"
+    date: "2025-06-27"
+    kind: news
+evidence:
+  description: "Colombiacheck (27-jun-2025) identifica vetrixos.top (ruta /1Lmsw5Hk) como el dominio de la falsa página de El Tiempo."
+verification:
+  verified_by: "Colombiacheck"
+  method: "Lectura de la nota; no se visitó el sitio."
+notes: "El sitio pide datos de contacto. Los parámetros de seguimiento no se guardan."

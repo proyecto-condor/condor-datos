@@ -1,0 +1,35 @@
+id: cnd-2026-001089
+indicator: "acueducto-pago.st"
+indicator_defanged: "acueducto-pago[.]st"
+indicator_kind: domain
+domain: "acueducto-pago.st"
+type: phishing
+brand: acueducto-bogota
+brand_name: "Acueducto de Bogotá (EAAB)"
+sector: utility
+country: CO
+status: confirmed
+first_seen: "2026-05-29"
+reported_at: "2026-05-29"
+channel: search_ads
+lure: "Páginas de pago falsas que suplantan la plataforma de pago de la factura del agua del Acueducto de Bogotá y se pautan en buscadores; también llegan enlaces por WhatsApp y SMS"
+data_targeted: [bank_data]
+infrastructure:
+  ip: null
+  hosting: null
+  registrar: null
+  tld: "st"
+  created_at: null
+campaign: null
+actor: null
+sources:
+  - url: "https://bogota.gov.co/mi-ciudad/habitat/pagina-oficial-para-pagar-la-factura-del-acueducto-de-bogota-2026"
+    publisher: "Alcaldía de Bogotá (Empresa de Acueducto y Alcantarillado de Bogotá)"
+    date: "2026-05-29"
+    kind: official_alert
+evidence:
+  description: "La Alcaldía de Bogotá (29-may-2026) reproduce la alerta de la EAAB, que detectó con apoyo de aliados financieros nuevas páginas falsas de pago, entre ellas acueducto-pago.st; el único canal oficial es acueducto.com.co."
+verification:
+  verified_by: "Empresa de Acueducto y Alcantarillado de Bogotá (EAAB)"
+  method: "Lectura de la alerta oficial publicada en bogota.gov.co; no se visitó el sitio."
+notes: "La alerta escribe los dominios desactivados ([.]st). La alerta lista también www.acueducto-pago.st. Canal: según otras alertas de la EAAB, los delincuentes pautan páginas en buscadores y envían enlaces por WhatsApp y SMS. \"bank_data\" porque la alerta habla de captar la información y desviar el pago."

@@ -1,0 +1,35 @@
+id: cnd-2026-000556
+indicator: "aire-facturas-colombia.onrender.com"
+indicator_defanged: "aire-facturas-colombia[.]onrender[.]com"
+indicator_kind: domain
+domain: "aire-facturas-colombia.onrender.com"
+type: phishing
+brand: air-e
+brand_name: "Air-e"
+sector: utility
+country: CO
+status: reported
+first_seen: "2026-11-18"
+reported_at: "2026-11-18"
+channel: unknown
+lure: "Título de la página: «Portal de Pagos Air-e»"
+data_targeted: null
+infrastructure:
+  ip: ["216.24.57.16"]
+  hosting: "RENDER - Render, US"
+  registrar: null
+  tld: "com"
+  created_at: null
+campaign: null
+actor: null
+sources:
+  - url: "https://urlscan.io/result/01a1ef1d-77e2-7668-8ba3-acc43c229b19/"
+    publisher: "urlscan.io"
+    date: "2026-11-18"
+    kind: community_db
+evidence:
+  description: "Resultado público de urlscan.io del 2026-11-18 con título de página «Portal de Pagos Air-e» y etiquetas de quien lo envió: phishing, colombia, takedown."
+verification:
+  verified_by: "urlscan.io"
+  method: "Metadatos del resultado público de urlscan.io (título, etiquetas, IP); no es un veredicto verificado. No se visitó el sitio."
+notes: "la marca se atribuye porque el dominio y el título de la página suplantan a Air-e y no es un dominio oficial. Fecha = primera fecha pública que conocemos (envío a la base). Estado reported."

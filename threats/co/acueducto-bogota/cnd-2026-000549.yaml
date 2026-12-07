@@ -1,0 +1,35 @@
+id: cnd-2026-000549
+indicator: "acueducto-bogota.co"
+indicator_defanged: "acueducto-bogota[.]co"
+indicator_kind: domain
+domain: "acueducto-bogota.co"
+type: phishing
+brand: acueducto-bogota
+brand_name: "Acueducto de Bogotá (EAAB)"
+sector: utility
+country: CO
+status: reported
+first_seen: "2026-11-19"
+reported_at: "2026-11-19"
+channel: unknown
+lure: null
+data_targeted: null
+infrastructure:
+  ip: ["82.147.84.149"]
+  hosting: "VPSDEDIC-AS Nerushenko Vyacheslav Nikolaevich, RU"
+  registrar: null
+  tld: "co"
+  created_at: null
+campaign: null
+actor: null
+sources:
+  - url: "https://urlscan.io/result/01a1f1ac-373e-721f-8b60-1d26b33f25df/"
+    publisher: "urlscan.io"
+    date: "2026-11-19"
+    kind: community_db
+evidence:
+  description: "Resultado público de urlscan.io del 2026-11-19 (sin título de página) y etiquetas de quien lo envió: phishing, colombia, takedown."
+verification:
+  verified_by: "urlscan.io"
+  method: "Metadatos del resultado público de urlscan.io (título, etiquetas, IP); no es un veredicto verificado. No se visitó el sitio."
+notes: "La marca se atribuye por el nombre del dominio, que suplanta a Acueducto de Bogotá (EAAB); la etiqueta de urlscan no nombra la marca. Fecha = primera fecha pública que conocemos (envío a la base). Estado reported."

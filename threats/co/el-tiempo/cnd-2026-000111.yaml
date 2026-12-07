@@ -13,7 +13,8 @@ first_seen: '2026-07-30'
 reported_at: '2026-07-30'
 channel: social_media
 lure: Falsa nota de El Tiempo/Noticias RCN con una entrevista inventada de Coronell que promueve una plataforma de inversión (imágenes generadas con IA)
-data_targeted: null
+data_targeted:
+- personal_id
 infrastructure:
   ip: null
   hosting: null
@@ -32,4 +33,4 @@ evidence:
 verification:
   verified_by: Colombiacheck
   method: Verificación periodística (Colombiacheck) a partir de la publicación de Facebook pautada y su archivo; el sitio no se visitó. Reporte comunitario recogido por un verificador.
-notes: 'Fecha de la fuente: 2026-07-30 (el desmentido de Noticias RCN fue el 18 de abril). first_seen se deja en la fecha de la fuente.'
+notes: 'Fecha de la fuente: 2026-07-30 (el desmentido de Noticias RCN fue el 18 de abril). first_seen se deja en la fecha de la fuente. Fusionado con cnd-2026-001084 (misma URL reportada por otra fuente).'

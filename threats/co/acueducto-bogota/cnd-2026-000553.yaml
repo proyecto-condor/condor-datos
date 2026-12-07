@@ -1,0 +1,35 @@
+id: cnd-2026-000553
+indicator: "acueducto-pse.st"
+indicator_defanged: "acueducto-pse[.]st"
+indicator_kind: domain
+domain: "acueducto-pse.st"
+type: phishing
+brand: acueducto-bogota
+brand_name: "Acueducto de Bogotá (EAAB)"
+sector: utility
+country: CO
+status: reported
+first_seen: "2026-12-07"
+reported_at: "2026-12-07"
+channel: unknown
+lure: "Título de la página: «Acueducto PSE - Pago Factura Acueducto Bogotá en Línea»"
+data_targeted: null
+infrastructure:
+  ip: ["193.143.1.226"]
+  hosting: "proton66 Proton66 OOO, RU"
+  registrar: null
+  tld: "st"
+  created_at: null
+campaign: null
+actor: null
+sources:
+  - url: "https://urlscan.io/result/01a25162-8ad9-76fa-ac78-259a012f53d7/"
+    publisher: "urlscan.io"
+    date: "2026-12-07"
+    kind: community_db
+evidence:
+  description: "Resultado público de urlscan.io del 2026-12-07 con título de página «Acueducto PSE - Pago Factura Acueducto Bogotá en Línea» y etiquetas de quien lo envió: phishdestroy."
+verification:
+  verified_by: "urlscan.io"
+  method: "Metadatos del resultado público de urlscan.io (título, etiquetas, IP); no es un veredicto verificado. No se visitó el sitio."
+notes: "la marca se atribuye porque el dominio y el título de la página suplantan a Acueducto de Bogotá (EAAB) y no es un dominio oficial. Fecha = primera fecha pública que conocemos (envío a la base). Estado reported."

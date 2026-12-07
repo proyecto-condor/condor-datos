@@ -1,0 +1,35 @@
+id: cnd-2026-001047
+indicator: "flyzone-courses.com"
+indicator_defanged: "flyzone-courses[.]com"
+indicator_kind: domain
+domain: "flyzone-courses.com"
+type: phishing
+brand: semana
+brand_name: "Revista Semana"
+sector: other
+country: CO
+status: reported
+first_seen: "2025-03-12"
+reported_at: "2025-03-12"
+channel: web
+lure: "Falso artículo de Semana con una supuesta entrevista a Luz María Doria que promociona la plataforma de inversión 'Immediate Luminary'; incluye un falso recibo del Banco Santander"
+data_targeted: [personal_id]
+infrastructure:
+  ip: null
+  hosting: null
+  registrar: null
+  tld: "com"
+  created_at: null
+campaign: null
+actor: null
+sources:
+  - url: "https://colombiacheck.com/chequeos/suplantan-portal-de-semana-con-entrevista-luz-maria-doria-para-estafar"
+    publisher: "Colombiacheck"
+    date: "2025-03-12"
+    kind: news
+evidence:
+  description: "Colombiacheck (12-mar-2025) identifica flyzone-courses.com como el dominio del portal que suplanta a Semana; su consulta Who.is mostró que el dominio se adquirió en octubre (sin año)."
+verification:
+  verified_by: "Colombiacheck"
+  method: "Lectura de la nota; no se visitó el sitio."
+notes: "Formulario de registro con correo y teléfono. La fecha es la del chequeo, no la del primer uso."

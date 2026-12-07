@@ -1,0 +1,39 @@
+id: cnd-2026-000518
+indicator: "ecuador-2026--loguin.replit.app"
+indicator_defanged: "ecuador-2026--loguin[.]replit[.]app"
+indicator_kind: domain
+domain: "ecuador-2026--loguin.replit.app"
+type: phishing
+brand: banco-pichincha
+brand_name: "Banco Pichincha"
+sector: bank
+country: EC
+status: reported
+first_seen: "2026-11-16"
+reported_at: "2026-11-16"
+channel: unknown
+lure: "Título de la página: «Banco Pichincha - Validación de Seguridad»"
+data_targeted: null
+infrastructure:
+  ip: ["34.117.33.233"]
+  hosting: "GOOGLE-CLOUD-PLATFORM - Google LLC, US"
+  registrar: null
+  tld: "app"
+  created_at: null
+campaign: null
+actor: null
+sources:
+  - url: "https://urlscan.io/result/01a1e6c0-916b-72d2-912c-92dafd26bdb6/"
+    publisher: "urlscan.io"
+    date: "2026-11-16"
+    kind: community_db
+  - url: "https://www.phishtank.com/phish_detail.php?phish_id=9560609"
+    publisher: "PhishTank"
+    date: "2026-11-16"
+    kind: community_db
+evidence:
+  description: "Resultado público de urlscan.io del 2026-11-16 con título de página «Banco Pichincha - Validación de Seguridad». PhishTank registra la URL https://ecuador-2026--loguin.replit.app (entrada 9560609, enviada el 2026-11-16, verificada por la comunidad el 2026-11-17)."
+verification:
+  verified_by: "PhishTank y urlscan.io"
+  method: "Entrada de PhishTank marcada como verificada por la comunidad (verified: yes) y en línea en el volcado online-valid del 2026-12-07. Metadatos del resultado público de urlscan.io (título, etiquetas, IP); no es un veredicto verificado. No se visitó el sitio."
+notes: "La base de datos no declara la marca (PhishTank objetivo: 'Other'); la marca se atribuye porque el dominio y el título de la página suplantan a Banco Pichincha y no es un dominio oficial. Fecha = primera fecha pública que conocemos (envío a la base). Estado reported."

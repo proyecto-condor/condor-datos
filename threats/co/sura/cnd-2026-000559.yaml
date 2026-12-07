@@ -1,0 +1,35 @@
+id: cnd-2026-000559
+indicator: "soatsura.st"
+indicator_defanged: "soatsura[.]st"
+indicator_kind: domain
+domain: "soatsura.st"
+type: phishing
+brand: sura
+brand_name: "Sura"
+sector: insurance
+country: CO
+status: reported
+first_seen: "2026-12-05"
+reported_at: "2026-12-05"
+channel: unknown
+lure: "Título de la página: «Attention Required! | Cloudflare»"
+data_targeted: null
+infrastructure:
+  ip: ["172.67.155.236"]
+  hosting: "CLOUDFLARENET - Cloudflare, Inc., US"
+  registrar: null
+  tld: "st"
+  created_at: null
+campaign: null
+actor: null
+sources:
+  - url: "https://urlscan.io/result/01a2473f-66e5-729d-9102-1288a16775ce/"
+    publisher: "urlscan.io"
+    date: "2026-12-05"
+    kind: community_db
+evidence:
+  description: "Resultado público de urlscan.io del 2026-12-05 con título de página «Attention Required! | Cloudflare» y etiquetas de quien lo envió: phishing, colombia, takedown."
+verification:
+  verified_by: "urlscan.io"
+  method: "Metadatos del resultado público de urlscan.io (título, etiquetas, IP); no es un veredicto verificado. No se visitó el sitio."
+notes: "la marca se atribuye porque el dominio y el título de la página suplantan a Sura y no es un dominio oficial. Etiquetas de urlscan: phishing, colombia, takedown; el título es una página de bloqueo de Cloudflare. Fecha = primera fecha pública que conocemos (envío a la base). Estado reported."

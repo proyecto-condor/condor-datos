@@ -29,9 +29,13 @@ sources:
   publisher: Blu Radio
   date: '2025-03-13'
   kind: news
+- url: https://www.eluniversal.com.co/colombia/2025/03/14/el-mensaje-falso-de-claro-con-el-que-podrian-vaciar-tu-cuenta-de-nequi/
+  publisher: El Universal (Cartagena)
+  date: '2025-03-14'
+  kind: news
 evidence:
   description: 'Blu Radio reporta el caso de un usuario de Nequi que perdió $340.000 tras abrir un enlace a este dominio: primero pide el celular y luego datos bancarios en una falsa pasarela PSE.'
 verification:
   verified_by: Blu Radio
   method: Nota de prensa basada en la denuncia de un usuario afectado (reporte de usuario); no se visitó el sitio. No hay confirmación de la marca en la fuente.
-notes: Marca inferida del texto del SMS (Claro); la fuente da claro.com.co como dominio oficial.
+notes: Marca inferida del texto del SMS (Claro); la fuente da claro.com.co como dominio oficial. Fusionado con cnd-2026-001039 (misma URL reportada por otra fuente).

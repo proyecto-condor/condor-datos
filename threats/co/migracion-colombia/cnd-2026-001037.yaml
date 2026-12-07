@@ -1,0 +1,35 @@
+id: cnd-2026-001037
+indicator: "colombia-checkmig.com"
+indicator_defanged: "colombia-checkmig[.]com"
+indicator_kind: domain
+domain: "colombia-checkmig.com"
+type: phishing
+brand: migracion-colombia
+brand_name: "Migración Colombia"
+sector: government
+country: CO
+status: reported
+first_seen: "2024-12-26"
+reported_at: "2024-12-26"
+channel: web
+lure: "Copia pagada del formulario gratuito CheckMig: recoge datos y pasaporte y cobra unos USD 49,99"
+data_targeted: [personal_id, bank_transfer]
+infrastructure:
+  ip: null
+  hosting: null
+  registrar: null
+  tld: "com"
+  created_at: null
+campaign: null
+actor: null
+sources:
+  - url: "https://www.eltiempo.com/vida/viajar/pilas-con-este-link-falso-para-hacer-el-checkmig-migracion-colombia-ha-alertado-de-estafas-para-salir-y-entrar-al-pais-3412690"
+    publisher: "El Tiempo"
+    date: "2024-12-26"
+    kind: news
+evidence:
+  description: "El Tiempo (26-dic-2024) nombra www.colombia-checkmig.com como sitio falso que cobra por el CheckMig, citando advertencias de Migración Colombia en X y el testimonio de víctimas potenciales."
+verification:
+  verified_by: "El Tiempo"
+  method: "Lectura de la nota; no se visitó el sitio."
+notes: "Migración Colombia advirtió en X (30-abr-2024 y después) que el CheckMig es gratis en apps.migracioncolombia.gov.co/pre-registro; la nota no dice que la entidad haya nombrado este dominio. El indicador se escribe sin \"www.\"."

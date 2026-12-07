@@ -1,0 +1,34 @@
+id: cnd-2026-001041
+indicator: "bancoalimentos.top"
+indicator_defanged: "bancoalimentos[.]top"
+indicator_kind: domain
+domain: "bancoalimentos.top"
+type: phishing
+brand: banco-de-alimentos-bogota
+brand_name: "Banco de Alimentos de Bogotá"
+sector: other
+country: CO
+status: reported
+first_seen: "2026-09-02"
+reported_at: "2026-09-02"
+channel: web
+lure: "Plataforma que copia casi idéntica la página del Banco de Alimentos de Bogotá e invita a donar a cuentas que no son de la organización"
+data_targeted: [bank_transfer]
+infrastructure:
+  ip: null
+  hosting: null
+  registrar: null
+  tld: "top"
+  created_at: null
+campaign: null
+actor: null
+sources:
+  - url: "https://www.noticiasrcn.com/colombia/estafa-banco-de-alimentos-bogota-alertan-por-pagina-web-falsa-1056906"
+    publisher: "Noticias RCN"
+    date: "2026-09-02"
+    kind: news
+evidence:
+  description: "Noticias RCN (2-sep-2026) denuncia la página falsa bancoalimentos.top que suplanta al Banco de Alimentos de Bogotá; el sitio oficial es www.bancodealimentos.org.co."
+verification:
+  verified_by: "Noticias RCN"
+  method: "Lectura de la nota; no se visitó el sitio."

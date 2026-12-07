@@ -1,0 +1,35 @@
+id: cnd-2026-001001
+indicator: "registrocivil-gob.com"
+indicator_defanged: "registrocivil-gob[.]com"
+indicator_kind: domain
+domain: "registrocivil-gob.com"
+type: malware
+brand: registro-civil-ecuador
+brand_name: "Dirección General de Registro Civil, Identificación y Cedulación (Registro Civil)"
+sector: government
+country: EC
+status: confirmed
+first_seen: "2025-10-21"
+reported_at: "2025-10-21"
+channel: unknown
+lure: "Llamada de falsos funcionarios del Registro Civil que ofrecen ayuda para instalar la 'cédula digital' y llevan a instalar una app maliciosa (APK) llamada GOB.ec"
+data_targeted: [app_install]
+infrastructure:
+  ip: null
+  hosting: null
+  registrar: null
+  tld: "com"
+  created_at: null
+campaign: null
+actor: null
+sources:
+  - url: "https://www.ecucert.gob.ec/wp-content/uploads/2025/10/AL-2025-055-Aviso-de-seguridad-suplantacion-Registro-Civil.pdf"
+    publisher: "EcuCERT (ARCOTEL)"
+    date: "2025-10-21"
+    kind: csirt
+evidence:
+  description: "EcuCERT (alerta AL-2025-055, 21-oct-2025) lista https://registrocivil-gob.com/ como sitio fraudulento de una campaña de vishing que suplanta al Registro Civil para instalar una APK maliciosa."
+verification:
+  verified_by: "EcuCERT (ARCOTEL)"
+  method: "Alerta oficial AL-2025-055 del CSIRT nacional de Ecuador, que lista el dominio como indicador de compromiso; se leyó el PDF, no se visitó el sitio."
+notes: "La alerta escribe el sitio también como registrocivil.gob.com en un pie de imagen; se usa el indicador de la lista (registrocivil-gob.com). El primer contacto es por llamada telefónica (no hay canal equivalente en el esquema)."

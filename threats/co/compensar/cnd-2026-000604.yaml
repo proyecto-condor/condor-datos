@@ -1,0 +1,35 @@
+id: cnd-2026-000604
+indicator: "compensarenlinea.co"
+indicator_defanged: "compensarenlinea[.]co"
+indicator_kind: domain
+domain: "compensarenlinea.co"
+type: phishing
+brand: compensar
+brand_name: "Compensar"
+sector: other
+country: CO
+status: reported
+first_seen: "2023-02-23"
+reported_at: "2023-02-23"
+channel: unknown
+lure: null
+data_targeted: null
+infrastructure:
+  ip: null
+  hosting: null
+  registrar: null
+  tld: "co"
+  created_at: null
+campaign: null
+actor: null
+sources:
+  - url: "https://www.phishtank.com/phish_detail.php?phish_id=8047126"
+    publisher: "PhishTank"
+    date: "2023-02-23"
+    kind: community_db
+evidence:
+  description: "PhishTank registra la URL https://compensarenlinea.co/ (entrada 8047126, enviada el 2023-02-23, verificada por la comunidad el 2023-02-24)."
+verification:
+  verified_by: "PhishTank"
+  method: "Entrada de PhishTank marcada como verificada por la comunidad (verified: yes) y en línea en el volcado online-valid del 2026-12-07. No se visitó el sitio."
+notes: "La base de datos no declara la marca (PhishTank objetivo: 'Other'); la marca se atribuye porque el dominio suplantan a Compensar y no es un dominio oficial. Fecha = primera fecha pública que conocemos (envío a la base). Estado reported."

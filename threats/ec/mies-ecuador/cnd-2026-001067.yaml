@@ -1,0 +1,35 @@
+id: cnd-2026-001067
+indicator: "mundoconsultas.com"
+indicator_defanged: "mundoconsultas[.]com"
+indicator_kind: domain
+domain: "mundoconsultas.com"
+type: phishing
+brand: mies-ecuador
+brand_name: "Ministerio de Inclusión Económica y Social (MIES) y bonos del Estado"
+sector: government
+country: EC
+status: reported
+first_seen: "2026-10-06"
+reported_at: "2026-10-06"
+channel: social_media
+lure: "TikTok promete un crédito de USD 1.300 para emprendedores tras un falso anuncio de USD 100 millones; el sitio pide la cédula para ver si se califica"
+data_targeted: [personal_id]
+infrastructure:
+  ip: null
+  hosting: null
+  registrar: null
+  tld: "com"
+  created_at: null
+campaign: null
+actor: null
+sources:
+  - url: "https://ecuadorchequea.com/creditos-emprendedores-ministerio-trabajo-desarrollo-verificacion-enganoso/"
+    publisher: "Ecuador Chequea"
+    date: "2026-10-06"
+    kind: news
+evidence:
+  description: "Ecuador Chequea (6-oct-2026) señala a mundoconsultas.com como sitio .com con el logo del MIES que no pertenece a ninguna institución pública."
+verification:
+  verified_by: "Ecuador Chequea"
+  method: "Lectura de la nota; no se visitó el sitio."
+notes: "La nota atribuye el logo al MIES (hoy Ministerio de Desarrollo Humano); la fecha es la del chequeo."

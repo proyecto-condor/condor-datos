@@ -1,0 +1,34 @@
+id: cnd-2026-001011
+indicator: "rolexec.com"
+indicator_defanged: "rolexec[.]com"
+indicator_kind: domain
+domain: "rolexec.com"
+type: phishing
+brand: rolex
+brand_name: "Rolex"
+sector: retail
+country: EC
+status: confirmed
+first_seen: "2025-07-11"
+reported_at: "2025-07-11"
+channel: web
+lure: "Tienda falsa que usa la marca Rolex para vender productos tecnológicos y pide datos personales y de tarjeta"
+data_targeted: [personal_id, card]
+infrastructure:
+  ip: null
+  hosting: null
+  registrar: null
+  tld: "com"
+  created_at: null
+campaign: null
+actor: null
+sources:
+  - url: "https://www.ecucert.gob.ec/wp-content/uploads/2025/07/AL-2025-33-Aviso-de-seguridad-suplantacion-Rolex.pdf"
+    publisher: "EcuCERT (ARCOTEL)"
+    date: "2025-07-11"
+    kind: csirt
+evidence:
+  description: "EcuCERT (alerta AL-2025-33, 11-jul-2025) lista https://rolexec.com/ como sitio fraudulento que emplea el logotipo de Rolex."
+verification:
+  verified_by: "EcuCERT (ARCOTEL)"
+  method: "Alerta oficial AL-2025-33 del CSIRT nacional de Ecuador, que lista el dominio como indicador de compromiso; se leyó el PDF, no se visitó el sitio."

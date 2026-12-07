@@ -1,0 +1,35 @@
+id: cnd-2026-001017
+indicator: "imtnrnacionla.z13.web.core.windows.net"
+indicator_defanged: "imtnrnacionla[.]z13[.]web[.]core[.]windows[.]net"
+indicator_kind: domain
+domain: "imtnrnacionla.z13.web.core.windows.net"
+type: phishing
+brand: banco-internacional
+brand_name: "Banco Internacional"
+sector: bank
+country: EC
+status: confirmed
+first_seen: "2025-08-08"
+reported_at: "2025-08-08"
+channel: unknown
+lure: "Sitios web falsos con el logo del Banco Internacional para capturar credenciales, datos personales y bancarios"
+data_targeted: [credentials, personal_id, bank_data]
+infrastructure:
+  ip: null
+  hosting: null
+  registrar: null
+  tld: "net"
+  created_at: null
+campaign: null
+actor: null
+sources:
+  - url: "https://www.ecucert.gob.ec/wp-content/uploads/2025/08/AL-2025-040-Aviso-de-seguridad-suplantacion-Banco-Internacional.pdf"
+    publisher: "EcuCERT (ARCOTEL)"
+    date: "2025-08-08"
+    kind: csirt
+evidence:
+  description: "EcuCERT (alerta AL-2025-040, 8-ago-2025) lista imtnrnacionla.z13.web.core.windows.net entre los enlaces que dirigen a sitios fraudulentos que suplantan al Banco Internacional."
+verification:
+  verified_by: "EcuCERT (ARCOTEL)"
+  method: "Alerta oficial AL-2025-040 del CSIRT nacional de Ecuador, que lista el dominio como indicador de compromiso; se leyó el PDF, no se visitó el sitio."
+notes: "El alerta lista varios enlaces de la campaña (algunos con parámetros de anuncios de Google, no guardados); celinestabeauty.com y yarenhost.com aparecen en la misma lista de indicadores sin descripción propia. Es un subdominio de una plataforma compartida (Azure Static Web Apps): no bloquear la plataforma."

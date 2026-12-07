@@ -1,0 +1,35 @@
+id: cnd-2026-001045
+indicator: "miitli.com"
+indicator_defanged: "miitli[.]com"
+indicator_kind: domain
+domain: "miitli.com"
+type: phishing
+brand: prosperidad-social
+brand_name: "Prosperidad Social (DPS) y programa Renta Ciudadana"
+sector: government
+country: CO
+status: reported
+first_seen: "2020-07-01"
+reported_at: "2021-01-20"
+channel: whatsapp
+lure: "Cadena de WhatsApp invita a inscribirse en 'Ingreso Solidario' en un enlace falso"
+data_targeted: null
+infrastructure:
+  ip: null
+  hosting: null
+  registrar: null
+  tld: "com"
+  created_at: null
+campaign: null
+actor: null
+sources:
+  - url: "https://colombiacheck.com/index.php/chequeos/ojo-sitio-web-que-solicita-inscripcion-para-acceder-ingreso-solidario-es-falso"
+    publisher: "Colombiacheck"
+    date: "2021-01-20"
+    kind: news
+evidence:
+  description: "Colombiacheck (2021) cita, de un chequeo anterior de julio de 2020, la cadena de WhatsApp con el enlace miitli.com/ingresosolidario como falsa inscripción a Ingreso Solidario."
+verification:
+  verified_by: "Colombiacheck"
+  method: "Lectura de la nota; no se visitó el sitio."
+notes: "first_seen es julio de 2020 (mes citado por la nota; se usa el día 1 como aproximación porque el esquema exige fecha completa), mientras reported_at es la fecha de la nota que lo menciona. Registro antiguo."

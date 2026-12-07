@@ -1,0 +1,35 @@
+id: cnd-2026-001060
+indicator: "tramitesenlinea.xyz"
+indicator_defanged: "tramitesenlinea[.]xyz"
+indicator_kind: domain
+domain: "tramitesenlinea.xyz"
+type: phishing
+brand: mies-ecuador
+brand_name: "Ministerio de Inclusión Económica y Social (MIES) y bonos del Estado"
+sector: government
+country: EC
+status: reported
+first_seen: "2026-08-26"
+reported_at: "2026-08-26"
+channel: social_media
+lure: "Red de páginas y grupos que difunden falsos bonos del Estado (MIES, Desarrollo Humano) y llevan a portales que no son del Gobierno"
+data_targeted: null
+infrastructure:
+  ip: null
+  hosting: null
+  registrar: null
+  tld: "xyz"
+  created_at: null
+campaign: "Red de bonos falsos investigada por Ecuador Chequea (La fábrica de bonos falsos)"
+actor: null
+sources:
+  - url: "https://ecuadorchequea.com/la-fabrica-de-bonos-falsos-investigacion/"
+    publisher: "Ecuador Chequea"
+    date: "2026-08-26"
+    kind: news
+evidence:
+  description: "Ecuador Chequea (investigación del 26-ago-2026) nombra tramitesenlinea.xyz como parte de la red de bonos falsos: Grupo \"Bono de Desarrollo Humano 2026 EC\", el mayor activo."
+verification:
+  verified_by: "Ecuador Chequea"
+  method: "Lectura de la nota; no se visitó el sitio."
+notes: "Sin datos WHOIS. La fecha es la de la investigación, no la del primer uso."

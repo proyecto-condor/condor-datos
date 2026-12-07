@@ -1,0 +1,39 @@
+id: cnd-2026-001079
+indicator: "4eom.com"
+indicator_defanged: "4eom[.]com"
+indicator_kind: domain
+domain: "4eom.com"
+type: phishing
+brand: ministerio-del-trabajo-colombia
+brand_name: "Ministerio del Trabajo (Colombia)"
+sector: government
+country: CO
+status: reported
+first_seen: "2024-07-16"
+reported_at: "2024-07-16"
+channel: whatsapp
+lure: "Cadena de WhatsApp promete un 'beneficio' de 800.000 pesos a quien trabajó entre 1990 y 2024 y pide compartirla con 20 personas o 5 grupos"
+data_targeted: [personal_id]
+infrastructure:
+  ip: null
+  hosting: null
+  registrar: null
+  tld: "com"
+  created_at: null
+campaign: null
+actor: null
+sources:
+  - url: "https://www.lasillavacia.com/detector-de-mentiras/falso/detector-es-falsa-la-cadena-sobre-beneficio-de-800-mil-para-empleados/"
+    publisher: "La Silla Vacía (Detector de Mentiras)"
+    date: "2024-07-16"
+    kind: news
+  - url: "https://colombiacheck.com/chequeos/ministerio-de-trabajo-no-esta-ofreciendo-un-beneficio-de-800000-pesos-para-trabajadores"
+    publisher: "Colombiacheck"
+    date: "2024-07-26"
+    kind: news
+evidence:
+  description: "El Detector de Mentiras (16-jul-2024) nombra la página http://4eom.com/grant/co/ (y el acortador tinyurl.com/grant-colombia) como destino de la cadena falsa; el Ministerio del Trabajo la desmintió en X el 15-jul-2024."
+verification:
+  verified_by: "La Silla Vacía (Detector de Mentiras)"
+  method: "Lectura de la nota; no se visitó el sitio."
+notes: "Colombiacheck cubre el mismo caso (26-jul-2024) sin nombrar el dominio. La página pide nombre y género. Registro de 2024: puede haber caído."

@@ -1,0 +1,35 @@
+id: cnd-2026-000602
+indicator: "bancode-loja-activacion-com.vercel.app"
+indicator_defanged: "bancode-loja-activacion-com[.]vercel[.]app"
+indicator_kind: domain
+domain: "bancode-loja-activacion-com.vercel.app"
+type: phishing
+brand: banco-de-loja
+brand_name: "Banco de Loja"
+sector: bank
+country: EC
+status: reported
+first_seen: "2026-05-27"
+reported_at: "2026-05-27"
+channel: unknown
+lure: null
+data_targeted: null
+infrastructure:
+  ip: null
+  hosting: null
+  registrar: null
+  tld: "app"
+  created_at: null
+campaign: null
+actor: null
+sources:
+  - url: "https://www.phishtank.com/phish_detail.php?phish_id=9435953"
+    publisher: "PhishTank"
+    date: "2026-05-27"
+    kind: community_db
+evidence:
+  description: "PhishTank registra la URL https://bancode-loja-activacion-com.vercel.app/ (entrada 9435953, enviada el 2026-05-27, verificada por la comunidad el 2026-05-27)."
+verification:
+  verified_by: "PhishTank"
+  method: "Entrada de PhishTank marcada como verificada por la comunidad (verified: yes) y en línea en el volcado online-valid del 2026-12-07. No se visitó el sitio."
+notes: "La base de datos no declara la marca (PhishTank objetivo: 'Other'); la marca se atribuye porque el dominio suplantan a Banco de Loja y no es un dominio oficial. Fecha = primera fecha pública que conocemos (envío a la base). Estado reported."

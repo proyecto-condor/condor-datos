@@ -1,0 +1,35 @@
+id: cnd-2026-001093
+indicator: "pagatuimpuesto472.com"
+indicator_defanged: "pagatuimpuesto472[.]com"
+indicator_kind: domain
+domain: "pagatuimpuesto472.com"
+type: phishing
+brand: unknown
+brand_name: "4-72 (Servicios Postales Nacionales)"
+sector: other
+country: CO
+status: reported
+first_seen: "2024-01-15"
+reported_at: "2024-01-15"
+channel: sms
+lure: "SMS dice que el paquete está en su 'último tramo' y que debe pagar un impuesto para recibirlo"
+data_targeted: [card]
+infrastructure:
+  ip: null
+  hosting: null
+  registrar: null
+  tld: "com"
+  created_at: null
+campaign: null
+actor: null
+sources:
+  - url: "https://www.pulzo.com/economia/empresa-4-72-respondio-por-estafa-su-nombre-como-es-como-prevenir-mensajes-fraudulentos-PP3379390"
+    publisher: "Pulzo"
+    date: "2024-01-15"
+    kind: news
+evidence:
+  description: "Pulzo (15-ene-2024) da https://pagatuimpuesto472.com como ejemplo del enlace de los SMS falsos que suplantan a 4-72; la empresa dice que no envía SMS que inviten a pagar ni anuncien envíos, y su sitio oficial es www.4-72.com.co."
+verification:
+  verified_by: "Pulzo, que cita la respuesta de la empresa 4-72"
+  method: "Lectura de la nota; no se visitó el sitio."
+notes: "La marca 4-72 no tiene archivo en brands/; se deja unknown con el nombre en brand_name. \"card\" es inferido del cobro de un impuesto (la nota no lista los datos pedidos). Registro de 2024: puede haber caído."

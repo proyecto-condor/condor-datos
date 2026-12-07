@@ -1,0 +1,35 @@
+id: cnd-2026-000526
+indicator: "credito-ecuador-amarillo.lovable.app"
+indicator_defanged: "credito-ecuador-amarillo[.]lovable[.]app"
+indicator_kind: domain
+domain: "credito-ecuador-amarillo.lovable.app"
+type: phishing
+brand: banco-pichincha
+brand_name: "Banco Pichincha"
+sector: bank
+country: EC
+status: reported
+first_seen: "2026-11-17"
+reported_at: "2026-11-17"
+channel: unknown
+lure: "Título de la página: «Portal de Créditos Pichincha Ecuador — Tu crédito, más cerca»"
+data_targeted: null
+infrastructure:
+  ip: ["185.41.148.1"]
+  hosting: "CLOUDFLARENET - Cloudflare, Inc., US"
+  registrar: null
+  tld: "app"
+  created_at: null
+campaign: null
+actor: null
+sources:
+  - url: "https://urlscan.io/result/01a1eb57-3116-723f-bc58-2a27e6dc6d51/"
+    publisher: "urlscan.io"
+    date: "2026-11-17"
+    kind: community_db
+evidence:
+  description: "Resultado público de urlscan.io del 2026-11-17 con título de página «Portal de Créditos Pichincha Ecuador — Tu crédito, más cerca» y etiquetas de quien lo envió: @phish_report."
+verification:
+  verified_by: "urlscan.io"
+  method: "Metadatos del resultado público de urlscan.io (título, etiquetas, IP); no es un veredicto verificado. No se visitó el sitio."
+notes: "la marca se atribuye porque el dominio y el título de la página suplantan a Banco Pichincha y no es un dominio oficial. Fecha = primera fecha pública que conocemos (envío a la base). Estado reported."

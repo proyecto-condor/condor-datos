@@ -1,0 +1,35 @@
+id: cnd-2026-001023
+indicator: "validar2026.webcindario.com"
+indicator_defanged: "validar2026[.]webcindario[.]com"
+indicator_kind: domain
+domain: "validar2026.webcindario.com"
+type: phishing
+brand: microsoft
+brand_name: "Microsoft"
+sector: other
+country: EC
+status: confirmed
+first_seen: "2026-01-30"
+reported_at: "2026-01-30"
+channel: email
+lure: "Correo de 'verificación urgente de cuenta' lleva a un portal de inicio de sesión falso que imita a Microsoft y luego pide una falsa verificación"
+data_targeted: [credentials, otp]
+infrastructure:
+  ip: null
+  hosting: null
+  registrar: null
+  tld: "com"
+  created_at: null
+campaign: null
+actor: null
+sources:
+  - url: "https://www.ecucert.gob.ec/wp-content/uploads/2026/01/AL-2026-004-Aviso-de-seguridad-suplantacion-Microsoft.pdf"
+    publisher: "EcuCERT (ARCOTEL)"
+    date: "2026-01-30"
+    kind: csirt
+evidence:
+  description: "EcuCERT (alerta AL-2026-004, 30-ene-2026) lista https[:]//validar2026.webcindario.com/ como sitio fraudulento que suplanta a Microsoft."
+verification:
+  verified_by: "EcuCERT (ARCOTEL)"
+  method: "Alerta oficial AL-2026-004 del CSIRT nacional de Ecuador, que lista el dominio como indicador de compromiso; se leyó el PDF, no se visitó el sitio."
+notes: "Es un subdominio de la plataforma compartida webcindario.com: no bloquear la plataforma. El alerta lista también un enlace de Azure (hotmailahoras.z20.web.core.windows.net) que no se registra. \"otp\" por la \"falsa verificación\" que describe el alerta."

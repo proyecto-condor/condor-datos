@@ -1,0 +1,35 @@
+id: cnd-2026-000701
+indicator: "produbancocreditos.netlify.app"
+indicator_defanged: "produbancocreditos[.]netlify[.]app"
+indicator_kind: domain
+domain: "produbancocreditos.netlify.app"
+type: phishing
+brand: produbanco
+brand_name: "Produbanco"
+sector: bank
+country: EC
+status: reported
+first_seen: "2026-12-07"
+reported_at: "2026-12-07"
+channel: unknown
+lure: null
+data_targeted: null
+infrastructure:
+  ip: null
+  hosting: null
+  registrar: null
+  tld: "app"
+  created_at: null
+campaign: null
+actor: null
+sources:
+  - url: "https://raw.githubusercontent.com/mitchellkrogza/Phishing.Database/master/phishing-domains-ACTIVE.txt"
+    publisher: "Phishing.Database (mitchellkrogza)"
+    date: "2026-12-07"
+    kind: community_db
+evidence:
+  description: "El dominio figura en phishing-domains-ACTIVE.txt, lista pública y abierta de dominios de phishing activos de Phishing.Database (leída el 2026-12-07)."
+verification:
+  verified_by: "Phishing.Database (lista comunitaria)"
+  method: "Presencia en la lista pública phishing-domains-ACTIVE.txt; no verificado por nosotros y no se visitó el sitio."
+notes: "La lista no declara la marca; se atribuye porque el nombre del host contiene 'produbanco' y suplanta a Produbanco; no es un dominio oficial. La lista no trae fecha: first_seen y reported_at son la fecha de lectura de la lista (2026-12-07), no la fecha real del primer reporte. No se comprobó si sigue activo."

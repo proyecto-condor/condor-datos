@@ -1,0 +1,35 @@
+id: cnd-2026-000530
+indicator: "www.sorteodavivienda.com"
+indicator_defanged: "www[.]sorteodavivienda[.]com"
+indicator_kind: domain
+domain: "www.sorteodavivienda.com"
+type: phishing
+brand: davivienda
+brand_name: "Davivienda"
+sector: bank
+country: CO
+status: reported
+first_seen: "2026-11-23"
+reported_at: "2026-11-23"
+channel: unknown
+lure: "Título de la página: «Davivienda - Autenticación del cliente»"
+data_targeted: null
+infrastructure:
+  ip: ["216.198.79.1"]
+  hosting: "AMAZON-02 - Amazon.com, Inc., US"
+  registrar: null
+  tld: "com"
+  created_at: null
+campaign: null
+actor: null
+sources:
+  - url: "https://urlscan.io/result/01a20973-8b50-74c4-afd0-cd7d3cee4904/"
+    publisher: "urlscan.io"
+    date: "2026-11-23"
+    kind: community_db
+evidence:
+  description: "Resultado público de urlscan.io del 2026-11-23 con título de página «Davivienda - Autenticación del cliente»."
+verification:
+  verified_by: "urlscan.io"
+  method: "Metadatos del resultado público de urlscan.io (título, etiquetas, IP); no es un veredicto verificado. No se visitó el sitio."
+notes: "la marca se atribuye porque el dominio y el título de la página suplantan a Davivienda y no es un dominio oficial. Davivienda opera también fuera de Colombia; la fuente no indica el país de las víctimas, se asigna CO por ser un banco colombiano. Fecha = primera fecha pública que conocemos (envío a la base). Estado reported."

@@ -1,0 +1,35 @@
+id: cnd-2026-001083
+indicator: "isollasoew.com"
+indicator_defanged: "isollasoew[.]com"
+indicator_kind: domain
+domain: "isollasoew.com"
+type: phishing
+brand: ministerio-comercio-colombia
+brand_name: "Ministerio de Comercio, Industria y Turismo (Colombia)"
+sector: government
+country: CO
+status: reported
+first_seen: "2024-05-10"
+reported_at: "2024-05-10"
+channel: social_media
+lure: "Video promete comprar una casa en seis meses con un pago inicial de 950.000 pesos y 4 millones semanales; el enlace lleva a una página que imita al Ministerio de Comercio"
+data_targeted: null
+infrastructure:
+  ip: null
+  hosting: null
+  registrar: null
+  tld: "com"
+  created_at: null
+campaign: null
+actor: null
+sources:
+  - url: "https://colombiacheck.com/chequeos/video-de-supuesto-proyecto-de-inversion-usa-voces-manipuladas-de-elon-musk-y-luis-carlos"
+    publisher: "Colombiacheck"
+    date: "2024-05-10"
+    kind: news
+evidence:
+  description: "Colombiacheck (10-may-2024) señala a isollasoew.com como la página que imita al Ministerio de Comercio, Industria y Turismo (dominio real: mincit.gov.co) y a la que llevan los enlaces del video con voces manipuladas."
+verification:
+  verified_by: "Colombiacheck"
+  method: "Lectura de la nota; no se visitó el sitio."
+notes: "Los enlaces del video se presentaban como de El Tiempo y de \"Empezar Ahora\". El video es del 1-may-2024; se usa la fecha del chequeo."

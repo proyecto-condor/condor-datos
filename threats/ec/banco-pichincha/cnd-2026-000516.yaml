@@ -1,0 +1,35 @@
+id: cnd-2026-000516
+indicator: "socorroandrolio-byte.github.io"
+indicator_defanged: "socorroandrolio-byte[.]github[.]io"
+indicator_kind: domain
+domain: "socorroandrolio-byte.github.io"
+type: phishing
+brand: banco-pichincha
+brand_name: "Banco Pichincha"
+sector: bank
+country: EC
+status: reported
+first_seen: "2026-11-25"
+reported_at: "2026-11-25"
+channel: unknown
+lure: "Título de la página: «Banco Pichincha - Validación de Seguridad»"
+data_targeted: null
+infrastructure:
+  ip: ["185.199.111.153"]
+  hosting: "FASTLY - Fastly, Inc., US"
+  registrar: null
+  tld: "io"
+  created_at: null
+campaign: null
+actor: null
+sources:
+  - url: "https://urlscan.io/result/01a214a0-b86d-7146-b799-05419d346e4b/"
+    publisher: "urlscan.io"
+    date: "2026-11-25"
+    kind: community_db
+evidence:
+  description: "Resultado público de urlscan.io del 2026-11-25 con título de página «Banco Pichincha - Validación de Seguridad»."
+verification:
+  verified_by: "urlscan.io"
+  method: "Metadatos del resultado público de urlscan.io (título, etiquetas, IP); no es un veredicto verificado. No se visitó el sitio."
+notes: "la marca se atribuye porque el dominio y el título de la página suplantan a Banco Pichincha y no es un dominio oficial. Fecha = primera fecha pública que conocemos (envío a la base). Estado reported."

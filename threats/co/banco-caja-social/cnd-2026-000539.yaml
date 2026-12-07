@@ -1,0 +1,35 @@
+id: cnd-2026-000539
+indicator: "solicitudbancocajasocial.online"
+indicator_defanged: "solicitudbancocajasocial[.]online"
+indicator_kind: domain
+domain: "solicitudbancocajasocial.online"
+type: phishing
+brand: banco-caja-social
+brand_name: "Banco Caja Social"
+sector: bank
+country: CO
+status: reported
+first_seen: "2026-12-01"
+reported_at: "2026-12-01"
+channel: unknown
+lure: "Título de la página: «Crédito en línea hasta $52.500.000 | Banco Caja Social»"
+data_targeted: null
+infrastructure:
+  ip: ["2606:4700:3030::ac43:b0be"]
+  hosting: "CLOUDFLARENET - Cloudflare, Inc., US"
+  registrar: null
+  tld: "online"
+  created_at: null
+campaign: null
+actor: null
+sources:
+  - url: "https://urlscan.io/result/01a232a6-73f2-72cc-86da-63695f2b569c/"
+    publisher: "urlscan.io"
+    date: "2026-12-01"
+    kind: community_db
+evidence:
+  description: "Resultado público de urlscan.io del 2026-12-01 con título de página «Crédito en línea hasta $52.500.000 | Banco Caja Social» y etiquetas de quien lo envió: @ecarlesi, gv."
+verification:
+  verified_by: "urlscan.io"
+  method: "Metadatos del resultado público de urlscan.io (título, etiquetas, IP); no es un veredicto verificado. No se visitó el sitio."
+notes: "la marca se atribuye porque el dominio y el título de la página suplantan a Banco Caja Social y no es un dominio oficial. Fecha = primera fecha pública que conocemos (envío a la base). Estado reported."

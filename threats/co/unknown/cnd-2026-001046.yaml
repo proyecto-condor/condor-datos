@@ -1,0 +1,35 @@
+id: cnd-2026-001046
+indicator: "programa-solidario.giveawy.club"
+indicator_defanged: "programa-solidario[.]giveawy[.]club"
+indicator_kind: domain
+domain: "programa-solidario.giveawy.club"
+type: phishing
+brand: unknown
+brand_name: "Programa Colombia Solidaria (programa inexistente)"
+sector: null
+country: CO
+status: reported
+first_seen: "2021-08-30"
+reported_at: "2021-08-30"
+channel: whatsapp
+lure: "Cadena de WhatsApp promete 'seis pagos extraordinarios de $2.000.000' de un programa inexistente 'Colombia Solidaria' y pide compartirla"
+data_targeted: null
+infrastructure:
+  ip: null
+  hosting: null
+  registrar: null
+  tld: "club"
+  created_at: null
+campaign: null
+actor: null
+sources:
+  - url: "https://colombiacheck.com/chequeos/cadena-de-programa-colombia-solidaria-que-promete-seis-pagos-de-2-millones-es-falsa"
+    publisher: "Colombiacheck"
+    date: "2021-08-30"
+    kind: news
+evidence:
+  description: "Colombiacheck (30-ago-2021) califica como falsa la cadena y nombra programa-solidario.giveawy.club como el enlace del mensaje; indica que el sitio no tiene logos oficiales y que el enlace contiene malware."
+verification:
+  verified_by: "Colombiacheck"
+  method: "Lectura de la nota; no se visitó el sitio."
+notes: "El programa nombrado no existe; recuerda a Ingreso Solidario. Por eso la marca es unknown. Registro antiguo: puede haber caído."

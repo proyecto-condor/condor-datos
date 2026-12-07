@@ -1,0 +1,35 @@
+id: cnd-2026-000546
+indicator: "produbancodigitalv3.pages.dev"
+indicator_defanged: "produbancodigitalv3[.]pages[.]dev"
+indicator_kind: domain
+domain: "produbancodigitalv3.pages.dev"
+type: phishing
+brand: produbanco
+brand_name: "Produbanco"
+sector: bank
+country: EC
+status: reported
+first_seen: "2026-11-09"
+reported_at: "2026-11-09"
+channel: unknown
+lure: "Título de la página: «Produbanco — Banca en Línea»"
+data_targeted: null
+infrastructure:
+  ip: ["188.114.96.3"]
+  hosting: "CLOUDFLARENET - Cloudflare, Inc., US"
+  registrar: null
+  tld: "dev"
+  created_at: null
+campaign: null
+actor: null
+sources:
+  - url: "https://urlscan.io/result/01a1c23e-b0c4-756b-9195-5b0b5e4b7d18/"
+    publisher: "urlscan.io"
+    date: "2026-11-09"
+    kind: community_db
+evidence:
+  description: "Resultado público de urlscan.io del 2026-11-09 con título de página «Produbanco — Banca en Línea»."
+verification:
+  verified_by: "urlscan.io"
+  method: "Metadatos del resultado público de urlscan.io (título, etiquetas, IP); no es un veredicto verificado. No se visitó el sitio."
+notes: "la marca se atribuye porque el dominio y el título de la página suplantan a Produbanco y no es un dominio oficial. Fecha = primera fecha pública que conocemos (envío a la base). Estado reported."

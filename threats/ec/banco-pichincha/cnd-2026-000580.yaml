@@ -1,0 +1,35 @@
+id: cnd-2026-000580
+indicator: "credit-seguro-pichincha.lovable.app"
+indicator_defanged: "credit-seguro-pichincha[.]lovable[.]app"
+indicator_kind: domain
+domain: "credit-seguro-pichincha.lovable.app"
+type: phishing
+brand: banco-pichincha
+brand_name: "Banco Pichincha"
+sector: bank
+country: EC
+status: reported
+first_seen: "2026-03-07"
+reported_at: "2026-03-07"
+channel: unknown
+lure: null
+data_targeted: null
+infrastructure:
+  ip: null
+  hosting: null
+  registrar: null
+  tld: "app"
+  created_at: null
+campaign: null
+actor: null
+sources:
+  - url: "https://www.phishtank.com/phish_detail.php?phish_id=9361501"
+    publisher: "PhishTank"
+    date: "2026-03-07"
+    kind: community_db
+evidence:
+  description: "PhishTank registra la URL https://credit-seguro-pichincha.lovable.app/ (entrada 9361501, enviada el 2026-03-07, verificada por la comunidad el 2026-03-07)."
+verification:
+  verified_by: "PhishTank"
+  method: "Entrada de PhishTank marcada como verificada por la comunidad (verified: yes) y en línea en el volcado online-valid del 2026-12-07. No se visitó el sitio."
+notes: "La base de datos no declara la marca (PhishTank objetivo: 'Other'); la marca se atribuye porque el dominio suplantan a Banco Pichincha y no es un dominio oficial. Fecha = primera fecha pública que conocemos (envío a la base). Estado reported."

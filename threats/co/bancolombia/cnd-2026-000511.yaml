@@ -1,0 +1,35 @@
+id: cnd-2026-000511
+indicator: "nuevaimg-persoal.vercel.app"
+indicator_defanged: "nuevaimg-persoal[.]vercel[.]app"
+indicator_kind: domain
+domain: "nuevaimg-persoal.vercel.app"
+type: phishing
+brand: bancolombia
+brand_name: "Bancolombia"
+sector: bank
+country: CO
+status: reported
+first_seen: "2026-11-27"
+reported_at: "2026-11-27"
+channel: unknown
+lure: "Título de la página: «Sucursal Virtual Personas | Bancolombia»"
+data_targeted: null
+infrastructure:
+  ip: ["216.198.79.131"]
+  hosting: "AMAZON-02 - Amazon.com, Inc., US"
+  registrar: null
+  tld: "app"
+  created_at: null
+campaign: null
+actor: null
+sources:
+  - url: "https://urlscan.io/result/01a21ca5-a116-70ed-afb1-b0dcdc28d95f/"
+    publisher: "urlscan.io"
+    date: "2026-11-27"
+    kind: community_db
+evidence:
+  description: "Resultado público de urlscan.io del 2026-11-27 con título de página «Sucursal Virtual Personas | Bancolombia»."
+verification:
+  verified_by: "urlscan.io"
+  method: "Metadatos del resultado público de urlscan.io (título, etiquetas, IP); no es un veredicto verificado. No se visitó el sitio."
+notes: "la marca se atribuye porque el dominio y el título de la página suplantan a Bancolombia y no es un dominio oficial. Fecha = primera fecha pública que conocemos (envío a la base). Estado reported."

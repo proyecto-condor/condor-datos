@@ -1,0 +1,35 @@
+id: cnd-2026-000564
+indicator: "cancelartupago.appbancolombia.co.hstn.me"
+indicator_defanged: "cancelartupago[.]appbancolombia[.]co[.]hstn[.]me"
+indicator_kind: domain
+domain: "cancelartupago.appbancolombia.co.hstn.me"
+type: phishing
+brand: bancolombia
+brand_name: "Bancolombia"
+sector: bank
+country: CO
+status: reported
+first_seen: "2024-03-11"
+reported_at: "2024-03-11"
+channel: unknown
+lure: null
+data_targeted: null
+infrastructure:
+  ip: null
+  hosting: null
+  registrar: null
+  tld: "me"
+  created_at: null
+campaign: null
+actor: null
+sources:
+  - url: "https://www.phishtank.com/phish_detail.php?phish_id=8488838"
+    publisher: "PhishTank"
+    date: "2024-03-11"
+    kind: community_db
+evidence:
+  description: "PhishTank registra la URL http://cancelartupago.appbancolombia.co.hstn.me/?i=2 (entrada 8488838, enviada el 2024-03-11, verificada por la comunidad el 2024-03-11)."
+verification:
+  verified_by: "PhishTank"
+  method: "Entrada de PhishTank marcada como verificada por la comunidad (verified: yes) y en línea en el volcado online-valid del 2026-12-07. No se visitó el sitio."
+notes: "La base de datos no declara la marca (PhishTank objetivo: 'Other'); la marca se atribuye porque el dominio suplantan a Bancolombia y no es un dominio oficial. Fecha = primera fecha pública que conocemos (envío a la base). Estado reported."

@@ -1,0 +1,35 @@
+id: cnd-2026-001066
+indicator: "bancoguayaquil.fosbiz.com"
+indicator_defanged: "bancoguayaquil[.]fosbiz[.]com"
+indicator_kind: domain
+domain: "bancoguayaquil.fosbiz.com"
+type: phishing
+brand: banco-guayaquil
+brand_name: "Banco Guayaquil"
+sector: bank
+country: EC
+status: reported
+first_seen: "2025-11-14"
+reported_at: "2025-11-14"
+channel: whatsapp
+lure: "Mensaje de WhatsApp dice que el usuario tiene 28.350 puntos por vencer, canjeables por un iPhone 17 Pro Max o un iPad, con un enlace externo"
+data_targeted: null
+infrastructure:
+  ip: null
+  hosting: null
+  registrar: null
+  tld: "com"
+  created_at: null
+campaign: null
+actor: null
+sources:
+  - url: "https://ecuadorchequea.com/falso-banco-guayaquil-no-envia-mensajes-para-canjear-puntos-por-iphone/"
+    publisher: "Ecuador Chequea"
+    date: "2025-11-14"
+    kind: news
+evidence:
+  description: "Ecuador Chequea (14-nov-2025) verifica como falso el mensaje y nombra https://bancoguayaquil.fosbiz.com/ec como enlace; el dominio real es fosbiz.com con el prefijo \"bancoguayaquil\" para parecer oficial."
+verification:
+  verified_by: "Ecuador Chequea"
+  method: "Lectura de la nota; no se visitó el sitio."
+notes: "Se registra el subdominio exacto; la nota no dice si el resto de fosbiz.com es malicioso."

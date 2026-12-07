@@ -1,0 +1,35 @@
+id: cnd-2026-000561
+indicator: "pago-emcali.com.co"
+indicator_defanged: "pago-emcali[.]com[.]co"
+indicator_kind: domain
+domain: "pago-emcali.com.co"
+type: phishing
+brand: emcali
+brand_name: "Emcali"
+sector: utility
+country: CO
+status: reported
+first_seen: "2026-11-22"
+reported_at: "2026-11-22"
+channel: unknown
+lure: null
+data_targeted: null
+infrastructure:
+  ip: null
+  hosting: null
+  registrar: null
+  tld: "co"
+  created_at: null
+campaign: null
+actor: null
+sources:
+  - url: "https://www.phishtank.com/phish_detail.php?phish_id=9563415"
+    publisher: "PhishTank"
+    date: "2026-11-22"
+    kind: community_db
+evidence:
+  description: "PhishTank registra la URL https://pago-emcali.com.co/ (entrada 9563415, enviada el 2026-11-22, verificada por la comunidad el 2026-11-24)."
+verification:
+  verified_by: "PhishTank"
+  method: "Entrada de PhishTank marcada como verificada por la comunidad (verified: yes) y en línea en el volcado online-valid del 2026-12-07. No se visitó el sitio."
+notes: "La base de datos no declara la marca (PhishTank objetivo: 'Other'); la marca se atribuye porque el dominio suplantan a Emcali y no es un dominio oficial. Fecha = primera fecha pública que conocemos (envío a la base). Estado reported."

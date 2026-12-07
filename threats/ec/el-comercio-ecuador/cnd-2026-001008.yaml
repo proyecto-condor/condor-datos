@@ -1,0 +1,35 @@
+id: cnd-2026-001008
+indicator: "wallgeauih.com"
+indicator_defanged: "wallgeauih[.]com"
+indicator_kind: domain
+domain: "wallgeauih.com"
+type: phishing
+brand: el-comercio-ecuador
+brand_name: "El Comercio (Ecuador)"
+sector: other
+country: EC
+status: confirmed
+first_seen: "2025-09-08"
+reported_at: "2025-09-08"
+channel: social_media
+lure: "Sitio web falso que usa el logo de El Comercio, llegado desde anuncios pagados de Facebook (Reels), para capturar datos"
+data_targeted: [credentials, personal_id, bank_data]
+infrastructure:
+  ip: null
+  hosting: null
+  registrar: null
+  tld: "com"
+  created_at: null
+campaign: null
+actor: null
+sources:
+  - url: "https://www.ecucert.gob.ec/wp-content/uploads/2025/09/AL-2025-050-Aviso-de-seguridad-suplantacion-El-Comercio.pdf"
+    publisher: "EcuCERT (ARCOTEL)"
+    date: "2025-09-08"
+    kind: csirt
+evidence:
+  description: "EcuCERT (alerta AL-2025-050, 8-sep-2025) lista https://wallgeauih.com/ (con parámetros de un anuncio pagado de Facebook) como sitio fraudulento que emplea el logotipo de El Comercio."
+verification:
+  verified_by: "EcuCERT (ARCOTEL)"
+  method: "Alerta oficial AL-2025-050 del CSIRT nacional de Ecuador, que lista el dominio como indicador de compromiso; se leyó el PDF, no se visitó el sitio."
+notes: "Los parámetros del enlace (campaign_name \"Ec purchase 8\", placement Facebook_Mobile_Reels) indican publicidad pagada en Facebook; no se guardan identificadores. El alerta lista también dos IP y un SHA-256 vinculado."

@@ -1,0 +1,35 @@
+id: cnd-2026-001021
+indicator: "enlineaecuador.store"
+indicator_defanged: "enlineaecuador[.]store"
+indicator_kind: domain
+domain: "enlineaecuador.store"
+type: phishing
+brand: banecuador
+brand_name: "BanEcuador"
+sector: bank
+country: EC
+status: confirmed
+first_seen: "2022-02-21"
+reported_at: "2022-02-21"
+channel: web
+lure: "Sitio malicioso hallado en búsquedas que suplanta la banca digital de BanEcuador (pharming) para capturar usuario y contraseña"
+data_targeted: [credentials]
+infrastructure:
+  ip: null
+  hosting: null
+  registrar: null
+  tld: "store"
+  created_at: null
+campaign: null
+actor: null
+sources:
+  - url: "https://www.ecucert.gob.ec/wp-content/uploads/2022/04/EC-2022-42-Aviso-de-seguridad-Campana-de-pharming-Banecuador-1.pdf"
+    publisher: "EcuCERT (ARCOTEL)"
+    date: "2022-02-21"
+    kind: csirt
+evidence:
+  description: "EcuCERT (alerta EC-2022-42, 21-feb-2022) lista hxxps://enlineaecuador[.]store/5/IndexBanEcuador[.]html como indicador de una campaña de pharming contra BanEcuador."
+verification:
+  verified_by: "EcuCERT (ARCOTEL)"
+  method: "Alerta oficial EC-2022-42 del CSIRT nacional de Ecuador, que lista el dominio como indicador de compromiso; se leyó el PDF, no se visitó el sitio."
+notes: "Alerta de 2022: el sitio puede haber caído desde entonces."

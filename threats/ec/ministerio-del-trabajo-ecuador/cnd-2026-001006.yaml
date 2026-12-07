@@ -1,0 +1,35 @@
+id: cnd-2026-001006
+indicator: "trabajo.m1es-ec.com"
+indicator_defanged: "trabajo[.]m1es-ec[.]com"
+indicator_kind: domain
+domain: "trabajo.m1es-ec.com"
+type: phishing
+brand: ministerio-del-trabajo-ecuador
+brand_name: "Ministerio del Trabajo (Ecuador)"
+sector: government
+country: EC
+status: confirmed
+first_seen: "2026-02-18"
+reported_at: "2026-02-18"
+channel: social_media
+lure: "Sitio web fraudulento que suplanta al (extinto) Ministerio del Trabajo y ofrece supuestas vacantes laborales"
+data_targeted: null
+infrastructure:
+  ip: ["103.16.117.244"]
+  hosting: null
+  registrar: null
+  tld: "com"
+  created_at: null
+campaign: null
+actor: null
+sources:
+  - url: "https://www.ecucert.gob.ec/wp-content/uploads/2026/02/AL-2026-008-Aviso-de-seguridad-suplantacion-Ministerio-del-trabajo.pdf"
+    publisher: "EcuCERT (ARCOTEL)"
+    date: "2026-02-18"
+    kind: csirt
+evidence:
+  description: "EcuCERT (alerta AL-2026-008) lista https://trabajo.m1es-ec.com/ como sitio fraudulento que suplanta al Ministerio del Trabajo con falsas vacantes; el enlace se difunde por redes sociales, WhatsApp, Telegram, correo y publicidad patrocinada."
+verification:
+  verified_by: "EcuCERT (ARCOTEL)"
+  method: "Alerta oficial AL-2026-008 del CSIRT nacional de Ecuador, que lista el dominio como indicador de compromiso; se leyó el PDF, no se visitó el sitio."
+notes: "El texto del PDF fecha la alerta en 18-feb-2025 y su numeración es AL-2025-008, pero el listado de EcuCERT y la carpeta de carga son de febrero de 2026; se usa 2026. La actualización V1 (27-02-2026) añade trabajo.bonos2026.com. IP de VirusTotal según el alerta."

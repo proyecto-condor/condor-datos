@@ -1,0 +1,35 @@
+id: cnd-2026-001049
+indicator: "angelabmaroberts.shop"
+indicator_defanged: "angelabmaroberts[.]shop"
+indicator_kind: domain
+domain: "angelabmaroberts.shop"
+type: phishing
+brand: canal-caracol
+brand_name: "Noticias Caracol"
+sector: other
+country: CO
+status: reported
+first_seen: "2023-01-25"
+reported_at: "2023-01-25"
+channel: social_media
+lure: "Falsa nota de Noticias Caracol sobre un estudiante que descubrió un método natural para recuperar la vista; vende un producto con 50 % de descuento y pide nombre y teléfono"
+data_targeted: [personal_id]
+infrastructure:
+  ip: null
+  hosting: null
+  registrar: null
+  tld: "shop"
+  created_at: null
+campaign: null
+actor: null
+sources:
+  - url: "https://colombiacheck.com/chequeos/usan-imagen-de-canal-caracol-con-falsa-entrevista-supuesto-estudiante-premiado-para-una"
+    publisher: "Colombiacheck"
+    date: "2023-01-25"
+    kind: news
+evidence:
+  description: "Colombiacheck (25-ene-2023) identifica angelabmaroberts.shop/yqndd3X2 como la página que imita a Noticias Caracol en esta estafa."
+verification:
+  verified_by: "Colombiacheck"
+  method: "Lectura de la nota; no se visitó el sitio."
+notes: "La publicación falsa circuló el 5 de enero (año no indicado, 2023 por contexto); se usa la fecha del chequeo. Registro antiguo."

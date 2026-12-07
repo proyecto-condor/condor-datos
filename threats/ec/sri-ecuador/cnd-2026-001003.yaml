@@ -1,0 +1,37 @@
+id: cnd-2026-001003
+indicator: "srihome-ec.com"
+indicator_defanged: "srihome-ec[.]com"
+indicator_kind: domain
+domain: "srihome-ec.com"
+type: phishing
+brand: sri-ecuador
+brand_name: "Servicio de Rentas Internas (SRI)"
+sector: government
+country: EC
+status: confirmed
+first_seen: "2026-02-07"
+reported_at: "2026-02-07"
+channel: web
+lure: "Sitio web fraudulento que suplanta al portal del SRI para capturar el RUC y la clave de acceso"
+data_targeted: [credentials]
+infrastructure:
+  ip: ["104.21.95.144"]
+  hosting: null
+  registrar: null
+  tld: "com"
+  created_at: null
+campaign: null
+actor: null
+sources:
+  - url: "https://www.ecucert.gob.ec/wp-content/uploads/2026/02/Al-2026-006-Suplantacion-de-Identidad-SRI.pdf"
+    publisher: "EcuCERT (ARCOTEL)"
+    date: "2026-02-07"
+    kind: csirt
+evidence:
+  description: "EcuCERT (alerta AL-2026-006, 7-feb-2026) detecta https://srihome-ec[.]com como dominio fraudulento que suplanta a https://www.sri.gob.ec."
+  sha256:
+    - "006d145e2cd492d72278e48ec77cc29edadd6f0280f9fdadebad029a7cddb27c"
+verification:
+  verified_by: "EcuCERT (ARCOTEL)"
+  method: "Alerta oficial AL-2026-006 del CSIRT nacional de Ecuador, que lista el dominio como indicador de compromiso; se leyó el PDF, no se visitó el sitio."
+notes: "El alerta lista una IP (104.21.95.144) y un hash SHA-256 en la tabla de indicadores; el hash aparece cortado en dos líneas en el PDF y se unió."

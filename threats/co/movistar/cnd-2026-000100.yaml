@@ -33,4 +33,4 @@ evidence:
 verification:
   verified_by: La Silla Vacía (Detector de Mentiras)
   method: Verificador periodístico a partir de mensajes recibidos por usuarios; el artículo dice que VirusTotal lo marcó como phishing y que Movistar Colombia advirtió el 11 de agosto de 2025 en su cuenta de X que no se abran esos enlaces. No se visitó el sitio.
-notes: La fuente solo nombra este dominio, sin la ruta completa. Fuente de tipo reporte de usuarios recogido por un verificador; kind=news por no existir un valor "community" en el esquema.
+notes: La fuente solo nombra este dominio, sin la ruta completa. Fuente de tipo reporte de usuarios recogido por un verificador; kind=news por no existir un valor "community" en el esquema. Fusionado con cnd-2026-001036 (misma URL reportada por otra fuente).
