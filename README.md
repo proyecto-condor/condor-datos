@@ -69,7 +69,7 @@ Estos son los sitios que se deben bloquear. Aquí van desactivados (`hxxps`, `[.
 | `descuentossplus[.]store` | Fybeca | EC | phishing | reported | Kit La Roche-Posay por USD 10,50 a cambio de una falsa encuesta | 2026-02-27 | [Ecuador Chequea](https://ecuadorchequea.com/fybeca-estafa-facebook-kit-la-roche-posay-ia/) |
 | `bonosecuador[.]com` | Ministerio de Inclusión Económica y Social (MIES) y bonos del Estado | EC | phishing | reported | Bono del Estado anunciado en un video falso del presidente | 2025-12-10 | [Ecuador Chequea](https://ecuadorchequea.com/la-fabrica-de-bonos-falsos-investigacion/) |
 
-👉 **Los casos completos, uno por renglón: [`threats/INDEX.md`](threats/INDEX.md).** La lista para bloquear: [`exports/domains.txt`](exports/domains.txt).
+👉 **Los casos completos, uno por renglón: [`threats/INDEX.md`](threats/INDEX.md).** La lista para bloquear: [`exports/domains.txt`](exports/domains.txt). Todo en Excel: adjunto en cada [release](https://github.com/proyecto-condor/condor-datos/releases) (`condor-datos-<versión>.xlsx`).
 
 <a id="como-usarla"></a>
 

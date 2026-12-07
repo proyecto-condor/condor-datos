@@ -1,0 +1,46 @@
+name: Excel de casos en cada tag
+
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Tag existente al que adjuntar el Excel
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  xlsx:
+    runs-on: ubuntu-latest
+    env:
+      TAG: ${{ inputs.tag || github.ref_name }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.tag || github.ref }}
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Instalar dependencias
+        run: pip install pyyaml openpyxl
+
+      - name: Construir el Excel
+        run: python scripts/build_xlsx.py "condor-datos-$TAG.xlsx" "$TAG"
+
+      # The release may be created right after the tag by the release tooling; wait for it before creating one.
+      - name: Asegurar la release del tag
+        run: |
+          for i in $(seq 1 12); do
+            gh release view "$TAG" >/dev/null 2>&1 && exit 0
+            sleep 10
+          done
+          gh release create "$TAG" --title "$TAG" --generate-notes
+
+      - name: Adjuntar el Excel
+        run: gh release upload "$TAG" "condor-datos-$TAG.xlsx" --clobber

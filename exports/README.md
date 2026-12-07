@@ -17,6 +17,10 @@ Los archivos que consumen proveedores de internet, bancos e investigadores.
 - Un registro en `false_positive` sale de `domains.txt` en el mismo exporte en que se resuelve la apelación y se conserva en `threats.json` ([ADR 0005](../docs/adr/0005-apelaciones-y-falsos-positivos.md)).
 - `status: reported` significa "una fuente pública lo señala", no "verificado por nosotros". Quien bloquea a sus usuarios decide qué estados acepta ([ADR 0006](../docs/adr/0006-fuentes-estados-y-fechas.md)).
 
+## Excel por versión
+
+Cada tag `v*` de este repositorio publica una release con **`condor-datos-<tag>.xlsx`** adjunto: todos los casos, las marcas y un resumen ([`scripts/build_xlsx.py`](../scripts/build_xlsx.py)). Descárgalo en [Releases](https://github.com/proyecto-condor/condor-datos/releases).
+
 ## Planeado
 
 - `threats.csv`: columnas `id, domain, indicator, indicator_defanged, indicator_kind, type, brand, country, status, first_seen, source_urls, verified_by`; `source_urls` separadas por espacio.
