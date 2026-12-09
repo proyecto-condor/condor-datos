@@ -2,6 +2,9 @@ slug: bbva
 name: "BBVA"
 sector: bank
 countries: [CO]
-official_domains: []
+official_domains:
+  - bbva.com.co
+official_domains_sources:
+  - "https://www.bbva.com.co/"
 security_contact: null
 notes: "El informe de Recorded Future menciona páginas de phishing contra clientes de BBVA, Bancolombia y Davivienda en una campaña dirigida a Colombia."

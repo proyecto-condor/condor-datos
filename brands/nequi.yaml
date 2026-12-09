@@ -2,6 +2,9 @@ slug: nequi
 name: "Nequi"
 sector: wallet
 countries: [CO]
-official_domains: []
+official_domains:
+  - nequi.com.co
+official_domains_sources:
+  - "https://www.nequi.com.co/"
 security_contact: null
-notes: "Dominios oficiales sin verificar: se agregan con una fuente pública del propio ente."
+notes: "Dominios oficiales tomados de la fuente pública indicada."

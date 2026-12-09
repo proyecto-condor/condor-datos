@@ -2,6 +2,9 @@ slug: las-ceibas
 name: "Las Ceibas"
 sector: utility
 countries: [CO]
-official_domains: []
+official_domains:
+  - lasceibas.gov.co
+official_domains_sources:
+  - "https://lasceibas.gov.co/"
 security_contact: null
 notes: "La fuente solo dice 'Las Ceibas'; se necesita confirmar la empresa exacta."

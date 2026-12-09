@@ -2,6 +2,11 @@ slug: epm
 name: "EPM"
 sector: utility
 countries: [CO]
-official_domains: []
+official_domains:
+  - epm.com.co
+  - grupo-epm.com
+official_domains_sources:
+  - "https://www.epm.com.co/"
+  - "https://www.grupo-epm.com/"
 security_contact: null
-notes: "Dominios oficiales sin verificar: se agregan con una fuente pública del propio ente."
+notes: "Dominios oficiales tomados de la fuente pública indicada."

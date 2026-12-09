@@ -2,6 +2,9 @@ slug: colsanitas
 name: "Colsanitas"
 sector: health
 countries: [CO]
-official_domains: []
+official_domains:
+  - colsanitas.com
+official_domains_sources:
+  - "https://www.colsanitas.com/home"
 security_contact: null
-notes: "Dominios oficiales sin verificar: se agregan con una fuente pública del propio ente."
+notes: "Dominios oficiales tomados de la fuente pública indicada."

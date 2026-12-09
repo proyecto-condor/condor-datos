@@ -2,6 +2,9 @@ slug: compensar
 name: "Compensar"
 sector: other
 countries: [CO]
-official_domains: []
+official_domains:
+  - compensar.com
+official_domains_sources:
+  - "https://corporativo.compensar.com/"
 security_contact: null
-notes: "Dominios oficiales sin verificar: se agregan con una fuente pública del propio ente."
+notes: "Dominios oficiales tomados de la fuente pública indicada."
