@@ -2,6 +2,9 @@ slug: ministerio-del-trabajo-colombia
 name: "Ministerio del Trabajo (Colombia)"
 sector: government
 countries: [CO]
-official_domains: []
+official_domains:
+  - mintrabajo.gov.co
+official_domains_sources:
+  - "https://www.mintrabajo.gov.co/"
 security_contact: null
-notes: "Dominios oficiales sin verificar: se agregan con una fuente pública del propio ente."
+notes: "Dominios oficiales tomados de la fuente pública indicada."

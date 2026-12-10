@@ -2,6 +2,9 @@ slug: presidencia-colombia
 name: "Presidencia de la República de Colombia"
 sector: government
 countries: [CO]
-official_domains: []
+official_domains:
+  - presidencia.gov.co
+official_domains_sources:
+  - "https://www.presidencia.gov.co/"
 security_contact: null
-notes: "Dominios oficiales sin verificar: se agregan con una fuente pública del propio ente."
+notes: "Dominios oficiales tomados de la fuente pública indicada."

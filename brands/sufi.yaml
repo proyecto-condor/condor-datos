@@ -2,6 +2,9 @@ slug: sufi
 name: "Sufi"
 sector: finance
 countries: [CO]
-official_domains: []
+official_domains:
+  - sufi.com.co
+official_domains_sources:
+  - "https://www.sufi.com.co/sufi/"
 security_contact: null
-notes: "Dominios oficiales sin verificar: se agregan con una fuente pública del propio ente."
+notes: "Dominios oficiales tomados de la fuente pública indicada."
