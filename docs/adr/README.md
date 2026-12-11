@@ -10,3 +10,5 @@ Léelas antes de tocar su área. Para proponer una, copia la [plantilla](0000-te
 | [0004](0004-como-se-guardan-las-urls.md) | Cómo se guardan las URLs: crudas para máquinas, desactivadas para personas | Propuesta |
 | [0005](0005-apelaciones-y-falsos-positivos.md) | Apelaciones y falsos positivos | Propuesta |
 | [0006](0006-fuentes-estados-y-fechas.md) | Fuentes, estados y fechas de un registro | Propuesta |
+| [0007](0007-english-for-code-and-docs.md) | English for code and docs, Spanish only for what people read | Accepted |
+| [0008](0008-condor-wide-working-rules.md) | Cóndor-wide working rules | Accepted |
