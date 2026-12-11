@@ -1,8 +1,9 @@
 <p align="center">
-  <img src=".github/assets/logo.svg" width="132" alt="Logo de Proyecto Cóndor">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/banner-dark.png">
+    <img src=".github/assets/banner.png" width="830" alt="Proyecto Cóndor · condor-datos: La base abierta de sitios fraudulentos">
+  </picture>
 </p>
-
-<h1 align="center">condor-datos</h1>
 
 <p align="center">
   <b>La base abierta de amenazas de Proyecto Cóndor.</b><br>
@@ -168,6 +169,6 @@ Todas las reglas, en [CONTRIBUTING.md](CONTRIBUTING.md).
 ---
 
 <p align="center">
-  <img src=".github/assets/logo.svg" width="36" alt=""><br>
+  <img src=".github/assets/logo.svg" width="96" alt="Cóndor"><br>
   <sub>Hecho en los Andes por personas que creen en <b>un mundo sin fraude</b>.</sub>
 </p>
