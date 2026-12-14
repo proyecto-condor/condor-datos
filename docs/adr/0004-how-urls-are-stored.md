@@ -23,7 +23,7 @@ Every record stores both, derived from each other:
 
 - **Only the defanged version:** it forces every consumer to re-arm it and to keep its own rule.
 - **Only the raw one:** unsafe for human reading.
-- **A hash of the domain:** hashes are for the apps ([ADR 0005 of condor-apps](https://github.com/proyecto-condor/condor-apps/blob/main/docs/adr/0005-senales-anonimas.md)), but the open database is public and verifiable.
+- **A hash of the domain:** hashes are for the apps ([ADR 0005 of condor-apps](https://github.com/proyecto-condor/condor-apps/blob/main/docs/adr/0005-anonymous-signals.md)), but the open database is public and verifiable.
 
 ## Consequences
 
