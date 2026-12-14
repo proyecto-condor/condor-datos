@@ -6,104 +6,155 @@
 </p>
 
 <p align="center">
-  <b>La base abierta de amenazas de Proyecto Cóndor.</b><br>
-  Sitios de phishing y malware que atacan a personas en Colombia y Ecuador,<br>
-  con fuente y evidencia públicas, para que cualquiera los bloquee.
+  <b>The open threat database of Proyecto Cóndor.</b><br>
+  Phishing and malware sites that target people in Colombia and Ecuador,<br>
+  with public sources and evidence, so anyone can block them.
 </p>
 
 <p align="center">
-  <img alt="Licencia MIT" src="https://img.shields.io/badge/licencia-MIT-E4484A?style=flat-square">
-  <img alt="Datos abiertos" src="https://img.shields.io/badge/datos-abiertos-2B2B2E?style=flat-square">
-  <img alt="Colombia y Ecuador" src="https://img.shields.io/badge/cobertura-Colombia%20%C2%B7%20Ecuador-F59792?style=flat-square">
-  <img alt="Formato YAML y JSON" src="https://img.shields.io/badge/formato-YAML%20%C2%B7%20JSON-18181A?style=flat-square">
-  <img alt="PRs bienvenidos" src="https://img.shields.io/badge/PRs-bienvenidos-2EA043?style=flat-square">
+  <img alt="MIT license" src="https://img.shields.io/badge/license-MIT-E4484A?style=flat-square">
+  <img alt="Open data" src="https://img.shields.io/badge/data-open-2B2B2E?style=flat-square">
+  <img alt="Colombia and Ecuador" src="https://img.shields.io/badge/coverage-Colombia%20%C2%B7%20Ecuador-F59792?style=flat-square">
+  <img alt="YAML and JSON format" src="https://img.shields.io/badge/format-YAML%20%C2%B7%20JSON-18181A?style=flat-square">
+  <img alt="PRs welcome" src="https://img.shields.io/badge/PRs-welcome-2EA043?style=flat-square">
 </p>
 
 <p align="center">
-  <a href="#que-es">Qué es</a> ·
-  <a href="#descargar">Descargar</a> ·
-  <a href="#como-usarla">Cómo usarla</a> ·
-  <a href="#aportar">Aportar un caso</a> ·
-  <a href="#apelar">Apelar</a> ·
-  <a href="#privacidad">Privacidad</a>
+  <a href="#project-status">Status</a> ·
+  <a href="#what-it-is">What it is</a> ·
+  <a href="#download">Download</a> ·
+  <a href="#how-to-use-it">How to use it</a> ·
+  <a href="#contribute">Contribute a case</a> ·
+  <a href="#appeal">Appeal</a> ·
+  <a href="#privacy">Privacy</a>
 </p>
 
 ---
 
 > [!NOTE]
-> **Cada sitio tiene una fuente pública**, tomada de alertas de CSIRT, de las propias marcas, de prensa e investigación de proveedores de seguridad. Casi todos son `reported`: una fuente pública los señala, no los hemos verificado nosotros. Los `confirmed` vienen de una alerta oficial. Lee [qué significa cada estado](docs/adr/0006-fuentes-estados-y-fechas.md) antes de bloquear.
+> **Every site has a public source**, taken from CSIRT alerts, the impersonated brands themselves, press, and security-vendor research. Almost all are `reported`: a public source points to them and we have not verified them ourselves. The `confirmed` ones come from an official alert. Read [what each status means](docs/adr/0006-fuentes-estados-y-fechas.md) before blocking.
 
-<a id="que-es"></a>
+<a id="project-status"></a>
 
-## 🗂️ Qué es
+## Project status
 
-Un catálogo **abierto y revisable** de sitios que suplantan bancos, billeteras, servicios públicos y entidades del Estado, o que reparten malware. Cada sitio es un archivo con su dominio, la marca suplantada, el país, el estado, la fecha, las fuentes y cómo se verificó.
+**As of 2026-12-13:** Proyecto Cóndor is in early construction: code is landing in the repositories, but none of the other four has a published release. `condor-datos` is the most advanced piece: the data is published and downloadable (release [v0.2.0](https://github.com/proyecto-condor/condor-datos/releases/tag/v0.2.0)), while validation in CI and the daily export job are not built yet.
 
-Es el repositorio de datos de [Proyecto Cóndor](https://github.com/proyecto-condor/condor-apps), una iniciativa abierta de personas que quieren reducir el fraude. No es una fundación ni una empresa. Su lema: **un mundo sin fraude**.
+**Works today**
+
+- 368 threat records (232 Colombia, 136 Ecuador; 363 phishing, 5 malware; 324 `reported`, 41 `confirmed`, 3 `down`) in [`threats/`](threats/), each with a public source. Counts come from the YAML files on `main`.
+- 66 brands in [`brands/`](brands/), 44 of them with official domains backed by a public source (added in [#1](https://github.com/proyecto-condor/condor-datos/pull/1)). Those domains are the exception list.
+- JSON Schemas for both record types in [`schema/`](schema/). A one-off local check on 2026-12-13 found all 368 threats and 66 brands valid; this check is not automated yet.
+- Block list [`exports/domains.txt`](exports/domains.txt) and full records [`exports/threats.json`](exports/threats.json), built from the YAML files (not by the backend job yet).
+- Human-readable index [`threats/INDEX.md`](threats/INDEX.md) with defanged sites.
+- One Excel per country attached to every `v*` tag by [`release-xlsx.yml`](.github/workflows/release-xlsx.yml); the tag run for v0.1.0 succeeded and the v0.2.0 release carries `condor-datos-co.xlsx` and `condor-datos-ec.xlsx`.
+- Issue templates to report a site and to appeal a false positive ([`.github/ISSUE_TEMPLATE/`](.github/ISSUE_TEMPLATE/)).
+
+**In progress**
+
+- Nothing open in this repo: no open issues or pull requests.
+- The daily export that will replace the hand-built `exports/` lives in [condor-backend#12](https://github.com/proyecto-condor/condor-backend/issues/12) (open).
+
+**Not started / next** (from the [spec](docs/specs/0001-condor-datos-primer-alcance.md))
+
+- CI validation of schema, defanged form, brand existence, path and unique ids (DA-6): there is no validation workflow yet.
+- Daily export generated by the backend, and `exports/threats.csv` (DA-7; the CSV does not exist yet).
+- Decision on who may write to `main` for the export job, and how duplicates with the backend catalog are avoided ([architecture](docs/architecture.md#open-questions)).
+- Appeals with a measured 72-hour response time, and public security contacts for brands (spec milestone 4).
+- A partner (ISP or bank) consuming `exports/` (spec milestone 5): none is documented.
+
+**Try it today.** Everything is plain files; nothing to install to read them:
+
+```sh
+git clone https://github.com/proyecto-condor/condor-datos && cd condor-datos
+grep -v '^#' exports/domains.txt | head          # block list
+pip install pyyaml openpyxl                       # optional, for the Excel
+python scripts/build_xlsx.py co condor-datos-co.xlsx
+```
+
+There is no test suite or validator in this repo to run yet.
+
+**The five repositories** (state read from GitHub on 2026-12-13; none has a published release except this one)
+
+| Repository | State |
+|---|---|
+| `condor-datos` | This repo. Data published, releases v0.1.0 and v0.2.0, 0 open issues. |
+| [`condor-backend`](https://github.com/proyecto-condor/condor-backend) | 12 open issues (one per context: ingestion, analysis, threats, distribution, reporting, open-data…); recent merged PRs add brand-notification, report-tracking fixes and runbooks. No releases. |
+| [`condor-apps`](https://github.com/proyecto-condor/condor-apps) | Rust workspace with domain matching, DNS parsing and an engine core merged (PRs #9, #11, #12), CI green; 6 open issues, including the Android and iOS apps. No releases. |
+| [`condor-web`](https://github.com/proyecto-condor/condor-web) | Site under construction: downloads page, security headers and fraud guides merged; 8 open issues (search, reporting, companies, tests). No releases. |
+| [`condor-desktop`](https://github.com/proyecto-condor/condor-desktop) | Only README and rules merged; 4 open issues (resolver, service, block page, installer). No releases. |
+
+<a id="what-it-is"></a>
+
+## What it is
+
+An **open, reviewable** catalog of sites that impersonate banks, wallets, utilities and government agencies, or that distribute malware. Each site is one file with its domain, the impersonated brand, country, status, date, sources and how it was verified.
+
+It is the data repository of [Proyecto Cóndor](https://github.com/proyecto-condor/condor-apps), an open initiative by people who want to reduce fraud. It is not a foundation or a company. Its motto: **un mundo sin fraude** ("a world without fraud").
 
 | | |
 |---|---|
-| **Qué contiene** | Un archivo YAML por amenaza en [`threats/`](threats/), las marcas en [`brands/`](brands/) y la lista para bloquear en [`exports/`](exports/). |
-| **Qué no contiene** | Datos de víctimas, binarios de malware (solo su hash `SHA-256`) ni casos sin un sitio concreto (ver [`docs/casos-sin-dominio.md`](docs/casos-sin-dominio.md)). |
-| **Quién la mantiene** | Personas, por pull request. Más adelante, también el analizador de [`condor-backend`](https://github.com/proyecto-condor/condor-backend), que regenerará los exportes cada día. |
-| **Licencia** | MIT para el código y para los datos ([ADR 0003](docs/adr/0003-licencia-mit-para-codigo-y-datos.md)). Úsalos, mejóralos y compártelos. |
+| **What it contains** | One YAML file per threat in [`threats/`](threats/), the brands in [`brands/`](brands/), and the block list in [`exports/`](exports/). |
+| **What it does not contain** | Victim data, malware binaries (only their `SHA-256` hash), or cases without a concrete site (see [`docs/casos-sin-dominio.md`](docs/casos-sin-dominio.md)). |
+| **Who maintains it** | People, by pull request. Later, also the analyzer in [`condor-backend`](https://github.com/proyecto-condor/condor-backend), which is meant to regenerate the exports every day. |
+| **License** | MIT for code and data ([ADR 0003](docs/adr/0003-licencia-mit-para-codigo-y-datos.md)). Use it, improve it, share it. |
 
-<a id="descargar"></a>
+<a id="download"></a>
 
-## 📥 Descargar los datos
+## Download the data
 
-| Qué | Para quién | Archivo |
+| What | For whom | File |
 |---|---|---|
-| **Excel 🇨🇴 Colombia** (última versión) | Personas, empresas, periodistas | [**condor-datos-co.xlsx**](https://github.com/proyecto-condor/condor-datos/releases/latest/download/condor-datos-co.xlsx) |
-| **Excel 🇪🇨 Ecuador** (última versión) | Personas, empresas, periodistas | [**condor-datos-ec.xlsx**](https://github.com/proyecto-condor/condor-datos/releases/latest/download/condor-datos-ec.xlsx) |
-| **Lista de bloqueo** | Proveedores de internet, DNS, firewalls | [`exports/domains.txt`](exports/domains.txt) |
-| **Registros completos** | Desarrolladores e investigadores | [`exports/threats.json`](exports/threats.json) |
-| **Índice para leer en GitHub** | Cualquiera | [`threats/INDEX.md`](threats/INDEX.md) |
+| **Excel Colombia** (latest release) | People, companies, journalists | [**condor-datos-co.xlsx**](https://github.com/proyecto-condor/condor-datos/releases/latest/download/condor-datos-co.xlsx) |
+| **Excel Ecuador** (latest release) | People, companies, journalists | [**condor-datos-ec.xlsx**](https://github.com/proyecto-condor/condor-datos/releases/latest/download/condor-datos-ec.xlsx) |
+| **Block list** | ISPs, DNS, firewalls | [`exports/domains.txt`](exports/domains.txt) |
+| **Full records** | Developers and researchers | [`exports/threats.json`](exports/threats.json) |
+| **Index to read on GitHub** | Anyone | [`threats/INDEX.md`](threats/INDEX.md) |
 
-Cada caso trae el sitio, la empresa suplantada, el sector, el país, las fechas, cómo llega a la víctima, el gancho, los datos que pide y la fuente. En el Excel y el índice los sitios van desactivados (`hxxps`, `[.]`) para que nadie haga clic por error; en los archivos para máquinas van tal cual.
+Each case has the site, the impersonated company, sector, country, dates, how it reaches the victim, the lure, the data it asks for, and the source. In the Excel and the index, sites are defanged (`hxxps`, `[.]`) so nobody clicks by mistake; in the machine files they are raw.
 
-Los Excel se regeneran con cada versión; las anteriores están en [Releases](https://github.com/proyecto-condor/condor-datos/releases).
+The Excel files are regenerated with each release; earlier ones are in [Releases](https://github.com/proyecto-condor/condor-datos/releases).
 
-<a id="como-usarla"></a>
+<a id="how-to-use-it"></a>
 
-## 🧰 Cómo usarla
+## How to use it
 
-| Si eres… | Usa… |
+| If you are… | Use… |
 |---|---|
-| 🌐 **Proveedor de internet o DNS** | [`exports/domains.txt`](exports/domains.txt) como lista de bloqueo (RPZ, filtro DNS). Un dominio por línea. Los dominios de plataformas compartidas (`vercel.app`, `duckdns.org`…) aparecen por subdominio: **no bloquees la plataforma**. |
-| 🏦 **Banco, empresa o entidad suplantada** | Busca tu marca en [`threats/`](threats/) y [`brands/`](brands/). Corrige tus dominios oficiales y tu contacto de seguridad con un PR, y denuncia lo que falte. |
-| 🔬 **Investigador o periodista** | [`exports/threats.json`](exports/threats.json) tiene todos los campos y todas las fuentes. Cada dato se puede rastrear hasta su fuente. |
-| 📱 **Una app o un servicio** | Lee `exports/` y respeta `status`: bloquea `confirmed` siempre; `reported` si aceptas el riesgo; saca lo que pase a `false_positive` de inmediato. |
+| **An internet or DNS provider** | [`exports/domains.txt`](exports/domains.txt) as a block list (RPZ, DNS filter). One domain per line. Shared-platform domains (`vercel.app`, `duckdns.org`…) appear by subdomain: **do not block the platform**. |
+| **A bank, company or impersonated agency** | Find your brand in [`threats/`](threats/) and [`brands/`](brands/). Fix your official domains and security contact with a PR, and report what is missing. |
+| **A researcher or journalist** | [`exports/threats.json`](exports/threats.json) has every field and every source. Each fact can be traced to its source. |
+| **An app or a service** | Read `exports/` and respect `status`: always block `confirmed`; block `reported` if you accept the risk; drop anything that becomes `false_positive` immediately. |
 
 ```sh
-# La lista para bloquear, sin comentarios
+# The block list, without comments
 grep -v '^#' exports/domains.txt
 
-# Solo lo confirmado por una fuente oficial (necesita yq)
+# Only what an official source confirmed (needs yq)
 yq -r 'select(.status == "confirmed") | .domain' threats/*/*/*.yaml
 ```
 
-### Un registro (ejemplo ficticio)
+### A record (fictional example)
 
 ```yaml
 id: cnd-2026-000000
-indicator: "https://pagos-marca.example/login"              # para máquinas
-indicator_defanged: "hxxps://pagos-marca[.]example/login"   # para personas
+indicator: "https://pagos-marca.example/login"              # for machines
+indicator_defanged: "hxxps://pagos-marca[.]example/login"   # for people
 indicator_kind: url                                          # domain | url
-domain: "pagos-marca.example"                                # el sitio a bloquear
+domain: "pagos-marca.example"                                # the site to block
 type: phishing                                               # phishing | malware
 brand: marca-ejemplo
 brand_name: "Marca de ejemplo"
 sector: bank
 country: EC                                                  # CO | EC
 status: confirmed                                            # reported | confirmed | down | false_positive
-first_seen: "2026-01-15"                                     # la fecha más antigua conocida
-reported_at: "2026-01-16"                                    # publicación de la fuente
+first_seen: "2026-01-15"                                     # earliest known date
+reported_at: "2026-01-16"                                    # source publication date
 channel: email                                               # sms | whatsapp | email | social_media | search_ads | web | unknown
 lure: "Correo que pide actualizar los datos de la cuenta"
 data_targeted: [credentials]
 infrastructure: { ip: null, hosting: null, registrar: null, tld: "example", created_at: null }
-campaign: null                                               # null = la fuente no lo dice
+campaign: null                                               # null = the source does not say
 actor: null
 sources: [...]      # url, publisher, date, kind
 evidence: { description: "..." }
@@ -111,60 +162,60 @@ verification: { verified_by: "...", method: "..." }
 notes: "..."
 ```
 
-El detalle de campos está en [`schema/`](schema/); las decisiones, en [`docs/adr/`](docs/adr/).
+Field details are in [`schema/`](schema/); decisions are in [`docs/adr/`](docs/adr/).
 
-<a id="aportar"></a>
+<a id="contribute"></a>
 
-## 🔎 Aportar un caso
+## Contribute a case
 
-1. **Busca una fuente pública** que nombre el sitio: una alerta de una marca o de un CSIRT, una nota de prensa, un informe técnico. Sin fuente no entra.
-2. **Abre un issue** con la plantilla [Reportar un sitio de phishing o malware](../../issues/new?template=nuevo-caso.yml), o un PR con un archivo nuevo en `threats/<país>/<marca>/` (copia uno existente).
-3. **Escribe el sitio desactivado** en issues y PRs: `hxxps://sitio-falso[.]com`. En el YAML, `indicator` va sin desactivar y `indicator_defanged` desactivado.
-4. **No visites el sitio** ni subas malware. Si hay un archivo, solo su `SHA-256`.
-5. **No inventes nada**: ni dominios, ni fechas, ni fuentes. Si la fuente no dice algo, déjalo como lo dice y anota la duda en `notes`.
+1. **Find a public source** that names the site: an alert from a brand or a CSIRT, a press article, a technical report. No source, no record.
+2. **Open an issue** with the template "Reportar un sitio de phishing o malware" ([open it](../../issues/new?template=nuevo-caso.yml)), or a PR with a new file in `threats/<country>/<brand>/` (copy an existing one).
+3. **Write the site defanged** in issues and PRs: `hxxps://sitio-falso[.]com`. In the YAML, `indicator` is raw and `indicator_defanged` is defanged.
+4. **Do not visit the site** or upload malware. If there is a file, only its `SHA-256`.
+5. **Invent nothing**: no domains, dates or sources. If the source does not say something, leave it as the source has it and note the doubt in `notes`.
 
-Todas las reglas, en [CONTRIBUTING.md](CONTRIBUTING.md).
+All the rules are in [CONTRIBUTING.md](CONTRIBUTING.md).
 
-<a id="apelar"></a>
+<a id="appeal"></a>
 
-## 🙋 Apelar un falso positivo
+## Appeal a false positive
 
-¿Tu sitio es legítimo y aparece aquí? Lamentamos el error y lo atendemos **antes que cualquier otra cosa**.
+Is your site legitimate and listed here? We are sorry, and we handle it **before anything else**.
 
-1. Abre un issue con la plantilla [Falso positivo](../../issues/new?template=falso-positivo.yml).
-2. Dinos el dominio, quién eres y cómo comprobarlo.
-3. Respondemos en **72 horas**. Si era legítimo, el registro pasa a `false_positive` y **sale de las listas de bloqueo en el mismo exporte**. No se borra: queda como rastro público de la corrección ([ADR 0005](docs/adr/0005-apelaciones-y-falsos-positivos.md)).
+1. Open an issue with the template "Falso positivo" ([open it](../../issues/new?template=falso-positivo.yml)).
+2. Tell us the domain, who you are, and how to verify it.
+3. We aim to reply within **72 hours**. If it was legitimate, the record becomes `false_positive` and **leaves the block lists in the same export**. It is not deleted: it stays as a public trace of the correction ([ADR 0005](docs/adr/0005-apelaciones-y-falsos-positivos.md)). The response time is a commitment, not yet a measured figure.
 
-<a id="privacidad"></a>
+<a id="privacy"></a>
 
-## 🔒 Privacidad
+## Privacy
 
-- Aquí no hay datos de personas: solo sitios de los delincuentes, con sus fuentes públicas.
-- Nunca se guardan direcciones de víctimas, mensajes completos ni cadenas de consulta con identificadores.
-- Los archivos tienen dominios maliciosos reales como texto: no los abras en un navegador.
-- Cóndor jamás envía el historial de navegación de nadie. Quienes usan la base lo hacen sin enviarnos nada.
+- There is no personal data here: only criminals' sites, with their public sources.
+- Victims' addresses, full messages, and query strings with identifiers are never stored.
+- The files contain real malicious domains as text: do not open them in a browser.
+- Cóndor never sends anyone's browsing history. People who use the database do so without sending us anything.
 
-## 🧩 El ecosistema
+## The ecosystem
 
-| Repositorio | Qué contiene | |
+| Repository | What it contains | |
 |---|---|---|
-| [`condor-apps`](https://github.com/proyecto-condor/condor-apps) | Apps móviles para Android e iOS | |
-| [`condor-desktop`](https://github.com/proyecto-condor/condor-desktop) | App de escritorio para Windows, macOS y Linux | |
-| [`condor-web`](https://github.com/proyecto-condor/condor-web) | Sitio web: descargas, buscador de sitios fraudulentos, reportes y empresas | |
-| [`condor-backend`](https://github.com/proyecto-condor/condor-backend) | Ingesta, analizador IA, API, denuncias y exportes | |
-| `condor-datos` | La base abierta de amenazas | 📍 **estás aquí** |
+| [`condor-apps`](https://github.com/proyecto-condor/condor-apps) | Mobile apps for Android and iOS | |
+| [`condor-desktop`](https://github.com/proyecto-condor/condor-desktop) | Desktop app for Windows, macOS and Linux | |
+| [`condor-web`](https://github.com/proyecto-condor/condor-web) | Website: downloads, fraudulent-site search, reports and companies | |
+| [`condor-backend`](https://github.com/proyecto-condor/condor-backend) | Ingestion, AI analyzer, API, reports and exports | |
+| `condor-datos` | The open threat database | **you are here** |
 
-## 📚 Documentación
+## Documentation
 
-[`docs/`](docs/): [arquitectura](docs/architecture.md), [especificación](docs/specs/0001-condor-datos-primer-alcance.md) y [decisiones (ADR)](docs/adr/).
+[`docs/`](docs/): [architecture](docs/architecture.md), [specification](docs/specs/0001-condor-datos-primer-alcance.md) and [decisions (ADR)](docs/adr/).
 
-## 🔐 Seguridad
+## Security
 
-¿Encontraste una vulnerabilidad en este repositorio? No abras un issue público: sigue nuestra [política de seguridad](SECURITY.md).
+Found a vulnerability in this repository? Do not open a public issue: follow our [security policy](SECURITY.md).
 
-## 📄 Licencia
+## License
 
-[MIT](LICENSE), para el código y para los datos. Los textos y enlaces de terceros que citamos conservan los derechos de sus autores.
+[MIT](LICENSE), for code and data. Third-party texts and links we cite keep their authors' rights.
 
 ---
 

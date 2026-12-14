@@ -1,10 +1,12 @@
-# Documentación de `condor-datos`
+# `condor-datos` documentation
 
-| Documento | Para qué |
+| Document | What it is for |
 |---|---|
-| [`architecture.md`](architecture.md) | Cómo está organizada la base de datos abierta y cómo se relaciona con el resto de Cóndor. Empieza aquí. |
-| [`specs/`](specs/) | Qué construimos: la especificación del primer alcance. |
-| [`adr/`](adr/) | Decisiones de arquitectura: formato, carpetas, licencia, URLs, apelaciones. |
-| [`casos-sin-dominio.md`](casos-sin-dominio.md) | Casos documentados por fuentes públicas que no nombran un dominio concreto, y por eso no son registros. |
+| [`architecture.md`](architecture.md) | How the open database is organized and how it relates to the rest of Cóndor. Start here. |
+| [`specs/`](specs/) | What we build: the first-scope specification and its current status. |
+| [`adr/`](adr/) | Architecture decisions: format, folders, license, URLs, appeals, language, working rules. |
+| [`casos-sin-dominio.md`](casos-sin-dominio.md) | Cases documented by public sources that name no concrete domain, and so are not records. |
 
-Regla: un cambio que modifica un concepto actualiza su documento **en el mismo PR**.
+Rule: a change to a concept updates its document **in the same PR**.
+
+For the current state of the project, see [Project status](../README.md#project-status) in the README.

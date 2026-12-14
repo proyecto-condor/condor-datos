@@ -1,48 +1,55 @@
-# Arquitectura de `condor-datos`
+# `condor-datos` architecture
 
-La base abierta de amenazas de Proyecto Cóndor: archivos de texto revisados por personas, esquemas que los validan y exportes diarios para máquinas. No tiene servidor ni base de datos: es un repositorio de Git.
+The open threat database of Proyecto Cóndor: human-reviewed text files, schemas that validate them, and exports for machines. It has no server and no database: it is a Git repository.
 
-## Vista general
+## Overview
+
+The solid arrows exist today. The dashed ones are planned and not built yet (see [status](../README.md#project-status)).
 
 ```mermaid
 flowchart LR
-    SRC["📰 Fuentes públicas<br/>CSIRT · marcas · prensa · bases comunitarias"] --> PR["🧑‍💻 Pull requests<br/>un archivo por amenaza"]
-    BE["🧠 condor-backend<br/>analizador y catálogo"] -. "importa / confirma" .-> PR
-    PR --> CI["✅ Validación<br/>esquemas + reglas"]
-    CI --> T[("threats/ · brands/<br/>fuente de verdad")]
-    T --> JOB["⚙️ Job export<br/>condor-backend"]
-    JOB --> EX[("exports/<br/>JSON · CSV · domains.txt")]
-    EX --> USE["🌐 ISP · bancos · investigadores · apps"]
-    APPEAL["🙋 Apelaciones<br/>issue falso-positivo"] --> T
+    SRC["Public sources<br/>CSIRT · brands · press · community databases"] --> PR["Pull requests<br/>one file per threat"]
+    BE["condor-backend<br/>analyzer and catalog"] -. "imports / confirms" .-> PR
+    PR --> T[("threats/ · brands/<br/>source of truth")]
+    CI["CI validation: schemas + rules<br/>(not built yet)"] -.-> T
+    T --> BUILD["Build from the YAML files<br/>today: by hand; planned: backend export job"]
+    BUILD --> EX[("exports/<br/>threats.json · domains.txt")]
+    T --> REL["Release workflow<br/>one Excel per country on each v* tag"]
+    EX --> USE["ISPs · banks · researchers · apps"]
+    REL --> USE
+    APPEAL["Appeals<br/>false-positive issue"] --> T
 ```
 
-## Piezas
+## Pieces
 
-| Carpeta | Qué contiene | Quién la escribe |
+| Folder | What it contains | Who writes it |
 |---|---|---|
-| [`threats/`](../threats/) | Un YAML por amenaza: `threats/<país>/<marca>/<id>.yaml` | Personas, por PR |
-| [`brands/`](../brands/) | Una marca por archivo: dominios oficiales, sector, contacto de seguridad público | Personas, por PR |
-| [`schema/`](../schema/) | JSON Schema de cada tipo de registro | Personas, por PR |
-| [`exports/`](../exports/) | JSON, CSV y lista de dominios diarios | Solo el job `export` del backend |
-| [`docs/`](./) | Especificación, ADRs y casos sin dominio | Personas, por PR |
+| [`threats/`](../threats/) | One YAML per threat: `threats/<country>/<brand>/<id>.yaml`, plus the generated [`INDEX.md`](../threats/INDEX.md) | People, by PR |
+| [`brands/`](../brands/) | One brand per file: official domains, sector, public security contact | People, by PR |
+| [`schema/`](../schema/) | JSON Schema for each record type | People, by PR |
+| [`exports/`](../exports/) | `threats.json` and the `domains.txt` block list. `threats.csv` and dated copies are planned | Built from the YAML files; planned: only the backend `export` job |
+| [`scripts/`](../scripts/) | [`build_xlsx.py`](../scripts/build_xlsx.py): one Excel per country | People, by PR |
+| [`.github/workflows/`](../.github/workflows/) | [`release-xlsx.yml`](../.github/workflows/release-xlsx.yml): attaches the Excel files to each `v*` release. There is no validation workflow yet | People, by PR |
+| [`docs/`](./) | Specification, ADRs and cases without a domain | People, by PR |
 
-## Decisiones
+## Decisions
 
-- Un archivo por amenaza, en YAML ([ADR 0001](adr/0001-yaml-como-formato-fuente.md)) y en carpetas por país y marca ([ADR 0002](adr/0002-estructura-de-carpetas.md)).
-- MIT para código y datos ([ADR 0003](adr/0003-licencia-mit-para-codigo-y-datos.md)).
-- Indicador crudo para máquinas y desactivado para personas ([ADR 0004](adr/0004-como-se-guardan-las-urls.md)).
-- Los falsos positivos salen de las listas de inmediato y el registro se conserva ([ADR 0005](adr/0005-apelaciones-y-falsos-positivos.md)).
-- Cada registro dice cuánto respaldo tiene: estados `reported` y `confirmed` ([ADR 0006](adr/0006-fuentes-estados-y-fechas.md)).
+- One file per threat, in YAML ([ADR 0001](adr/0001-yaml-como-formato-fuente.md)), in folders by country and brand ([ADR 0002](adr/0002-estructura-de-carpetas.md)).
+- MIT for code and data ([ADR 0003](adr/0003-licencia-mit-para-codigo-y-datos.md)).
+- Raw indicator for machines, defanged for people ([ADR 0004](adr/0004-como-se-guardan-las-urls.md)).
+- False positives leave the lists immediately and the record is kept ([ADR 0005](adr/0005-apelaciones-y-falsos-positivos.md)).
+- Each record says how well backed it is: statuses `reported` and `confirmed` ([ADR 0006](adr/0006-fuentes-estados-y-fechas.md)).
+- English for code and docs, Spanish only for what people read ([ADR 0007](adr/0007-english-for-code-and-docs.md)); Cóndor-wide working rules ([ADR 0008](adr/0008-condor-wide-working-rules.md)).
 
-## Relación con el resto de Cóndor
+## Relationship with the rest of Cóndor
 
-| Repositorio | Relación |
+| Repository | Relationship |
 |---|---|
-| [`condor-backend`](https://github.com/proyecto-condor/condor-backend) | Su caso `open-data/export` construye y publica `exports/`. Su catálogo (`app/threats`) es la fuente para lo que detecta el analizador; `threats/` recibe lo curado por personas. |
-| [`condor-apps`](https://github.com/proyecto-condor/condor-apps) y [`condor-desktop`](https://github.com/proyecto-condor/condor-desktop) | No leen este repositorio: reciben la lista firmada del backend. Los dominios oficiales de `brands/` son la lista de excepciones. |
+| [`condor-backend`](https://github.com/proyecto-condor/condor-backend) | Its `open-data` context is meant to build and publish `exports/` ([issue #12](https://github.com/proyecto-condor/condor-backend/issues/12), open). Its catalog (`app/threats`) is the source for what the analyzer detects; `threats/` receives what people curate. |
+| [`condor-apps`](https://github.com/proyecto-condor/condor-apps) and [`condor-desktop`](https://github.com/proyecto-condor/condor-desktop) | They do not read this repository: they are meant to receive the signed list from the backend. The official domains in `brands/` are the exception list. |
 
-## Preguntas abiertas
+## Open questions
 
-1. **¿Quién escribe en `main`?** `main` exige revisión. El job de exportes necesita un permiso para publicar (una app de GitHub con bypass solo sobre `exports/`, o un PR automático que se aprueba solo para esa carpeta). Pendiente de decidir con el backend.
-2. **¿Una sola fuente de verdad?** Propuesta: lo curado a mano vive aquí y el backend lo importa; lo que detecta el analizador vive en el backend y llega a `exports/`. Falta definir cómo se evitan duplicados (mismo `indicator` en ambos lados).
-3. **Ids.** Los registros curados toman el siguiente número libre de su año; el backend podría asignar ids propios. Hay que reservar rangos o dejar que el backend los asigne al importar.
+1. **Who writes to `main`?** `main` requires review. The export job needs a permission to publish (a GitHub app with bypass only on `exports/`, or an automatic PR that is auto-approved for that folder). Still to be decided with the backend.
+2. **A single source of truth?** Proposal: what people curate lives here and the backend imports it; what the analyzer detects lives in the backend and reaches `exports/`. How to avoid duplicates (same `indicator` on both sides) is still undefined.
+3. **Ids.** Curated records take the next free number of their year; the backend might assign its own ids. Ranges must be reserved, or the backend must assign them on import.

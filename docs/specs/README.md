@@ -1,7 +1,7 @@
 # Specs
 
-| Spec | Estado |
+| Spec | Status |
 |---|---|
-| [0001 · Primer alcance](0001-condor-datos-primer-alcance.md) | Borrador |
+| [0001 · First scope](0001-condor-datos-primer-alcance.md) | Draft; partly implemented (see its [status table](0001-condor-datos-primer-alcance.md#status)) |
 
-Cada spec dice: objetivo, fuera de alcance, requisitos con ID, criterios de aceptación, hitos y preguntas abiertas.
+Each spec states: goal, out of scope, requirements with IDs, acceptance criteria, milestones, and open questions.
