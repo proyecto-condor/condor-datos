@@ -1,26 +1,26 @@
-# `threats/` · Una amenaza, un archivo
+# `threats/` · One threat, one file
 
-Cada phishing o malware que documentamos es un archivo YAML:
+Every phishing or malware case we document is a YAML file:
 
 ```
-threats/<país>/<marca>/<id>.yaml
+threats/<country>/<brand>/<id>.yaml
 ```
 
-Ejemplo: `threats/co/bancolombia/cnd-2026-000003.yaml` ([ADR 0002](../docs/adr/0002-estructura-de-carpetas.md)).
+Example: `threats/co/bancolombia/cnd-2026-000003.yaml` ([ADR 0002](../docs/adr/0002-folder-structure.md)).
 
-- `<país>`: `co` o `ec`, igual que el campo `country` en minúsculas.
-- `<marca>`: el `slug` de [`brands/`](../brands/). Si la fuente no nombra la marca, `unknown`.
-- `<id>`: el campo `id` (`cnd-AAAA-NNNNNN`). El nombre del archivo es el id y nunca cambia.
+- `<country>`: `co` or `ec`, the same as the `country` field in lowercase.
+- `<brand>`: the `slug` from [`brands/`](../brands/). If the source does not name the brand, `unknown`.
+- `<id>`: the `id` field (`cnd-YYYY-NNNNNN`). The file name is the id and never changes.
 
-## Reglas
+## Rules
 
-1. **Cada registro cita al menos una fuente pública que se leyó de verdad.** Sin fuente no entra.
-2. **No se inventa nada**: ni dominios, ni fechas, ni marcas. Si la fuente no dice algo, el campo queda como lo dice la fuente y la duda va en `notes`.
-3. **Nunca se visita el sitio malicioso** para documentarlo, ni se sube malware: solo su `sha256`.
-4. **Todos los campos de contexto son obligatorios, pero pueden ser `null`**: fechas (`first_seen`, `reported_at`), empresa (`brand_name`, `sector`), `channel`, `lure`, `data_targeted`, `infrastructure`, `campaign`, `actor`. Si la fuente no lo dice, es `null` y la duda va en `notes` ([ADR 0006](../docs/adr/0006-fuentes-estados-y-fechas.md)). Campos y valores: [`schema/threat.schema.json`](../schema/threat.schema.json).
-5. Un sitio que resultó legítimo no se borra: pasa a `false_positive` ([ADR 0005](../docs/adr/0005-apelaciones-y-falsos-positivos.md)).
-6. **Todo registro tiene un sitio concreto** (campo `domain`, el host a bloquear). Casos sin dominio no van aquí: ver [`docs/casos-sin-dominio.md`](../docs/casos-sin-dominio.md).
+1. **Every record cites at least one public source that was actually read.** No source, no record.
+2. **Nothing is invented**: no domains, no dates, no brands. If the source does not say something, the field stays as the source says it and the doubt goes in `notes`.
+3. **The malicious site is never visited** to document it, and malware is never uploaded: only its `sha256`.
+4. **All context fields are mandatory, but they can be `null`**: dates (`first_seen`, `reported_at`), company (`brand_name`, `sector`), `channel`, `lure`, `data_targeted`, `infrastructure`, `campaign`, `actor`. If the source does not say it, it is `null` and the doubt goes in `notes` ([ADR 0006](../docs/adr/0006-sources-statuses-and-dates.md)). Fields and values: [`schema/threat.schema.json`](../schema/threat.schema.json).
+5. A site that turned out to be legitimate is not deleted: it becomes `false_positive` ([ADR 0005](../docs/adr/0005-appeals-and-false-positives.md)).
+6. **Every record has a concrete site** (`domain` field, the host to block). Cases without a domain do not go here: see [`docs/cases-without-domain.md`](../docs/cases-without-domain.md).
 
-Todos los casos, con el sitio desactivado, están en [`INDEX.md`](INDEX.md) y la lista para bloquear en [`exports/domains.txt`](../exports/domains.txt).
+All cases, with the site defanged, are in [`INDEX.md`](INDEX.md) and the block list in [`exports/domains.txt`](../exports/domains.txt).
 
-Para aportar un caso, lee [CONTRIBUTING.md](../CONTRIBUTING.md).
+To contribute a case, read [CONTRIBUTING.md](../CONTRIBUTING.md).

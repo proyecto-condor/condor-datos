@@ -9,16 +9,16 @@ Proyecto Cóndor ("un mundo sin fraude") blocks phishing sites and malware downl
 ## Non-negotiables
 
 1. **Every record has a public source** someone can open. No source, no record.
-2. **Invent nothing**: domains, dates, brands, sources. If the source doesn't say it, the field is `null` and the doubt goes in `notes`. A case without a concrete site goes to `docs/casos-sin-dominio.md`.
-3. **A false positive is the worst error.** Official brand domains are never listed; appeals come first ([ADR 0005](docs/adr/0005-apelaciones-y-falsos-positivos.md)). A legitimate case is not deleted: it becomes `false_positive` with its `appeal` block.
+2. **Invent nothing**: domains, dates, brands, sources. If the source doesn't say it, the field is `null` and the doubt goes in `notes`. A case without a concrete site goes to `docs/cases-without-domain.md`.
+3. **A false positive is the worst error.** Official brand domains are never listed; appeals come first ([ADR 0005](docs/adr/0005-appeals-and-false-positives.md)). A legitimate case is not deleted: it becomes `false_positive` with its `appeal` block.
 4. **No personal data**, of victims or anyone.
 5. **Scope: phishing and malware only.**
 
 ## Data rules
 
-- `indicator` and `domain` are raw (for machines); `indicator_defanged` and any human text (issues, PRs, docs, notes) are defanged: `hxxps://pagos-emcali[.]st` ([ADR 0004](docs/adr/0004-como-se-guardan-las-urls.md)).
+- `indicator` and `domain` are raw (for machines); `indicator_defanged` and any human text (issues, PRs, docs, notes) are defanged: `hxxps://pagos-emcali[.]st` ([ADR 0004](docs/adr/0004-how-urls-are-stored.md)).
 - Never visit a malicious site to document it; never upload malware (SHA-256 only).
-- Status is honest: `reported` when a public source points to it; `confirmed` only with official confirmation or own evidence ([ADR 0006](docs/adr/0006-fuentes-estados-y-fechas.md)).
+- Status is honest: `reported` when a public source points to it; `confirmed` only with official confirmation or own evidence ([ADR 0006](docs/adr/0006-sources-statuses-and-dates.md)).
 - A new brand is created in the same change as its first case; an official domain needs a public source.
 - Shared platforms (`vercel.app`, `blogspot.com`…): the indicator is the full subdomain, never the platform.
 - Never edit `exports/` or `threats/INDEX.md` by hand.

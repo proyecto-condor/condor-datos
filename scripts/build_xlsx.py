@@ -135,7 +135,7 @@ def main():
     brands_sheet(book, brands, threats)
     summary_sheet(book, threats, version, country)
     book.save(output)
-    print(f"{output}: {country}, {len(threats)} casos, {len(brands)} marcas")
+    print(f"{output}: {country}, {len(threats)} cases, {len(brands)} brands")
 
 
 if __name__ == "__main__":

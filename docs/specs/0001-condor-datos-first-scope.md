@@ -16,7 +16,7 @@ Personal data of victims, malware binaries, screenshots without their source's p
 |---|---|
 | DA-1 | One YAML file per threat in `threats/<country>/<brand>/<id>.yaml`. |
 | DA-2 | Minimum fields: `id` (`cnd-YYYY-NNNNNN`), `indicator`, `indicator_defanged`, `indicator_kind`, `domain` (the host to block), `brand_name`, `sector`, `reported_at`, `channel`, `lure`, `data_targeted`, `infrastructure`, `campaign`, `actor` (with `null` when the source does not say), `type` (`phishing`/`malware`), `brand`, `country` (`CO`/`EC`), `status` (`reported`/`confirmed`/`down`/`false_positive`), `first_seen`, `sources[]`, `evidence`, `verification`, `notes`. |
-| DA-3 | Every record names a concrete site (domain or URL); without one it goes to `casos-sin-dominio.md`. Every record cites at least one public source that was actually read; no domain, date or source is invented. |
+| DA-3 | Every record names a concrete site (domain or URL); without one it goes to `cases-without-domain.md`. Every record cites at least one public source that was actually read; no domain, date or source is invented. |
 | DA-4 | One `brands/<slug>.yaml` file per brand, with official domains (only with a public source), sector, country and public security contact. |
 | DA-5 | A JSON Schema for each record type in `schema/`. |
 | DA-6 | CI validation: schema, consistent `indicator_defanged`, the brand exists, path consistent with country and brand, unique `id`, no official domain as a threat. |
@@ -46,7 +46,7 @@ As of 2026-12-13, read from the repository (368 records, 66 brands, releases v0.
 | DA-5 | Done: [`schema/`](../../schema/). A one-off local check found every record valid; it is not automated. |
 | DA-6 | Not started: there is no validation workflow. |
 | DA-7 | Partial: `threats.json` and `domains.txt` exist, built from the YAML files; `threats.csv` and the backend job do not ([condor-backend#12](https://github.com/proyecto-condor/condor-backend/issues/12)). |
-| DA-8 | Rule documented in [ADR 0005](../adr/0005-apelaciones-y-falsos-positivos.md); no appeal has been processed in this repo yet (no issues). |
+| DA-8 | Rule documented in [ADR 0005](../adr/0005-appeals-and-false-positives.md); no appeal has been processed in this repo yet (no issues). |
 | DA-9 | Followed: only hashes are stored. |
 | DA-10 | Done: [`.github/ISSUE_TEMPLATE/`](../../.github/ISSUE_TEMPLATE/). |
 | DA-11 | Done: [`threats/INDEX.md`](../../threats/INDEX.md). |

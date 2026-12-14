@@ -1,4 +1,4 @@
-name: Excel de casos por país en cada tag
+name: Excel of cases per country on each tag
 
 on:
   push:
@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       tag:
-        description: Tag existente al que adjuntar el Excel
+        description: Existing tag to attach the Excel to
         required: true
 
 permissions:
@@ -27,11 +27,11 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Instalar dependencias
+      - name: Install dependencies
         run: pip install pyyaml openpyxl
 
       # Stable file names so the README can link to releases/latest/download/condor-datos-<country>.xlsx.
-      - name: Construir un Excel por país
+      - name: Build one Excel per country
         run: |
           for dir in threats/*/; do
             country=$(basename "$dir")
@@ -39,7 +39,7 @@ jobs:
           done
 
       # The release may be created right after the tag by the release tooling; wait for it before creating one.
-      - name: Asegurar la release del tag
+      - name: Ensure the tag release exists
         run: |
           for i in $(seq 1 12); do
             gh release view "$TAG" >/dev/null 2>&1 && exit 0
@@ -47,5 +47,5 @@ jobs:
           done
           gh release create "$TAG" --title "$TAG" --generate-notes
 
-      - name: Adjuntar los Excel
+      - name: Attach the Excels
         run: gh release upload "$TAG" condor-datos-*.xlsx --clobber

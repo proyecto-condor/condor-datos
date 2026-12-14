@@ -1,20 +1,20 @@
-# NNNN · Título corto en imperativo
+# NNNN · Short title in the imperative
 
-- **Estado:** Propuesta | Aceptada | Reemplazada por NNNN
-- **Fecha:** AAAA-MM-DD
+- **Status:** Proposed | Accepted | Superseded by NNNN
+- **Date:** YYYY-MM-DD
 
-## Contexto
+## Context
 
-Qué problema hay y qué fuerzas están en juego.
+What the problem is and which forces are at play.
 
-## Decisión
+## Decision
 
-Qué decidimos, en una o dos frases claras.
+What we decided, in one or two clear sentences.
 
-## Alternativas descartadas
+## Rejected alternatives
 
-- Opción: por qué no.
+- Option: why not.
 
-## Consecuencias
+## Consequences
 
-Qué se vuelve más fácil, qué se vuelve más difícil y qué hay que vigilar.
+What becomes easier, what becomes harder, and what to watch.

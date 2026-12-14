@@ -34,11 +34,11 @@ flowchart LR
 
 ## Decisions
 
-- One file per threat, in YAML ([ADR 0001](adr/0001-yaml-como-formato-fuente.md)), in folders by country and brand ([ADR 0002](adr/0002-estructura-de-carpetas.md)).
-- MIT for code and data ([ADR 0003](adr/0003-licencia-mit-para-codigo-y-datos.md)).
-- Raw indicator for machines, defanged for people ([ADR 0004](adr/0004-como-se-guardan-las-urls.md)).
-- False positives leave the lists immediately and the record is kept ([ADR 0005](adr/0005-apelaciones-y-falsos-positivos.md)).
-- Each record says how well backed it is: statuses `reported` and `confirmed` ([ADR 0006](adr/0006-fuentes-estados-y-fechas.md)).
+- One file per threat, in YAML ([ADR 0001](adr/0001-yaml-as-source-format.md)), in folders by country and brand ([ADR 0002](adr/0002-folder-structure.md)).
+- MIT for code and data ([ADR 0003](adr/0003-mit-license-for-code-and-data.md)).
+- Raw indicator for machines, defanged for people ([ADR 0004](adr/0004-how-urls-are-stored.md)).
+- False positives leave the lists immediately and the record is kept ([ADR 0005](adr/0005-appeals-and-false-positives.md)).
+- Each record says how well backed it is: statuses `reported` and `confirmed` ([ADR 0006](adr/0006-sources-statuses-and-dates.md)).
 - English for code and docs, Spanish only for what people read ([ADR 0007](adr/0007-english-for-code-and-docs.md)); Cóndor-wide working rules ([ADR 0008](adr/0008-condor-wide-working-rules.md)).
 
 ## Relationship with the rest of Cóndor

@@ -1,6 +1,6 @@
 # Índice de amenazas
 
-Un renglón por caso, ordenado por país y marca. La primera columna es el **sitio que hace el phishing o sirve el malware**, desactivado para que nadie haga clic por error ([ADR 0004](../docs/adr/0004-como-se-guardan-las-urls.md)). El archivo de cada caso está en `threats/<país>/<marca>/<id>.yaml` y la lista para bloquear en [`exports/domains.txt`](../exports/domains.txt).
+Un renglón por caso, ordenado por país y marca. La primera columna es el **sitio que hace el phishing o sirve el malware**, desactivado para que nadie haga clic por error ([ADR 0004](../docs/adr/0004-how-urls-are-stored.md)). El archivo de cada caso está en `threats/<país>/<marca>/<id>.yaml` y la lista para bloquear en [`exports/domains.txt`](../exports/domains.txt).
 
 `n/d` significa que la fuente no lo dice: no se inventa. *Primera vez visto* es la fecha más antigua que conocemos; *publicado* es la fecha de la fuente.
 

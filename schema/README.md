@@ -1,15 +1,15 @@
-# `schema/` · Esquemas JSON
+# `schema/` · JSON Schemas
 
-Definen la forma de cada tipo de registro. Son la fuente de verdad del formato: si un campo cambia, cambia aquí primero.
+They define the shape of each record type. They are the source of truth for the format: if a field changes, it changes here first.
 
-| Archivo | Valida |
+| File | Validates |
 |---|---|
-| [`threat.schema.json`](threat.schema.json) | Cada archivo de `threats/` |
-| [`brand.schema.json`](brand.schema.json) | Cada archivo de `brands/` |
+| [`threat.schema.json`](threat.schema.json) | Every file in `threats/` |
+| [`brand.schema.json`](brand.schema.json) | Every file in `brands/` |
 
-## Reglas
+## Rules
 
-- JSON Schema 2020-12. Los registros se escriben en YAML ([ADR 0001](../docs/adr/0001-yaml-como-formato-fuente.md)) y se validan contra estos esquemas después de convertirlos a JSON.
-- `additionalProperties: false`: un campo que no está aquí no entra.
-- Un cambio incompatible (quitar o renombrar un campo, endurecer un patrón) necesita un ADR y avisar a `condor-backend`, que genera los exportes.
-- Reglas que el esquema no puede expresar (el `indicator_defanged` coincide con `indicator`, el `brand` existe en `brands/`, el archivo está en la carpeta de su país y marca, un dominio oficial nunca aparece como amenaza) las comprobará la validación de CI, aún por construir ([spec 0001](../docs/specs/0001-condor-datos-primer-alcance.md), DA-6).
+- JSON Schema 2020-12. Records are written in YAML ([ADR 0001](../docs/adr/0001-yaml-as-source-format.md)) and validated against these schemas after converting them to JSON.
+- `additionalProperties: false`: a field that is not here does not get in.
+- A breaking change (removing or renaming a field, tightening a pattern) needs an ADR and a heads-up to `condor-backend`, which generates the exports.
+- Rules the schema cannot express (`indicator_defanged` matches `indicator`, the `brand` exists in `brands/`, the file is in the folder of its country and brand, an official domain never appears as a threat) will be checked by CI validation, not yet built ([spec 0001](../docs/specs/0001-condor-datos-first-scope.md), DA-6).

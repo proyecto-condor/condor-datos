@@ -1,14 +1,14 @@
 # `scripts`
 
-| Script | Qué hace |
+| Script | What it does |
 |---|---|
-| [`build_xlsx.py`](build_xlsx.py) | Consolida los casos y marcas **de un país** en un Excel con tres hojas: **Resumen**, **Casos** y **Marcas**. El workflow [`release-xlsx.yml`](../.github/workflows/release-xlsx.yml) lo corre en cada tag `v*` para cada carpeta de `threats/` y adjunta `condor-datos-<país>.xlsx` a la release. |
+| [`build_xlsx.py`](build_xlsx.py) | Consolidates the cases and brands **of one country** into an Excel workbook with three sheets: **Resumen**, **Casos** and **Marcas**. The [`release-xlsx.yml`](../.github/workflows/release-xlsx.yml) workflow runs it on every `v*` tag for each folder in `threats/` and attaches `condor-datos-<country>.xlsx` to the release. |
 
-En local:
+Locally:
 
 ```sh
 pip install pyyaml openpyxl
 python scripts/build_xlsx.py co condor-datos-co.xlsx
 ```
 
-En el Excel las URLs van desactivadas (`hxxp`, `[.]`); la columna "Dominio a bloquear" va sin desactivar, para máquinas.
+In the Excel, URLs are defanged (`hxxp`, `[.]`); the "Dominio a bloquear" column is not defanged, for machines.

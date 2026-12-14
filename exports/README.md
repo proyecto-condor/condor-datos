@@ -1,41 +1,41 @@
-# `exports/` · La lista para bloquear
+# `exports/` · The block list
 
-Los archivos que consumen proveedores de internet, bancos e investigadores.
+The files consumed by internet providers, banks and researchers.
 
-| Archivo | Qué es |
+| File | What it is |
 |---|---|
-| [`domains.txt`](domains.txt) | **La lista de bloqueo**: un dominio crudo por línea, ordenado y sin duplicados. Solo casos `reported` y `confirmed`. Cabecera con `#`. |
-| [`threats.json`](threats.json) | Todos los registros completos, un arreglo JSON que sigue [`schema/threat.schema.json`](../schema/threat.schema.json). |
+| [`domains.txt`](domains.txt) | **The block list**: one raw domain per line, sorted and without duplicates. Only `reported` and `confirmed` cases. Header with `#`. |
+| [`threats.json`](threats.json) | All the full records, a JSON array that follows [`schema/threat.schema.json`](../schema/threat.schema.json). |
 
-**No se editan a mano.** El job `export` de [`condor-backend`](https://github.com/proyecto-condor/condor-backend) (`app/open-data`) los regenerará cada día. Por ahora se construyeron a partir de los YAML de [`threats/`](../threats/) y de [`brands/`](../brands/).
+**They are not edited by hand.** The `export` job of [`condor-backend`](https://github.com/proyecto-condor/condor-backend) (`app/open-data`) will regenerate them every day. For now they were built from the YAML files in [`threats/`](../threats/) and [`brands/`](../brands/).
 
-## Formato
+## Format
 
-- UTF-8, fechas ISO 8601 (`AAAA-MM-DD`).
-- `domains.txt`: sin comodines, en minúsculas. Nunca incluye un dominio (ni un subdominio) de `official_domains` en `brands/`. Los dominios de plataformas compartidas (`vercel.app`, `duckdns.org`, `linkpc.net`…) aparecen por subdominio completo: **no bloquees la plataforma**.
-- `threats.json`: los campos `indicator` y `domain` van **sin desactivar**, para máquinas. La versión para personas está en [`threats/INDEX.md`](../threats/INDEX.md).
-- Un registro en `false_positive` sale de `domains.txt` en el mismo exporte en que se resuelve la apelación y se conserva en `threats.json` ([ADR 0005](../docs/adr/0005-apelaciones-y-falsos-positivos.md)).
-- `status: reported` significa "una fuente pública lo señala", no "verificado por nosotros". Quien bloquea a sus usuarios decide qué estados acepta ([ADR 0006](../docs/adr/0006-fuentes-estados-y-fechas.md)).
+- UTF-8, ISO 8601 dates (`YYYY-MM-DD`).
+- `domains.txt`: no wildcards, lowercase. It never includes a domain (or subdomain) from `official_domains` in `brands/`. Domains of shared platforms (`vercel.app`, `duckdns.org`, `linkpc.net`…) appear as the full subdomain: **do not block the platform**.
+- `threats.json`: the `indicator` and `domain` fields are **not defanged**, for machines. The human version is in [`threats/INDEX.md`](../threats/INDEX.md).
+- A record in `false_positive` leaves `domains.txt` in the same export in which the appeal is resolved and is kept in `threats.json` ([ADR 0005](../docs/adr/0005-appeals-and-false-positives.md)).
+- `status: reported` means "a public source points to it", not "verified by us". Whoever blocks their users decides which statuses to accept ([ADR 0006](../docs/adr/0006-sources-statuses-and-dates.md)).
 
-## Excel por país
+## Excel per country
 
-Cada tag `v*` publica una release con un Excel por país ([`scripts/build_xlsx.py`](../scripts/build_xlsx.py)). El del último tag siempre está en la misma dirección:
+Every `v*` tag publishes a release with one Excel per country ([`scripts/build_xlsx.py`](../scripts/build_xlsx.py)). The one from the latest tag is always at the same address:
 
-| País | Descarga |
+| Country | Download |
 |---|---|
 | 🇨🇴 Colombia | [`condor-datos-co.xlsx`](https://github.com/proyecto-condor/condor-datos/releases/latest/download/condor-datos-co.xlsx) |
 | 🇪🇨 Ecuador | [`condor-datos-ec.xlsx`](https://github.com/proyecto-condor/condor-datos/releases/latest/download/condor-datos-ec.xlsx) |
 
-Versiones anteriores: [Releases](https://github.com/proyecto-condor/condor-datos/releases).
+Earlier versions: [Releases](https://github.com/proyecto-condor/condor-datos/releases).
 
-## Planeado
+## Planned
 
-- `threats.csv`: columnas `id, domain, indicator, indicator_defanged, indicator_kind, type, brand, country, status, first_seen, source_urls, verified_by`; `source_urls` separadas por espacio.
-- `daily/AAAA-MM-DD/`: copia fechada de cada exporte. La versión es el commit.
+- `threats.csv`: columns `id, domain, indicator, indicator_defanged, indicator_kind, type, brand, country, status, first_seen, source_urls, verified_by`; `source_urls` separated by spaces.
+- `daily/YYYY-MM-DD/`: a dated copy of each export. The version is the commit.
 
-## Cómo usarla
+## How to use it
 
 ```sh
-# Un dominio por línea, sin los comentarios
+# One domain per line, without the comments
 grep -v '^#' domains.txt
 ```

@@ -5,7 +5,7 @@
 | [`architecture.md`](architecture.md) | How the open database is organized and how it relates to the rest of Cóndor. Start here. |
 | [`specs/`](specs/) | What we build: the first-scope specification and its current status. |
 | [`adr/`](adr/) | Architecture decisions: format, folders, license, URLs, appeals, language, working rules. |
-| [`casos-sin-dominio.md`](casos-sin-dominio.md) | Cases documented by public sources that name no concrete domain, and so are not records. |
+| [`cases-without-domain.md`](cases-without-domain.md) | Cases documented by public sources that name no concrete domain, and so are not records. |
 
 Rule: a change to a concept updates its document **in the same PR**.
 
