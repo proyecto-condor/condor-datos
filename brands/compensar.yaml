@@ -4,7 +4,10 @@ sector: other
 countries: [CO]
 official_domains:
   - compensar.com
+  - "revistacompensar.com"
+  - "tiendacompensar.com"
 official_domains_sources:
   - "https://corporativo.compensar.com/"
+  - "https://www.compensar.com"
 security_contact: null
 notes: "Dominios oficiales tomados de la fuente pública indicada."

@@ -4,6 +4,13 @@ sector: insurance
 countries: [CO]
 official_domains:
   - sura.co
+  - "sura.com"
+  - "arlsura.com"
+  - "segurossura.com.co"
+  - "segurossura.com"
+  - "suramericana.com"
+  - "gruposura.com"
+  - "fundacionsura.com"
 official_domains_sources:
   - "https://www.sura.co/"
 security_contact: null
