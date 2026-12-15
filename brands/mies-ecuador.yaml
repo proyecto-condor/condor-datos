@@ -2,6 +2,9 @@ slug: mies-ecuador
 name: "Ministerio de Inclusión Económica y Social (MIES) y bonos del Estado"
 sector: government
 countries: [EC]
-official_domains: []
+official_domains:
+  - "desarrollohumano.gob.ec"
+official_domains_sources:
+  - "https://www.gob.ec/mies"
 security_contact: null
-notes: "Dominios oficiales sin verificar: se agregan con una fuente pública del propio ente."
+notes: "Sitio enlazado desde la ficha de la entidad en gob.ec, consultada el 2026-12-14. El portal nombra a la entidad como Ministerio de Desarrollo Humano."

@@ -2,6 +2,9 @@ slug: banecuador
 name: "BanEcuador"
 sector: bank
 countries: [EC]
-official_domains: []
+official_domains:
+  - "banecuador.fin.ec"
+official_domains_sources:
+  - "https://www.gob.ec/banecuador-bp"
 security_contact: null
-notes: "Dominios oficiales sin verificar: se agregan con una fuente pública del propio ente."
+notes: "Sitio enlazado desde la ficha de la entidad en gob.ec, consultada el 2026-12-14."
