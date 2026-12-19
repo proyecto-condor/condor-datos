@@ -4,6 +4,8 @@ sector: wallet
 countries: [CO]
 official_domains:
   - nequi.com.co
+  - "nequi.com"
+  - "nequi.co"
 official_domains_sources:
   - "https://www.nequi.com.co/"
 security_contact: null

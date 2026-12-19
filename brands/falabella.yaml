@@ -4,7 +4,11 @@ sector: retail
 countries: [CO]
 official_domains:
   - falabella.com.co
+  - "falabella.com"
+  - "bancofalabella.com.co"
+  - "noviosfalabella.com.co"
 official_domains_sources:
   - "https://www.falabella.com.co/falabella-co"
+  - "https://www.falabella.com.co"
 security_contact: null
 notes: "Dominios oficiales tomados de la fuente pública indicada."

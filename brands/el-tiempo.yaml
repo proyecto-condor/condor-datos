@@ -4,6 +4,8 @@ sector: other
 countries: [CO]
 official_domains:
   - eltiempo.com
+  - "condolenciaseltiempo.com"
+  - "eltiempoads.com"
 official_domains_sources:
   - "https://www.eltiempo.com/"
 security_contact: null
