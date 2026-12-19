@@ -2,6 +2,9 @@ slug: registro-civil-ecuador
 name: "Dirección General de Registro Civil, Identificación y Cedulación (Registro Civil)"
 sector: government
 countries: [EC]
-official_domains: []
+official_domains:
+  - "registrocivil.gob.ec"
+official_domains_sources:
+  - "https://www.gob.ec/dgrcic"
 security_contact: null
-notes: "Dominios oficiales sin verificar: se agregan con una fuente pública del propio ente."
+notes: "Sitio enlazado desde la ficha de la entidad en gob.ec, consultada el 2026-12-14."

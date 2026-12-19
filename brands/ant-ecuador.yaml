@@ -2,6 +2,9 @@ slug: ant-ecuador
 name: "Agencia Nacional de Tránsito (ANT)"
 sector: government
 countries: [EC]
-official_domains: []
+official_domains:
+  - "ant.gob.ec"
+official_domains_sources:
+  - "https://www.gob.ec/ant"
 security_contact: null
-notes: "Dominios oficiales sin verificar: se agregan con una fuente pública del propio ente."
+notes: "Sitio enlazado desde la ficha de la entidad en gob.ec, consultada el 2026-12-14."

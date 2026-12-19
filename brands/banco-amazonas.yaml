@@ -2,6 +2,9 @@ slug: banco-amazonas
 name: "Banco Amazonas"
 sector: bank
 countries: [EC]
-official_domains: []
+official_domains:
+  - "bancoamazonas.com"
+official_domains_sources:
+  - "https://www.bancoamazonas.com"
 security_contact: null
-notes: "Dominios oficiales sin verificar: se agregan con una fuente pública del propio ente."
+notes: "Sitio oficial de la entidad, abierto el 2026-12-14."

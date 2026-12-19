@@ -2,6 +2,9 @@ slug: sri-ecuador
 name: "Servicio de Rentas Internas (SRI)"
 sector: government
 countries: [EC]
-official_domains: []
+official_domains:
+  - "sri.gob.ec"
+official_domains_sources:
+  - "https://www.sri.gob.ec"
 security_contact: null
-notes: "Dominios oficiales sin verificar: se agregan con una fuente pública del propio ente."
+notes: "Sitio oficial de la entidad, abierto el 2026-12-14."
